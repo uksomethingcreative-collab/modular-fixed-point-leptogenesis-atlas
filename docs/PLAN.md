@@ -286,4 +286,16 @@ washout systematic alone moved M₁ by up to 0.43 in log₁₀.
 
 ## Amendments
 
-(none yet)
+**A1 (22 December 2026, approved by Josh). Measured cost per point (Section 10).** Recorded as Section 10
+requires, before group G1 starts. From gate 1 (`gate1/REPORT.md`), on the project's cloud machine: SM 2DME
+0.15 s per point; MSSM density-matrix 1.15 s per point; T_RH solve 0.9 s per point. Gate 1 used 0.23
+core-hours, recorded as validation. *Results seen when written:* gate 1 only (A5 regression); no atlas model had
+been run.
+
+**A2 (22 December 2026, approved by Josh). No overall core-hour cap (Section 10).** The 300 core-hour total, and
+the 200 core-hour share for phase 2, are removed at Josh's request, given A1's costs. Everything else in Section
+10 stands: the breadth-first phase order, the group order, lean mode, and listing any model not run, with the
+reason. The G8 fallbacks (0.5-in-log₁₀ grid, then a seeded subset) are no longer triggered by a budget.
+Their trigger is now a run that is impractical on the available machines, recorded with its reason if it is
+used. Core-hours are still recorded per run. *Results seen when written:* gate 1 only; no atlas model had been
+run. This amendment removes a limit; it changes no survivor rule and no criterion.
