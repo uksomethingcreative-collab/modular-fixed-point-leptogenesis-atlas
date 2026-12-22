@@ -1,3 +1,5 @@
+`docs/PLAN.md` is authoritative wherever this file differs from it.
+
 # Scope (revised 22 December 2026 after two independent referee reports; to be fixed in PLAN.md)
 
 ## In scope
@@ -47,4 +49,4 @@ Both referees (`referee/scope_borderline_A.md`, `referee/scope_borderline_B.md`)
 | 2604.04585 | Out: type-III seesaw; also uses cusps τ = ±1. Cited as closest work. |
 | 2212.10666, k_N = 0 | In, region-validated. Three exactly degenerate heavy neutrinos: asymmetry zero unless the plan fixes a splitting rule. |
 | 2212.10666, k_N = 1 | Out: needs a shift off the fixed points. |
-| 2111.05674 | In, extended-sector and low-predictivity tiers: benchmark only, not counted as a test. |
+| 2111.05674 | In, extended-sector and low-predictivity tiers: lean mode (benchmark only), not counted as a test. |
