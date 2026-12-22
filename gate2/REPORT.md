@@ -49,3 +49,37 @@ are unchanged.
 - **Cause not yet found.** The supersymmetric enhancement in our solver (×1.3) is well below the paper's (×2.95).
   Candidates: the sneutrino washout and source normalisation, the flavour-coupling matrix A^MSSM, and scatterings.
   This blocks every supersymmetric verdict until it is resolved.
+
+## Update, 22 December 2026 (later)
+
+**MSSM solver, change 5 (physics fix).** The audit (`referee/gate2_B2_audit.md`) found that m*_MSSM lacked a factor
+sin²β (m* = 8π v_u² H/M²), so K_MSSM was too small by sin²β. Fixed. Gate 1 re-run of the 383 MSSM and T_RH points:
+376 within 0.1 in log₁₀ (median shift 0.004); 7 move further (`gate1/mstarfix/`). All 7 are cases near a sign change
+of η_B: A5's "treatment-dependent" cases I, IV and IX, and V at the M_atm < M_sol ordering, at x = 3 and mostly
+tan β = 5. **A5's headline supersymmetric results** (II and V–VIII, M_sol < M_atm) **move by less than 0.1 in log₁₀.**
+This is an erratum for A5, largest at tan β = 2 (about 20% in K), and should be recorded there.
+
+**B2: cause found and confirmed.** The paper's MSSM washout is half the physical value. Its Eq. 42 puts
+Y_ℓ^eq + Y_ℓ̃^eq in a denominator where Y_ℓ^eq alone belongs, inherited from Antusch, King and Riotto
+(hep-ph/0609038). Two independent referees agree:
+- the audit (`referee/gate2_B2_audit.md`) re-solved the paper's printed equations: 8.706e-11, reproducing the paper;
+- the adversarial second referee (`referee/gate2_B2_second_referee.md`) confirmed it by derivation, by Plümacher's
+  equations, by Davidson–Nardi–Nir and the Fong–Nardi–Riotto review (inverse decays double the washout, giving
+  Y_B^MSSM/Y_B^SM ≈ √2), and by the full calculation of Giudice et al. (ratio 1.37–1.42 read from its figures;
+  physical form 1.38, halved form 0.69).
+- Qualification: with Bose-Einstein slepton counting the correction is 4/3, not 2. The paper states
+  Maxwell–Boltzmann, for which the factor 2 holds.
+- With change 5, our MSSM solver gives Y_B = 2.33e-11 (paper 8.7e-11) and **MSSM/SM = 1.246 at equal M₁, exactly the
+  audit's prediction for the paper's own equations with the physical washout (1.246).**
+B2's published value therefore cannot validate any correct MSSM code. The pre-registered criterion fails, with the cause
+in the benchmark. The ungated evidence that our MSSM solver is right is the agreement, term by term and to 0.2%,
+with an independent solver of the paper's equations once the washout is corrected.
+
+**B1′ (Fong and Patel 2025):**
+- Admission passes: angles to 4 digits, and sin δ = −0.629 equals the type-I value. The paper quotes only sin δ;
+  our full δ is 219°.
+- ULYSSES 3DME gives η_B = 9.82e-11 from a zero start and 9.86e-11 from a thermal start. The paper's statement
+  that the result does not depend on the initial abundance is reproduced.
+- The reference is 2.46e-10, so the ratio is **0.40**, just outside the 0.5–2 window. **FAIL, cause not yet found.**
+- First suspects, named before running: the paper's spectator effects, and its explicit-Yukawa flavour
+  decoherence, which ULYSSES does not include. Investigation to follow.
