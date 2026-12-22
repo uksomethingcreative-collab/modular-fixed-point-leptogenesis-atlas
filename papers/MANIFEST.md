@@ -49,3 +49,7 @@ NuFIT 6.1 itself, Δχ²(IO−NO) = 1.49 (without SK-atm) and 5.91 (with SK-atm)
 **NuFIT 6.1 one-dimensional Δχ² tables: not obtained.** They are published only at http://www.nu-fit.org (ref. [13] of
 2601.09791); that host is refused by this session's network policy (shell and web fetch, 22 December 2026). No other
 NuFIT version has been substituted. The fit stage (PLAN Section 3) waits until the tables are placed in `papers/nufit/`.
+*Retry after the host was allowed (22 December 2026):* the proxy now connects, but https://www.nu-fit.org presents a
+self-signed certificate (CN = www.nu-fit.org, O = IFT Projects, issuer = itself), so TLS verification fails; the proxy
+does not carry plain HTTP, and the web-fetch tool cannot read the site either. TLS verification was not disabled. Tables
+still not obtained; nothing substituted.
