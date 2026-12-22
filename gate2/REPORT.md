@@ -83,3 +83,26 @@ with an independent solver of the paper's equations once the washout is correcte
 - The reference is 2.46e-10, so the ratio is **0.40**, just outside the 0.5–2 window. **FAIL, cause not yet found.**
 - First suspects, named before running: the paper's spectator effects, and its explicit-Yukawa flavour
   decoherence, which ULYSSES does not include. Investigation to follow.
+
+**B1′: cause found** (`referee/gate2_B1prime_investigation.md`). An independent solver of the paper's own Eqs. 42–63
+reproduces both anchors. With the paper's choices it gives Y_B−L = 9.51e-11 (zero start) and 9.86e-11 (thermal
+start), against the paper's 9.84e-11. With ULYSSES's choices it gives 3.927e-11, against ULYSSES's 3.933e-11 (0.2%).
+The ratio of 0.41 comes from legitimate differences of treatment, not an error on either side:
+- the main factor is flavour decoherence: explicit charged-lepton Yukawa interactions, with an asymmetry reservoir in
+  τ_R that is out of reach of N₁'s strong τ washout (K₁τ ≈ 3800), against ULYSSES's commutator damping, whose τ
+  rate is also about 3.4× faster. Together these give about 0.24–0.37, depending on the order of the steps;
+- spectator effects partly offset it: removing them gives ×1.6;
+- small normalisation effects (m*, washout normalisation, starting temperature) contribute a few per cent to 9%.
+ULYSSES's full CP matrices equal the paper's Eq. 28 entry by entry, with the projectors identical.
+
+## Gate 2 outcome
+Every benchmark failure now has its cause found and recorded (PLAN Section 10), so work may proceed:
+- B3 passes (amendment A3);
+- B1 is defective (its table is inconsistent and its numerical value cannot be reproduced; replaced under A4);
+- B2's published MSSM washout is halved (confirmed by two referees); our solver matches the paper's equations once
+  that is corrected;
+- B1′ differs by treatment (decoherence model and spectators), reproduced from both sides to 0.2–3%.
+
+**Consequence for the atlas** (stated as a limitation in the write-up): in strong τ-washout regimes, η_B carries a
+treatment uncertainty of up to a factor of about 3 from the decoherence model and spectators. The atlas's
+"decoherence-dependent" label (rates ×0.3 and ×3) partly covers the first. Spectator effects are not modelled.
