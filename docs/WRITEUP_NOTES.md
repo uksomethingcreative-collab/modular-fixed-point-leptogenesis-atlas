@@ -13,3 +13,7 @@ From gate 2's B1′ investigation (`referee/gate2_B1prime_investigation.md`): in
 spectator effects, by up to a factor of about 3. v1 accepts this as a stated limitation. The write-up says so
 plainly and flags the models affected (those labelled decoherence-dependent, and any with K_τ ≫ 1 at M₁).
 Spectator effects are deferred to v2, alongside the MSSM 3-state solver. No change to the frozen survival rules.
+
+## Mirror pairs (descriptive label only)
+G7 found near-mirror pairs (μ↔τ plus CP conjugation): X/XIII and XI/XII. They stay separate rows (PLAN Section 4).
+The atlas tables mark them as "mirror pair" next to each other. The label is descriptive and changes no count.
