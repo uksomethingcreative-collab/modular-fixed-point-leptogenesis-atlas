@@ -202,8 +202,12 @@ which supersymmetric verdicts are stated. Tighter agreement is not expected, giv
   same notation. B3's published Y_B sits a factor of about 3 above its own printed formulas. If B2 fails by a
   similar factor with the correct sign, first check whether the supplementary SM run is off by the same
   factor. If both are off by about the same factor, the cause is probably the paper's normalisation, not our
-  MSSM solver. That must be recorded as such, and the gate is then judged by the PLAN amendment process, not
-  by widening the window.
+  MSSM solver. That must be recorded as such. In that case, and only in that case, the gate is decided by the
+  following pre-registered ratio test, not by the amendment process and not by widening the window:
+  **ratio test:** the paper's own SM and MSSM results imply η_MSSM/η_SM = 2.95 at equal M₁. Our MSSM and SM
+  solvers, run on the same inputs at equal M₁, must give a ratio within 0.2 in log₁₀ of 2.95, with the same
+  sign. This cancels any normalisation common to the paper's two results (such as the factor of about 3
+  seen in B3), and the flavour-coupling matrix and scatterings largely cancel too.
 - At tan β = 5 the μ-decoherence scale is (1 + tan²β)×10⁹ ≈ 2.6×10¹⁰ GeV, just below M₁. This is harmless
   only because the electron row is zero. Do not reuse this benchmark at other tan β without rechecking.
 - The superequilibrium and A-matrix choices behind Eq. 41 are those of Antusch, King and Riotto

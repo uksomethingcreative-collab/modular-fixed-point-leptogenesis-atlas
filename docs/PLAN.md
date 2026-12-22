@@ -1,10 +1,11 @@
-# Pre-registered plan (draft v0.4, 22 December 2026)
+# Pre-registered plan (v1.0 for freezing, 22 December 2026)
 
 v0.2 answered the first referee round (`referee/plan_v0.1_A.md`, physics; `referee/plan_v0.1_B.md`,
 method). v0.3 answers the second (`referee/plan_v0.2_round2.md`, items N1–N10), with two decisions by Josh:
 supersymmetric three-heavy-neutrino models use the SM solver as a labelled proxy in v1 (a three-state MSSM
-solver is deferred to v2), and the radiative correction for zero-at-tree-level models is dropped. v0.4 adds
-the round-3 fixes (`referee/plan_v0.3_round3.md`, S1–S4 and minor items m-a to m-j). This file is authoritative: where `SCOPE.md`, `TEAM.md` or `GROUPS.md` differ, this file wins.
+solver is deferred to v2), and the radiative correction for zero-at-tree-level models is dropped. v0.4 added
+the round-3 fixes (`referee/plan_v0.3_round3.md`). v1.0 adds the freeze-package fixes
+(`referee/freeze_package_check.md`, F1–F4 and the pre-tag minor items). This file is authoritative: where `SCOPE.md`, `TEAM.md` or `GROUPS.md` differ, this file wins.
 
 **Freezing.** After Josh's sign-off, the commit is tagged `prereg-v1`. The tag must contain
 `pipeline/CONVENTIONS.md`, `pipeline/BENCHMARKS.md` (the chosen three-heavy-neutrino and MSSM benchmarks) and
@@ -18,7 +19,7 @@ Any result it affects is reported under both the old and the new rule.
 **Question.** Among published modular-symmetry lepton models with every modulus exactly at a fixed point and
 a type-I seesaw (`SCOPE.md`), which can produce the observed baryon asymmetry by thermal leptogenesis? Under
 which heavy-neutrino orderings and mass scales? And which of those survive JUNO and, for supersymmetric
-models, each gravitino category?
+models, each gravitino category (two-heavy-neutrino models only in v1)?
 
 **Outputs.**
 1. The atlas table: one row per distinct model (Section 4), with its admission status, χ² and JUNO pulls,
@@ -187,14 +188,17 @@ couplings).
   - The 1–2 PeV range between the two categories depends on factor-2 estimates (A5's edges) and is reported
     as ambiguous. A light-gravitino category (T_RH ≲ 10⁶ GeV) is not included: it fails by construction,
     because the scan starts at 10⁸ GeV.
-  - Instant reheating makes T_RH,min an upper estimate; this is stated.
+  - Instant reheating makes T_RH,min an upper estimate; this is stated. T_RH,min is minimised over M₁,
+    ratio and ordering.
   No single category is the headline. Survivor counts are given per category.
 
 ## 7. Survivors and labels
 
 A model is a **survivor**, in a given gravitino category, if it is admitted, passes the absolute fit cut and
 the primary JUNO cut, is not zero at tree level, and succeeds in the primary treatment at its benchmark
-(and, if supersymmetric, passes that category).
+(and, if supersymmetric, passes that category). Low-predictivity models stop after phase 2 (lean mode), so
+supersymmetric ones never get T_RH,min and cannot be mini-split survivors; they are reported but not counted as
+a test of the framework.
 
 These **labels** are reported but do not change survivor status. A systematic "changes the verdict" only if,
 under it, success disappears over the whole scanned range, or the working ordering changes, or the minimum
@@ -219,9 +223,12 @@ washout systematic alone moved M₁ by up to 0.43 in log₁₀.
 
 ## 8. Validation gates (each must pass before the next step)
 
-1. **A5 regression,** with the A5 settings: cases I–IX reproduce the published orderings and minimum M₁
-   (SM) to within 0.1 in log₁₀, and the A5 MSSM results (minimum M₁ and the T_RH,min table of note Section 5.2)
-   to within 0.1 in log₁₀.
+1. **A5 regression,** with the A5 settings, against the A5 repository at commit 1221b18 (a5-modular-leptogenesis).
+   The references are A5's stored outputs, not the rounded values in its note: `data/a5_scan_2DME.json`,
+   `data/a5_extra_scan_dme0.json` (SM 2DME scans), `susy_dme/scan_I.json`, `susy_dme/scan_V.json` (MSSM scans)
+   and `susy_dme/trh_0.json`, `susy_dme/trh_1.json` (T_RH,min). Pass: at every grid point stored in those files,
+   the sign of η_B agrees, and |log₁₀ η_B| agrees to 0.1; and the minimum M₁ and T_RH,min derived from them
+   agree to 0.1 in log₁₀.
 2. **External benchmarks:** King, Molina Sedgwick and Rowley (2018) as in the A5 note; one published
    three-heavy-neutrino benchmark (chosen and recorded in `pipeline/BENCHMARKS.md` before running); one
    published MSSM benchmark.
@@ -229,9 +236,11 @@ washout systematic alone moved M₁ by up to 0.43 in log₁₀.
    asymmetry; Y†Y real with complex Y gives zero unflavoured but non-zero flavoured asymmetries; the
    Davidson–Ibarra bound holds in the hierarchical limit; the Takagi factorisation reproduces a known
    non-diagonal case; the planted duplicate is merged.
-4. **Blind cross-check:** a separate agent, given only the paper and `CONVENTIONS.md`, rebuilds every
-   survivor, every "not reproducible" case, and a 20% random sample of the rest (seed fixed in this file
-   at freezing). Agreement means the same admission outcome, the same tree-level CP status, the same
+4. **Blind cross-check:** a separate agent, given only the paper, `CONVENTIONS.md` and this file's Sections
+   2, 5 and 6 (rules, no results), rebuilds every survivor, every "not reproducible" case, and a 20% random
+   sample of the rest. Sample: population = all other admitted cases, in `models/CENSUS.md` order; N their
+   number; n = ⌈0.2N⌉; drawn with `numpy.random.default_rng(20261222).choice(N, n, replace=False)`. It runs
+   after phase 3 and before phase 4. Agreement means the same admission outcome, the same tree-level CP status, the same
    ordering verdict, and minimum M₁ within 0.1 in log₁₀. Disagreements go to a third agent; all three
    results are recorded and the case is labelled "disputed" until resolved.
 5. **Red team** of the finished atlas before release.
@@ -272,8 +281,8 @@ washout systematic alone moved M₁ by up to 0.43 in log₁₀.
 ## Seeds (fixed at freezing)
 
 - Blind cross-check sample (gate 4): seed 20261222, numpy default_rng.
-- Latin-hypercube fit-region points (Section 7): seed 20261223, numpy default_rng, per model the seed plus
-  the model's row number.
+- Latin-hypercube fit-region points (Section 7): numpy default_rng with seed 20261223 plus the case's index
+  in `models/CENSUS.md` order (not its atlas row number, which is set only after de-duplication).
 
 ## Amendments
 

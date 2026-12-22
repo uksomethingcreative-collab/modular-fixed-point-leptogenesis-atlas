@@ -13,7 +13,8 @@ The pipeline starts from, and must first reproduce, the validated A5 analysis in
 
 - `docs/SCOPE.md`: which models are in and out
 - `docs/TEAM.md`: roles and working rules
-- `docs/PLAN.md`: the pre-registered plan (not written yet)
+- `docs/PLAN.md`: the pre-registered plan (frozen at tag `prereg-v1` once signed off)
+- `pipeline/CONVENTIONS.md`, `pipeline/BENCHMARKS.md`: conventions and external benchmarks, frozen with the plan
 - `papers/`: the source papers, downloaded from arXiv
 - `models/`: the census and each model's rebuild
 - `pipeline/`: leptogenesis code
