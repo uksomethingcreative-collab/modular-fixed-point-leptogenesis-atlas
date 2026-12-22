@@ -31,3 +31,21 @@ without Super-Kamiokande atmospheric data) of each.
 |---|---|---|---|
 | `nufit/1811.05487.pdf` | https://arxiv.org/pdf/1811.05487 | NuFIT 4.0 (cited by 1908.02770 as [63, 64]) | `e7a334e95e237787817c8d69ac678bd162f9dfdcdec58ed6e88b628bbbbcb96e` |
 | `nufit/2410.05380.pdf` | https://arxiv.org/pdf/2410.05380 | NuFIT 6.0 (cited by 2511.16348 as [6]) | `66ff020fea48d04fe703e99559d625ed3d0bacfc36cbf619b8df16652d54194f` |
+
+## NuFIT 6.1 (PLAN Section 3; added by the fitter, 22 December 2026)
+
+**Does NuFIT 6.1 already include JUNO? Yes.** Esteban, Gonzalez-Garcia, Maltoni, Martinez-Soler, Pinheiro, Schwetz,
+"Lessons from the first JUNO results", arXiv:2601.09791 (v1, 14 Jan 2026), Sec. 1 and Sec. 3: JUNO's first-data
+determinations of Δm²₂₁ and θ₁₂ (their re-analysis "cnf 2", χ² marginalised over Δm²₃ℓ, so no JUNO Δm²₃ℓ information)
+are incorporated in NuFIT 6.1, which also adds SNO+ and new IceCube data. So NuFIT 6.1's sin²θ₁₂ and Δm²₂₁ profiles
+contain JUNO; sin²θ₁₂ is not in the atlas χ² (PLAN Section 3), but the Δm²₂₁ profile is. The same paper quotes, for
+NuFIT 6.1 itself, Δχ²(IO−NO) = 1.49 (without SK-atm) and 5.91 (with SK-atm), and Δm²₃₁ = 2.511 +0.021/−0.020,
+Δm²₃₂ = −2.484 ± 0.020 (10⁻³ eV², with SK-atm).
+
+| File | Source URL | Used for | SHA-256 |
+|---|---|---|---|
+| `nufit/2601.09791.pdf` | https://arxiv.org/pdf/2601.09791 | Whether NuFIT 6.1 includes JUNO (it does) | `0608f4eca5af9373486aebd8d50f52f610f212aa0ff1a75c7acf386e82dca6d1` |
+
+**NuFIT 6.1 one-dimensional Δχ² tables: not obtained.** They are published only at http://www.nu-fit.org (ref. [13] of
+2601.09791); that host is refused by this session's network policy (shell and web fetch, 22 December 2026). No other
+NuFIT version has been substituted. The fit stage (PLAN Section 3) waits until the tables are placed in `papers/nufit/`.
