@@ -66,3 +66,20 @@ default; "TBoff" means without it. Each file holds the full projections, includi
 | v70.release-TByes-IO.txt.xz | 5c85a0b87b836809d851067732e5e8b88cc153cb0a4c8b5bd120f9de84f6eb27 |
 | v70.release-TBoff-NO.txt.xz | 4d3532a625073b95f6be5538d3894a38cae77e464b88ee957505d6b75413d8ba |
 | v70.release-TBoff-IO.txt.xz | a85941762a81c31f80f00cb029d3129209e44f9aeaec81b67111cd4c8a527f9b |
+
+## NuFIT 7.0 paper (amendment A8; added by the fitter, 22 December 2026)
+
+| File | Source URL | Used for | SHA-256 |
+|---|---|---|---|
+| `nufit/2612.27390.pdf` | https://arxiv.org/pdf/2612.27390 | NuFIT 7.0: JUNO content, NO–IO offset, cross-check of the 3σ ranges | `7a502ed70cbf378070e5d2d121cab474af5bf0e05c5edeec6f89db71f8c90bbb` |
+
+The four `v70/` table hashes above were re-checked by the fitter with `sha256sum` and match.
+
+**JUNO data in NuFIT 7.0** (2612.27390, Sec. 1, Sec. 3 and Appendix A): the JUNO 207.2-day spectrum (156 data
+points) is included as a reactor data set, alongside SNO+ (Datasets I and II), SK-Gd reactor and RENO 3800 days. In the
+global fit JUNO enters both the "12" sector (Solar + RLBL+J, marginalised over Δm²₃ℓ) and, through RMBL+J, the
+Δm²₃ℓ determination and the mass-ordering preference. So the 7.0 Δm²₂₁ and Δm²₃ℓ profiles and the NO–IO offset
+contain JUNO information. JUNO's θ₁₂ enters only the T12 profile, which is not in the atlas χ² (PLAN Section 3).
+
+**NO–IO offset used:** Δχ²(IO−NO) = 14.229, the minimum of every 1D profile in `v70.release-TByes-IO.txt`. The paper
+gives 14.2 for the analysis with ATM tables (abstract; Table 2 header).
