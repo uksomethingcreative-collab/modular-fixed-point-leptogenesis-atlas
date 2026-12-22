@@ -344,3 +344,13 @@ tables including tabulated SK atmospheric data, and its own NO–IO offset. Ever
 JUNO's θ₁₂ stays out of the χ²; the JUNO primary (59-day) and secondary (207-day) cuts stay as written; and the fitter
 records which JUNO data NuFIT 7.0 includes. *Results seen when written:* no fit, χ² or JUNO result of any atlas model
 had been computed, and no leptogenesis had been run.
+
+**A9 (22 December 2026, approved by Josh). θ₁₂ in the χ² from pre-JUNO data (Section 3).** Excluding θ₁₂ from the χ²
+altogether left it unconstrained, and re-fits drifted to excluded values (sin²θ₁₂ from 0.03 to 0.93 in 13 IO rows).
+That made the JUNO cut vacuous for those rows. The χ² therefore adds the NuFIT 6.0 one-dimensional Δχ² profile for
+sin²θ₁₂ (with SK atmospheric data, for the row's ordering): solar plus KamLAND data, before JUNO. The other five
+profiles stay NuFIT 7.0 (A8). JUNO's θ₁₂ is still kept out of the χ², and the JUNO primary and secondary cuts are
+unchanged. The absolute fit cut gains a sixth observable, sin²θ₁₂ within its NuFIT 6.0 3σ range. The whole fit stage
+is re-run. *Results seen when written:* the provisional NuFIT 7.0 fit stage (`models/FIT.md`, the commit before this
+amendment), including its fit and JUNO pass counts. No leptogenesis had been run. This amendment removes a defect
+that made the JUNO test vacuous; it was not chosen to favour any row.
