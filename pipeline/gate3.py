@@ -14,6 +14,16 @@ def _rand_unitary(n):
     return q * (np.diag(r) / abs(np.diag(r)))
 
 
+def test_takagi_degenerate():
+    """Takagi factorisation with exactly degenerate masses (2212.10666-like and a degenerate pair)."""
+    ok = True
+    for d in ([2.0, 2.0, 2.0], [1.0, 1.0, 3.0]):
+        q = _rand_unitary(3); M = q @ np.diag(d) @ q.T
+        W, dd = takagi(M)
+        ok &= np.allclose(dd, sorted(d)) and np.allclose(W @ W.conj().T, np.eye(3)) and np.allclose(W @ np.diag(dd) @ W.T, M)
+    return 'Takagi with degenerate masses', bool(ok), 'masses and rebuild correct for full and pair degeneracy'
+
+
 def test_unitary_dirac_zero():
     """Dirac matrix proportional to a unitary matrix: every flavoured asymmetry vanishes."""
     U = 0.05 * _rand_unitary(3); M = np.array([1e10, 3e11, 2e12])

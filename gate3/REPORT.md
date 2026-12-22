@@ -23,3 +23,10 @@ family. All 8 gate-3 tests pass again, including the planted duplicate (merged) 
 Consequence: G1's provisional merge classes (from the old code) are superseded. Re-checked with the fixed code, only
 2312.09010 natural and 1910.03460 B merge. Other same-texture fits differ by 1–4% in the invariants and stay separate
 under the 1% rule; this goes to the rulings referee.
+
+## Takagi fix (2026-12-22)
+`conventions.takagi` failed for exactly degenerate masses (reported by the G9–G11 reproducer: 2212.10666 gave masses
+(1, 0, 0)). It now uses the SVD-based Autonne–Takagi construction, W = U (Uᴴ V*)^(1/2), which also holds for
+degenerate masses, and it checks M = W D Wᵀ. Without degeneracy the factorisation is unique up to signs of
+the columns, which leave every invariant and η_B unchanged, so no earlier result moves. A new test,
+"Takagi with degenerate masses", passes. All 9 gate-3 tests pass.

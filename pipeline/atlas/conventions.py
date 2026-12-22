@@ -39,12 +39,17 @@ def takagi(M):
     CONVENTIONS: with the paper's seesaw written m = v^2 Y M^-1 Y^T, the mass-basis Yukawa is Y W*.
     """
     M = np.asarray(M, complex)
-    d2, W = np.linalg.eigh(M @ M.conj().T)
-    # fix phases so that W^dagger M W* is real and positive (non-degenerate case)
-    D = W.conj().T @ M @ W.conj()
-    ph = np.exp(0.5j * np.angle(np.diag(D)))
-    W = W * ph
-    d = np.real(np.diag(W.conj().T @ M @ W.conj()))
+    # SVD-based Autonne-Takagi: M = U S V^H with M symmetric gives Z = U^H V* unitary, symmetric and commuting with S,
+    # so W = U Z^(1/2) satisfies M = W S W^T. Valid for degenerate masses too (fix of 2026-12-22, reported by G9-G11:
+    # the earlier eigh-plus-phase version failed when masses were exactly degenerate).
+    from scipy.linalg import sqrtm
+    U, S, Vh = np.linalg.svd(M)
+    Z = U.conj().T @ Vh.T
+    W = U @ sqrtm(Z)
+    order = np.argsort(S)
+    W = W[:, order]; d = S[order]
+    if not np.allclose(W @ np.diag(d) @ W.T, M, atol=1e-10 * max(np.abs(M).max(), 1e-300)):
+        raise ValueError('Takagi factorisation failed')
     return W, d
 
 
