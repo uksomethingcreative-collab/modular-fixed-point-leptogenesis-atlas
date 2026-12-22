@@ -1,0 +1,23 @@
+# Leptogenesis atlas of modular fixed-point seesaw models
+
+**Status: setting up. Nothing here is a result yet.**
+
+A planned survey of thermal leptogenesis across every published lepton flavour model with modular
+symmetry in which all moduli sit exactly at fixed points and neutrino masses come from a type-I
+seesaw. Each model is rebuilt from its paper and checked against the paper's own fit before it is
+used. The same cuts (JUNO's sin²θ₁₂, the observed baryon asymmetry, the gravitino bound for
+supersymmetric models) are then applied to all of them on one footing.
+
+The pipeline starts from, and must first reproduce, the validated A5 analysis in
+[a5-modular-leptogenesis](https://github.com/uksomethingcreative-collab/a5-modular-leptogenesis).
+
+- `docs/SCOPE.md`: which models are in and out
+- `docs/TEAM.md`: roles and working rules
+- `docs/PLAN.md`: the pre-registered plan (not written yet)
+- `papers/`: the source papers, downloaded from arXiv
+- `models/`: the census and each model's rebuild
+- `pipeline/`: leptogenesis code
+- `referee/`: independent checks
+
+Idea and direction: Josh Butler. Calculations and code: Claude (Anthropic) and separate AI agents,
+as described in `docs/TEAM.md`.
