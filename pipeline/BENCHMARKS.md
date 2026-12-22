@@ -292,3 +292,247 @@ above are the ones in the note's table and in `king2018_running_output.txt`.
 | Qu, Liu, Chen, Ding, arXiv:2106.11659 | Modular S₄, MSSM inputs, but three RHN at 2–7×10¹⁵ GeV (unflavoured regime, above the atlas cap) and K ≈ 10⁶. |
 | Wang, Zhou, arXiv:1910.09473 | MSSM modular S₄ minimal seesaw, but resonant (degenerate states), which the atlas excludes. |
 | Fong, Meloni, Meroni, Nardi, arXiv:1412.4776 | Not assessed: the PDF did not extract. Not pursued, because B1 already met the requirements. |
+
+---
+
+## B1′. Replacement three-heavy-neutrino benchmark (amendment A4)
+
+Chosen and written down on 2026-12-22 under amendment A4, **before anything was run for it**. B1 above stays
+on record unchanged, with its failed result in `gate2/REPORT.md`. Everything under "Inputs" and "Published
+values" is transcribed from the paper. The only computed numbers are the self-consistency checks. These are
+arithmetic and diagonalisations done with numpy; no Boltzmann or density-matrix equation was solved. The
+scratch scripts are in `/tmp/scout_chk/` (not kept).
+
+C. S. Fong and K. M. Patel, *Electroweak triplet scalar contribution to SO(10) leptogenesis*,
+arXiv:2505.06391, JHEP 09 (2025) 148 (doi:10.1007/JHEP09(2025)148).
+
+| arXiv id | version read | file | SHA-256 |
+|---|---|---|---|
+| 2505.06391 | v1 (9 May 2025; the only arXiv version) | `papers/benchmarks/2505.06391.pdf` | `aeb85e1efe00b6546624e26d5580628d87bd0f28099a3a14fc00d795ba8b5bbe` |
+
+The JHEP version could not be fetched (the publisher's host is not reachable from this machine). If it is
+read later, any difference in the numbers below must be recorded here before the run.
+
+**Why this one.**
+- It is non-supersymmetric type-I leptogenesis with three heavy neutrinos at M = 7.15×10⁹, 2.79×10¹¹ and
+  1.43×10¹² GeV, all inside the atlas range.
+- All three states take part. N₂ and N₃ produce the asymmetry. Their flavoured CP asymmetries are of comparable
+  size in the μ direction (see the checks below). N₁ has negligible CP violation but supplies the decisive
+  washout (paper, text after Fig. 5).
+- It is flavoured: the lepton-flavour-covariant density-matrix equations of Fong (arXiv:2109.04478, their
+  ref. [48]). They are solved with the authors' own code, and the paper does not mention ULYSSES. The code is
+  also independent of B1's: B1's code is the one whose printed output could not be reproduced.
+- The inputs are complete:
+  - Fit parameters to six significant figures (Eqs. 64–65).
+  - The neutrino Yukawa y in the N mass basis and the charged-lepton Yukawa y_E (Eq. 67).
+  - The heavy masses (Table II).
+  - The equations (Eqs. 42–63).
+  - The stated statement that the result is independent of the initial N abundance.
+- There is a numerical output for the N-only case: Y_B = 3.1×10⁻¹¹.
+- Unlike B1, the printed numbers are mutually consistent: see "Self-consistency" below.
+- It is the same SO(10) 10 + 126-bar Yukawa structure as B1 (Patel is an author of both). So it tests the same
+  physics regime B1 was meant to test: N₂-dominated, a very strong N₁ τ washout, and M₁ in the partly
+  μ-coherent band near 10⁹–10¹⁰ GeV. This time the output is consistent with the inputs.
+
+### Equations used by the paper (Section III C)
+- **Flavour-covariant Boltzmann equations for 3×3 matrices** Y_Δ̃ (Δ̃ ≡ B/3 − L per flavour, Eq. 44) and Y_ΔE
+  (right-handed charged leptons), Eqs. 45–46. Charged-lepton Yukawa interactions enter with reaction density
+  γ_E ≈ 5×10⁻³ T⁴/6, which is how the paper prints it (refs. [49, 50]), acting through the full matrix y_E. That
+  is, flavour decoherence is modelled by explicit Yukawa interactions, not by a commutator-damping term.
+- **Source and washout for N_j**, Eq. 48:
+  S^I = −Σ_j (E_j^{I,N} + E_j^{I,T}) γ_Nj (Y_Nj/Y^eq_Nj − 1) + ½ Σ_j (γ_Nj/Y^nor)(½{P_j, Y_Δℓ/(g_ℓζ_ℓ)} + P_j Y_Δh/(g_hζ_h)).
+  The washout acts on lepton **and Higgs** asymmetries, which is flavour coupling.
+  - The CP matrix E_j^{I,N} is Eq. 28 (it includes the lepton-number-conserving term).
+  - P_j is the tree-level projector.
+  - Decays and inverse decays only: no ΔL = 1 scatterings and no thermal corrections.
+  - Maxwell–Boltzmann statistics: γ_Nj = s Y^eq_Nj Γ_Nj K₁/K₂, with Y^eq_Nj = (45/2π⁴g*)(M_j/T)²K₂(M_j/T).
+  - N abundances: Eq. 50.
+- **Spectator effects:** Y_Δℓ = (2/15) c_B 𝟙 Tr Y_Δ̃ − Y_Δ̃ and Y_Δh = −c_H (Tr Y_Δ̃ − 2 Tr Y_ΔE), Eqs. 57–58.
+  - c_B = 1 − e^{−T_B/T} with T_B = 2.3×10¹² GeV.
+  - c_H is stepwise (Eq. 60), with the thresholds printed below Eq. 60.
+- **Output:** Y_B−L = Tr Y_Δ̃ − Tr Y_ΔE (Eq. 61). Y_B = c_sp Y_B−L with **c_sp = 0.315** (Eqs. 62–63, m_t = 173 GeV),
+  and Y_B^CMB = 8.70×10⁻¹¹.
+- **Constants:** H = 1.66 √g* T²/M_Pl with M_Pl = 1.22×10¹⁹ GeV; Y^nor = 15/(8π²g*); g_ℓ = g_h = 2, g_E = 1;
+  ζ_ℓ = ζ_E = ζ_h/2 = 1. **g* is not stated numerically.** We use 106.75, the SM value and the ULYSSES default.
+  The companion paper with the same code (arXiv:2409.03840, Eq. 3.12) uses 106.75.
+- **Initial condition:** not needed. The paper states the final Y_B−L is independent of the initial N_j
+  abundances, because the large |y| thermalises the N_j before they decay (text after Fig. 5).
+- **The run that defines the benchmark is "purely N_j contributions"** (Fig. 5, red-blue curve): no triplet
+  decays.
+
+### Inputs
+
+Fit parameters at M_GUT, Eqs. 64–65. H is diagonal and real; F is complex symmetric.
+```
+H = diag(0.000257, -0.056806, 6.73755) x 1e-3
+
+F = [[-0.001214+0.002247i,  0.005611-0.011005i, -0.091735+0.054459i],
+     [ 0.005611-0.011005i,  0.14708 +0.06613i,   0.325945-0.157876i],
+     [-0.091735+0.054459i,  0.325945-0.157876i, -1.00934 +0.29367i ]] x 1e-3
+
+r = -67.8665,  s = 0.2984 - 0.0274i,  r_nu = 22.3872,  chi_nu = 1.1016,  v_R = 1.2273e15 GeV
+```
+
+Relations: Eq. 19 after the rephasing of Eq. 20, which moves all removable phases into μ.
+- M_R = v_R F*
+- y = r (H − 3sF)*
+- y_E = (H − 3F)*
+
+Lagrangian, Eq. 18 (two-component fields):
+
+−L ⊃ ½ (M_R)_ij N_i N_j − y_iα N_i hᵀεℓ_α + (y_E)_αβ E_α h†ℓ_β + h.c.
+
+So **y has rows = heavy states and columns = lepton flavours**, and y_E has rows = E and columns = ℓ.
+
+Mass basis: M_R = U_M† M̂ U_M* and ỹ = U_M y (text above Eq. 22).
+
+Printed Yukawas, Eq. 67. y is in the N mass basis; both y and y_E are in the original lepton basis, where y_E is
+not diagonal.
+```
+y  = [[ 0.000312+0.000133i,  0.000432+0.000076i,  0.030454-0.007283i],
+      [ 0.000880+0.000816i, -0.016814-0.001377i,  0.123818+0.036829i],
+      [ 0.003090-0.005643i, -0.010841+0.016423i, -0.043428-0.498744i]]
+
+y_E = [[ 0.000390+0.000674i, -0.001683-0.003301i,  0.027521+0.016338i],
+       [-0.001683-0.003301i, -0.049805+0.019839i, -0.097783-0.047363i],
+       [ 0.027521+0.016338i, -0.097783-0.047363i,  0.976556+0.088101i]] x 1e-2
+```
+Heavy masses, Table II: M₁ = 7.14×10⁹, M₂ = 2.79×10¹¹, M₃ = 1.43×10¹² GeV.
+
+**What is fed to ULYSSES.**
+- **Primary input:** Eqs. 64–65 with Eq. 19. These carry more digits than Eq. 67 or Table II.
+  - The heavy masses are the Takagi values of v_R F*.
+  - The Yukawa is ỹ = U_M y.
+- **Cross-check:** Eq. 67.
+- **Atlas Yukawa** (rows = e, μ, τ in the charged-lepton mass basis; columns = N₁, N₂, N₃):
+  Y = B ỹ†, with B = P U_ℓ† and U_ℓ† the eigenvectors of y_E† y_E.
+  - Equivalently, Y_ν = r(H − 3sF) Takagi-rotated as in CONVENTIONS, with M = v_R F and Y_e = H − 3F.
+  - This is the conjugation the Lagrangian fixes, since y_iα N ℓ h + h.c. ↔ ℓ̄ Y N h̃ gives Y = y†. It is also
+    the one the δ rule selects (sin δ < 0; below). The conjugation is therefore final.
+  - Then × i as usual.
+- **Do not build Y from the low-energy parameters by Casas–Ibarra.** The light masses carry a type-II piece
+  (Eq. 15, r_ν term) that is not part of (Y, M). See below.
+- v = 174 GeV.
+
+### Transcription and self-consistency checks
+Published values are from Tables I and II and Eqs. 64–67, at M_GUT; there is no running between the fit and
+leptogenesis. Results of the scout's checks on 2026-12-22:
+
+| Quantity | Published | From the printed inputs | Verdict |
+|---|---|---|---|
+| y_E = (H − 3F)* vs Eq. 67 | — | max abs. difference 1×10⁻⁸ (that is, rounding) | pass |
+| y_E singular values | y_e, y_μ, y_τ = 2.77×10⁻⁶, 5.84×10⁻⁴, 9.93×10⁻³ | 2.775×10⁻⁶, 5.845×10⁻⁴, 9.933×10⁻³ | pass |
+| Takagi masses of v_R F* | 7.14×10⁹, 2.79×10¹¹, 1.43×10¹² GeV | 7.148×10⁹, 2.791×10¹¹, 1.434×10¹² GeV | pass (M₁ looks truncated rather than rounded: 0.1%. Input-rounding spread of M₁ is 7.146 to 7.149×10⁹) |
+| ỹ = U_M r(H − 3sF)* vs Eq. 67 | — | rows 2 and 3 agree up to an overall sign (a free sign of a Takagi row); max abs. difference 1×10⁻⁵ on entries up to 0.5 | pass |
+| Light ν from Eq. 15 (type I + II), v = 174 GeV | Δm²₂₁ 7.53×10⁻⁵, Δm²₃₁ 2.534×10⁻³ eV², sin²θ₁₂ 0.313, sin²θ₂₃ 0.551, sin²θ₁₃ 0.02190, sin δ −0.56, m_ν1 6.2 meV, m_β 10.8 meV, m_ββ 0.44 meV | 7.62×10⁻⁵, 2.521×10⁻³, 0.3129, 0.5533, 0.02184, −0.597 (δ = 323.3°), 6.24, 10.83, 0.439 | pass within input rounding (next rows) |
+| Rounding test: every printed input in Eqs. 64–65 varied uniformly within its last digit (20 000 to 40 000 draws) | as above | 95% ranges: Δm²₂₁/Δm²₃₁ 0.0287–0.0318 (published 0.0297), sin δ −0.64 to −0.556, sin²θ₁₃ 0.02177–0.02191, m_ν1 6.13–6.34 meV. **One draw reproduces every published value at once to within 0.9 of a half-last-digit**: 0.02973, 2.530×10⁻³, 0.3130, 0.5512, 0.02190, −0.559, 6.25 meV | pass: the table is self-consistent |
+| Majorana phases, rephasing invariants I₁,₂ of ref. [21] (Patel, arXiv:2212.04095, Eq. 11), with η from the arcsine as there | sin η₁ = −0.25, sin η₂ = −0.83 | Among draws with sin δ ∈ [−0.565, −0.555]: \|sin η₁\| = 0.245–0.252, \|sin η₂\| = 0.825–0.835 | magnitudes pass |
+
+**Majorana-phase sign.** With the conjugation that gives sin δ < 0, Eq. 11 of ref. [21] gives positive
+sin η₁,₂. The printed values are negative. This is a sign convention for η, which the paper only cites; it is
+not an inconsistency among the printed numbers. The magnitudes agree and the Lagrangian fixes the conjugation
+independently. So the δ rule (sin δ < 0) and Eq. 18 decide the conjugation, and the η signs are recorded, not
+used.
+
+**Type-I-only light masses**, for the admission code, which rebuilds m_ν from (Y, M) only:
+- Δm²₂₁ = 8.29×10⁻⁵ eV², Δm²₃₁ = 2.545×10⁻³ eV²
+- sin²θ₁₂ = 0.3035, sin²θ₂₃ = 0.5489, sin²θ₁₃ = 0.02187
+- sin δ = −0.629 (δ = 321.0°)
+- m₁ = 6.11 meV
+
+They differ from Table I because the type-II term is 2% of the type-I term (largest entries) and is absent from
+(Y, M). The admission check for this benchmark is therefore:
+1. Eq. 15 in full reproduces the table, as above.
+2. The type-I rebuild matches the values just listed to 0.1%.
+3. The chosen conjugation has sin δ < 0 (only sin δ is published).
+
+**Leptogenesis quantities.** The paper does not print K or ε for this point. These are our values, from the
+primary inputs, with m* = 1.07×10⁻³ eV (g* = 106.75):
+
+| | e | μ | τ | total |
+|---|---|---|---|---|
+| K₁α | 1.68 | 57.1 | 3825 | K₁ = 3884 |
+| K₂α | 0.88 | 9.69 | 1711 | K₂ = 1721 |
+| K₃α | 1.84 | 24.4 | 4930 | K₃ = 4956 |
+| ε₁α | 2.0×10⁻⁹ | 2.7×10⁻⁸ | 3.4×10⁻⁷ | 3.7×10⁻⁷ |
+| ε₂α | 8.9×10⁻⁷ | 8.4×10⁻⁶ | 1.98×10⁻³ | 1.99×10⁻³ |
+| ε₃α | −6.3×10⁻⁸ | −4.3×10⁻⁶ | −1.18×10⁻⁴ | −1.22×10⁻⁴ |
+
+- The ε_iα (Covi–Roulet–Vissani, atlas Y) equal the diagonal of the paper's Eq. 28 computed directly from ỹ,
+  sign included. So the conjugation chain and the paper's own CP matrix agree.
+- The traces agree with the paper's statement that N₁'s CP violation is negligible and that N₂ (with N₃) is the
+  source.
+- **The triplet term E_j^{I,T}** (Eq. 29) was evaluated at the paper's Fig. 5 values M_T = 10¹² GeV, q = 0.5,
+  ϕ = 4.76. Per flavour it is at most 1.4% of E_j^{I,N} (N₃, e); for N₂ it is 0.05% or less. So whether
+  "purely N_j" excludes it does not matter at the level of the criterion.
+
+### Published output
+- **Purely N_j contributions: Y_B = 3.1×10⁻¹¹** (text below Fig. 4, and caption of Fig. 5: "about a factor of
+  three smaller than the observed value"), positive (baryon excess). It is independent of the initial N
+  abundance (paper's statement).
+- **Comparison quantity.** To remove the sphaleron-factor convention (c_sp = 0.315 in the paper; 28/79 in
+  ULYSSES), we compare B − L:
+  - Y_B−L = 3.1×10⁻¹¹ / 0.315 = 9.84×10⁻¹¹.
+  - In the pipeline's η_B convention (η_B = 7.039 × (28/79) × Y_B−L) this is **η_B^ref = 2.46×10⁻¹⁰**.
+- Not to be used: Y_B = 8.8×10⁻¹¹ (it includes triplet decays, which the atlas does not model).
+
+### Gate criterion
+ULYSSES 3DME, with the version recorded, all three states, decays and inverse decays only, and vanishing initial
+abundance (primary). It is fed Y and M_i from the primary inputs above.
+
+**η_B > 0 and 0.5 ≤ η_B / 2.46×10⁻¹⁰ ≤ 2** (|Δlog₁₀| ≤ 0.3). That is, η_B between 1.23×10⁻¹⁰ and 4.91×10⁻¹⁰.
+
+Report, not gated:
+- the thermal-initial-abundance value (it should agree with the primary to within a few per cent, by the paper's
+  statement);
+- the 3DMEsct value;
+- the spread of η_B over 20 draws of the inputs within their last printed digit (numpy default_rng, seed 20261224), as in B1's
+  caveat.
+
+**Justification for the window.** Both calculations use the same Yukawa, masses and CP matrix, with decays and
+inverse decays only and Maxwell–Boltzmann rates. They differ in ways that the atlas's own treatment also ignores,
+and these effects are not small here:
+1. **Spectator effects and flavour coupling.** The paper includes c_B and c_H (Eqs. 57–60), and its washout
+   acts on the Higgs asymmetry. ULYSSES 3DME has neither. With K₁τ ≈ 3800 and K₁μ ≈ 57, what survives sits in
+   the e (and partly μ) direction. There, coupling to the τ washout through the Higgs asymmetry can move the
+   result by tens of per cent (compare Di Bari and King, arXiv:1507.06431, where flavour coupling changes
+   N₂-dominated results by O(1) in extreme cases).
+2. **Decoherence.** The paper models it with explicit right-handed charged-lepton asymmetries and γ_E (Eqs.
+   45–46). ULYSSES damps off-diagonal elements with Im Λ_α. M₁ = 7×10⁹ GeV is in the partly μ-coherent band,
+   where the two treatments are not identical.
+3. **Smaller items:** the unstated g*, the two-figure output, and input rounding (sin δ moves by about 7%
+   across the rounding box).
+
+A factor of 2 is the largest window PLAN Section 7 allows. It is the resolution at which atlas verdicts are
+stated, so a pass shows the three-state solver is good at that resolution. **This comparison is less
+like-for-like than B1 was meant to be** (B1's paper also had no spectators). If η_B has the right sign and lies
+a factor 2–4 outside, the investigation must look first at items 1 and 2 above. It must record what it finds;
+the window may not be widened, as for every benchmark.
+
+### Caveats
+- **Type-II admixture.** The paper's light-neutrino masses include a type-II term (r_ν/r² = 0.0049; 2% of the
+  type-I matrix). It does not enter the N-decay CP asymmetries or washouts, except through E^{I,T}, bounded
+  above at 1.4% or less. It does mean low-energy data cannot be used to rebuild Y.
+- **Sign.** Fig. 5 plots |Y_B−L|. The positive sign rests on the text value Y_B = 3.1×10⁻¹¹. It is supported by
+  the Lagrangian conjugation and the δ rule agreeing, and by our ε signs matching the paper's Eq. 28. As in B1,
+  the sign is gated.
+- **Same group as B1.** Patel is an author of both. The leptogenesis code, however, is Fong's flavour-covariant
+  code (also used by Babu, Di Bari, Fong and Saad, arXiv:2409.03840), not B1's.
+- **Version.** arXiv v1 only; the JHEP version was not checked (see above).
+
+### Candidates rejected for B1′ (in addition to the list above)
+
+| Candidate | Reason |
+|---|---|
+| Babu, Di Bari, Fong, Saad, arXiv:2409.03840 | Independent code (the same as B1′), three RHN, inputs printed (Apps. A–C), η_B numerical. But M₁ = 6.6×10⁴ GeV (NO) and 1.1×10⁴ GeV (IO), far below the atlas range; the Yukawas are also used at two different scales. |
+| Babu, Fong, Saad, arXiv:2508.14969 | Same code. M₁ = 9.0×10⁴ GeV, below range. |
+| He, Huang, Volkas, Xiao, arXiv:2609.12542 | Printed table with ε, K and η_B for four points (DME with a spectator switch). But M₁ = 4.5×10⁴ to 2.1×10⁷ GeV, near-degenerate pairs (\|ΔM\|/M < 10⁻³), and no printed matrices: they must be rebuilt from running quark or lepton masses. |
+| Kaladharan, Saad, arXiv:2308.04497 | Masses in range (5.6×10⁹, 2.13×10¹¹, 2.37×10¹¹ GeV) and Y printed in both mass bases. But: (i) the initial abundance is not stated; (ii) the printed Y and M do not reproduce the light-neutrino data without the authors' REAP running (type-I gives sin²θ₁₂ = 0.459 and sin²θ₂₃ = 0.359 against the fitted 0.304 and 0.449), so self-consistency cannot be checked; (iii) its DME and constants are the same as B1's (Eqs. 62–73 = B1 Eqs. 17–27), whose numerical output could not be reproduced. |
+| Patel, arXiv:2212.04095 | DME by B1's procedure; M₁ = 7.0×10⁶ GeV, below range. |
+| Fu, King, Marsili, Pascoli, Turner, Zhou, arXiv:2209.00021 | ULYSSES 3DME (not independent). Masses in range (BP1: 4.2×10¹¹, 5.3×10¹¹, 1.7×10¹³ GeV). Not needed as a fallback, since B1′ qualifies. |
+| Ding, King, Lu, Qu, arXiv:2206.14675 | Supersymmetric, and computed with ULYSSES. |
+| Fong, Meloni, Meroni, Nardi, arXiv:1412.4776 (not assessed under B1) | Assessed now: inputs are in another paper (Dueck and Rodejohann), and outputs are only curves against the vev ratio t_d (Figs. I–II). |
+| Di Bari, King, arXiv:1507.06431; Di Bari, Re Fiorentin, arXiv:1705.01935; Di Bari et al., arXiv:1802.07690; Di Bari, Hu, arXiv:2507.06144, 2611.16604 | SO(10)-inspired, so M₁ ≲ 10⁷–10⁸ GeV (for example 5×10⁵ GeV in 1507.06431). η_B comes from analytic or semi-analytic flavoured solutions, not a solved DME at a printed point. |
+| Kitabayashi, arXiv:2611.33862 | 200-point statistics; no single printed point. |
+| Engelhard, Grossman, Nardi, Nir, hep-ph/0612187 | Qualitative N₂ discussion; no printed point. |
+| arXiv:2502.10093, arXiv:2312.08357 | Use ULYSSES; not pursued, since B1′ qualifies. |

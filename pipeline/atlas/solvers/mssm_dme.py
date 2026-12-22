@@ -7,8 +7,11 @@
 #     Jacobian of the stiff N_i equation breaks the Radau solver for M2/M1 >~ 300. Kept as an option, OFF by
 #     default (RZ_CUT = inf), because change 4 removes the cause;
 #  4. the exact Jacobian is passed to the Radau solver (the equations are linear in the abundances), replacing
-#     scipy's finite-difference Jacobian, whose adaptive step overflowed for large mass ratios.
-# Changes 2 and 4 alter only the numerics (same equations); gate 1 is re-run to confirm the A5 results hold.
+#     scipy's finite-difference Jacobian, whose adaptive step overflowed for large mass ratios;
+#  5. m*_MSSM = 1.0e-3 eV * sqrt(228.75/106.75) * sin^2(beta): the sin^2(beta) (from m* = 8 pi v_u^2 H / M^2) was
+#     missing in A5, so K_MSSM was too small by sin^2(beta) (about 4% at tan b = 5, 1% at 10, 20% at 2).
+#     Found by the gate-2 audit (referee/gate2_B2_audit.md). This one changes the physics, not just the numerics.
+# Changes 2 and 4 alter only the numerics; change 5 corrects a physics error. Gate 1 is re-run after each.
 """MSSM version of the independent density-matrix solver (check/dme_check/mydme.py), two heavy neutrinos N_i and
 their sneutrinos, Maxwell-Boltzmann statistics, T = 0 CP asymmetries (Covi-Roulet-Vissani MSSM form).
 With susy=False it is mydme.solve exactly (validated against ULYSSES 2DME to <=0.1%, note Section 9.7).
@@ -60,7 +63,7 @@ def solve(h_sm,M,init=0,susy=False,tanb=10.0,wfac=1.0,gfac=8e-3,zmin=1e-3,zmax=1
     h_sm=np.asarray(h_sm,complex)[:,:2]; M=np.asarray(M,float)[:2]
     if susy:
         sb=np.sin(np.arctan(tanb)); h=h_sm/sb; gstar=228.75; ns=2
-        mstar=1.0e-12*np.sqrt(gstar/106.75)        # GeV; m~ below is defined with v_u, i.e. with h_sm and V
+        mstar=1.0e-12*np.sqrt(gstar/106.75)*sb**2   # GeV; ATLAS change 5: m* = 8 pi v_u^2 H/M^2 carries sin^2 b (gate-2 audit)
         conv=0.013*((8/23)/(28/79))*(106.75/228.75); yfac=1+tanb**2
     else:
         h=h_sm; gstar=106.75; ns=1; mstar=1.0e-12; conv=0.013; yfac=1.0
