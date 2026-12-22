@@ -269,6 +269,12 @@ washout systematic alone moved M₁ by up to 0.43 in log₁₀.
 - Models not reached within the budget are listed as "not run (budget)", never silently dropped.
 - If gate 1 or 2 fails, nothing new is run until the cause is found and recorded.
 
+## Seeds (fixed at freezing)
+
+- Blind cross-check sample (gate 4): seed 20261222, numpy default_rng.
+- Latin-hypercube fit-region points (Section 7): seed 20261223, numpy default_rng, per model the seed plus
+  the model's row number.
+
 ## Amendments
 
 (none yet)
