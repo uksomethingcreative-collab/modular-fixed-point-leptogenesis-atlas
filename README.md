@@ -1,6 +1,6 @@
 # Leptogenesis atlas of modular fixed-point seesaw models
 
-**Status: setting up. Nothing here is a result yet.**
+**Status: plan pre-registered and frozen** ([prereg-v1](https://doi.org/10.5281/zenodo.25510883), DOI 10.5281/zenodo.25510883). **Validation in progress; no atlas results yet.**
 
 A planned survey of thermal leptogenesis across every published lepton flavour model with modular
 symmetry in which all moduli sit exactly at fixed points and neutrino masses come from a type-I
