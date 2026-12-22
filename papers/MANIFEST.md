@@ -83,3 +83,18 @@ contain JUNO information. JUNO's θ₁₂ enters only the T12 profile, which is 
 
 **NO–IO offset used:** Δχ²(IO−NO) = 14.229, the minimum of every 1D profile in `v70.release-TByes-IO.txt`. The paper
 gives 14.2 for the analysis with ATM tables (abstract; Table 2 header).
+
+## NuFIT 6.0 tables (amendment A9: the pre-JUNO θ₁₂ profile)
+Fetched on 2026-12-22 over plain HTTP from http://www.nu-fit.org/sites/default/files/<file>. Josh Butler passed on the
+link from the site's "Available data files" section. HTTPS fails because of the site's self-signed certificate. Plain
+HTTP has no transport-level integrity check, so the files were checked as follows: each xz archive passes `xz -t`,
+and the 1D θ₁₂ projection has its minimum at sin²θ₁₂ = 0.310 on the grid. That is consistent with NuFIT 6.0's
+published 0.308 (+0.012/−0.011, arXiv:2410.05380). The IO file's θ₁₂ minimum carries the IO−NO offset (6.075).
+
+| File | SHA-256 |
+|---|---|
+| v60.release-TByes-NO.txt.xz | 852b7791b276fe46749f00478bdd524426bae4fa42e9b5536687b001f2f11b14 |
+| v60.release-TByes-IO.txt.xz | 097cce0c1045863e38a302cb787c59162078f3ee881edd67172e0e4838cbfe02 |
+| v60.release-TBoff-NO.txt.xz | 575d96a0766b095a948780fbb2260c973d538f703ff05c65f7398a610013958e |
+| v60.release-TBoff-IO.txt.xz | 1ce0c07ef6c4705d0e7ba27290cf011a56ad5f45a889fb73523b13b82000b713 |
+| v60.release-notes.pdf | 9611d5a74f62f7ac9b344bdd9d0f7256ed8056e4ee25b9d0b54b4d9582edeb41 |

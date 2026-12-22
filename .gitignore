@@ -4,3 +4,4 @@ __pycache__/
 papers/*.pdf
 papers/benchmarks/*.pdf
 papers/nufit/v70/*.xz
+papers/nufit/v60/*.xz
