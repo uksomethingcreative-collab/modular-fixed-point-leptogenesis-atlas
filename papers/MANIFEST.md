@@ -53,3 +53,16 @@ NuFIT version has been substituted. The fit stage (PLAN Section 3) waits until t
 self-signed certificate (CN = www.nu-fit.org, O = IFT Projects, issuer = itself), so TLS verification fails; the proxy
 does not carry plain HTTP, and the web-fetch tool cannot read the site either. TLS verification was not disabled. Tables
 still not obtained; nothing substituted.
+
+## NuFIT 7.0 tables (amendment A8)
+Downloaded from www.nu-fit.org by Josh Butler on 2026-12-22, because the site's self-signed certificate blocks automated
+fetching. Copied into `papers/nufit/v70/`. "TByes" means with tabulated SK atmospheric data, which is the plan's
+default; "TBoff" means without it. Each file holds the full projections, including the 1D Δχ² projections
+(T13, T12, T23, DCP, DMS, DMA) for one ordering. Paper: arXiv:2612.27390.
+
+| File | SHA-256 |
+|---|---|
+| v70.release-TByes-NO.txt.xz | ae447139816ed88d27b68620b3a7c576d5ca2ce1a58eb4a5555a72e10bb29e69 |
+| v70.release-TByes-IO.txt.xz | 5c85a0b87b836809d851067732e5e8b88cc153cb0a4c8b5bd120f9de84f6eb27 |
+| v70.release-TBoff-NO.txt.xz | 4d3532a625073b95f6be5538d3894a38cae77e464b88ee957505d6b75413d8ba |
+| v70.release-TBoff-IO.txt.xz | a85941762a81c31f80f00cb029d3129209e44f9aeaec81b67111cd4c8a527f9b |

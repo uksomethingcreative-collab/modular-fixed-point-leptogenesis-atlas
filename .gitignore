@@ -3,3 +3,4 @@ __pycache__/
 .ipynb_checkpoints/
 papers/*.pdf
 papers/benchmarks/*.pdf
+papers/nufit/v70/*.xz
