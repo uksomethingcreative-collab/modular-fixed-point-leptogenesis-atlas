@@ -21,3 +21,13 @@ PDFs are kept locally, not committed: most arXiv papers are not licensed for red
 | 2511.16348 | `cc78cbb281cae9e9e25635d1533647cc80b0544fc1431ae5fe758e2eca8f4e00` |
 | 2601.09598 | `9e63fb338165018cb79cf1c31a27f88b7ec9466d00d82a45a7aa145e2922e6bc` |
 | 2607.07865 | `0077919af1e44300cc503ff7a32b43b81e4d78b66d2f909c8b8e69c8ecfc160b` |
+
+## NuFIT tables (P3, G2 region validation; added by the admissions registrar, 22 December 2026)
+
+Downloaded 2026-12-22 into `papers/nufit/` (not committed, like the papers above). Used: Table 1 (3σ ranges, with and
+without Super-Kamiokande atmospheric data) of each.
+
+| File | Source URL | Used for | SHA-256 |
+|---|---|---|---|
+| `nufit/1811.05487.pdf` | https://arxiv.org/pdf/1811.05487 | NuFIT 4.0 (cited by 1908.02770 as [63, 64]) | `e7a334e95e237787817c8d69ac678bd162f9dfdcdec58ed6e88b628bbbbcb96e` |
+| `nufit/2410.05380.pdf` | https://arxiv.org/pdf/2410.05380 | NuFIT 6.0 (cited by 2511.16348 as [6]) | `66ff020fea48d04fe703e99559d625ed3d0bacfc36cbf619b8df16652d54194f` |
