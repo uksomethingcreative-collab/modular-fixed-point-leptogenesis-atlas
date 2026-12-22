@@ -14,3 +14,12 @@ Run 22 December 2026 (`pipeline/gate3.py`, seed 20261222). **8/8 pass.**
 | Planted duplicate (case VIII in another basis) merged; VIII and VII kept apart; same model at other heavy masses merged | pass |
 
 Extra check: the atlas CP-asymmetry matrix equals A5's independent scalar (Di Bari) form for case VIII to 2.5e-17.
+
+## Re-run after the de-duplication fix (2026-12-22)
+Two reproducers (G5/G6 and G2/G3) independently found that `dedup.same_fit` used one absolute floor across invariant
+families that scale as Ŷ, Ŷ² and Ŷ⁴. As a result, the CP invariants were never really compared. The floor is now
+applied per family (1e-3 of that family's largest member), which is the plan's stated tolerance applied family by
+family. All 8 gate-3 tests pass again, including the planted duplicate (merged) and VIII against VII (kept apart).
+Consequence: G1's provisional merge classes (from the old code) are superseded. Re-checked with the fixed code, only
+2312.09010 natural and 1910.03460 B merge. Other same-texture fits differ by 1–4% in the invariants and stay separate
+under the 1% rule; this goes to the rulings referee.

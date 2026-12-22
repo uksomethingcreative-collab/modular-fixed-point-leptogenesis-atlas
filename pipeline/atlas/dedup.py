@@ -15,16 +15,18 @@ def yhat(Y, M, v=174.0):
 
 
 def _features(Yh):
-    """Invariants of Yhat under lepton rephasing and heavy-state re-signing, for one ordering of the heavy states."""
+    """Invariants of Yhat under lepton rephasing and heavy-state re-signing, for one ordering of the heavy states.
+    Returns three families (moduli, |Yhat^dag Yhat|, CP invariants), which carry different powers of Yhat."""
     hh = Yh.conj().T @ Yh; n = Yh.shape[1]
-    f = list(np.abs(Yh).ravel()) + [abs(hh[i, j]) for i in range(n) for j in range(n)]
+    mod = list(np.abs(Yh).ravel()); hhm = [abs(hh[i, j]) for i in range(n) for j in range(n)]
+    f = []
     for a in range(3):
         for i in range(n):
             for j in range(n):
                 if i != j:
                     f.append(np.imag(np.conj(Yh[a, i]) * Yh[a, j] * hh[i, j]))
                     f.append(np.imag(np.conj(Yh[a, i]) * Yh[a, j] * hh[j, i]))
-    return np.array(f)
+    return [np.array(mod), np.array(hhm), np.array(f)]
 
 
 def same_fit(Y1, M1, Y2, M2, rtol=0.01, atol_frac=1e-3):
@@ -34,9 +36,11 @@ def same_fit(Y1, M1, Y2, M2, rtol=0.01, atol_frac=1e-3):
     if A.shape != B.shape:
         return False
     fa = _features(A)
-    scale = np.abs(fa).max()
+    # The absolute floor is 1e-3 of the largest member of each family: the families scale as Yhat, Yhat^2 and Yhat^4,
+    # so one floor across families would never compare the CP invariants (fix of 2026-12-22, reported by G5/G6).
     for perm in itertools.permutations(range(B.shape[1])):
         fb = _features(B[:, list(perm)])
-        if np.all(np.abs(fa - fb) <= np.maximum(rtol * np.abs(fa), atol_frac * scale)):
+        if all(np.all(np.abs(x - y) <= np.maximum(rtol * np.abs(x), atol_frac * max(np.abs(x).max(), 1e-300)))
+               for x, y in zip(fa, fb)):
             return True
     return False
