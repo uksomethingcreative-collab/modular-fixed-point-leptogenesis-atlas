@@ -336,3 +336,11 @@ observable is listed in the atlas. Source: `referee/reproducer_rulings.md` (A-in
 *Results seen when A5–A7 were written:* gates 1–3, and the reproducers' admission results (rebuilt mixing
 observables only). No atlas model had been run through leptogenesis, so no η_B, survivor or label of any
 atlas model was known.
+
+**A8 (22 December 2026, approved by Josh). Oscillation data: NuFIT 7.0 replaces NuFIT 6.1 (Section 3).** NuFIT 7.0
+(Esteban et al., arXiv:2612.27390, released 16 December 2026, before this plan was frozen) is the current release,
+and 6.1 was named by oversight. Every use of "NuFIT 6.1" in Sections 2–3 is replaced by NuFIT 7.0, with its default
+tables including tabulated SK atmospheric data, and its own NO–IO offset. Everything else in Section 3 is unchanged:
+JUNO's θ₁₂ stays out of the χ²; the JUNO primary (59-day) and secondary (207-day) cuts stay as written; and the fitter
+records which JUNO data NuFIT 7.0 includes. *Results seen when written:* no fit, χ² or JUNO result of any atlas model
+had been computed, and no leptogenesis had been run.
