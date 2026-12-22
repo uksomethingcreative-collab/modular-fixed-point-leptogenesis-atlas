@@ -1,0 +1,1876 @@
+{
+ "rows": [
+  {
+   "job": "mssm_I_III_0.3_10",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 3.4638958368304884e-14,
+   "seconds": 2.4639503955841064
+  },
+  {
+   "job": "mssm_I_III_0.3_30",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 2.042810365310288e-14,
+   "seconds": 2.3947927951812744
+  },
+  {
+   "job": "mssm_I_III_0.3_5",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 4.9649173661237e-13,
+   "seconds": 2.904620409011841
+  },
+  {
+   "job": "mssm_I_III_10_10",
+   "n": 8,
+   "counted": 8,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 6.590283874174929e-13,
+   "seconds": 9.838034629821777
+  },
+  {
+   "job": "mssm_I_III_10_30",
+   "n": 9,
+   "counted": 9,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 8.828493491819245e-13,
+   "seconds": 9.535121440887451
+  },
+  {
+   "job": "mssm_I_III_10_5",
+   "n": 5,
+   "counted": 5,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.2256862191861728e-13,
+   "seconds": 6.181854724884033
+  },
+  {
+   "job": "mssm_I_III_3_10",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.4050982599655981e-12,
+   "seconds": 3.8937387466430664
+  },
+  {
+   "job": "mssm_I_III_3_30",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.8385293287792592e-12,
+   "seconds": 2.8863511085510254
+  },
+  {
+   "job": "mssm_I_III_3_5",
+   "n": 6,
+   "counted": 6,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 3.749889287973929e-12,
+   "seconds": 5.548802852630615
+  },
+  {
+   "job": "mssm_I_IV_0.3_10",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 9.50350909079134e-14,
+   "seconds": 2.620642900466919
+  },
+  {
+   "job": "mssm_I_IV_0.3_30",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 5.773159728050814e-14,
+   "seconds": 1.9379351139068604
+  },
+  {
+   "job": "mssm_I_IV_0.3_5",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.8030021919912542e-13,
+   "seconds": 2.832956314086914
+  },
+  {
+   "job": "mssm_I_IV_10_10",
+   "n": 6,
+   "counted": 6,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 4.0678571622265736e-13,
+   "seconds": 6.164249897003174
+  },
+  {
+   "job": "mssm_I_IV_10_30",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 6.927791673660977e-14,
+   "seconds": 5.239598989486694
+  },
+  {
+   "job": "mssm_I_IV_10_5",
+   "n": 5,
+   "counted": 5,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 2.0676793610618915e-12,
+   "seconds": 7.205580949783325
+  },
+  {
+   "job": "mssm_I_IV_3_10",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 3.6566305539054156e-11,
+   "seconds": 3.726637601852417
+  },
+  {
+   "job": "mssm_I_IV_3_30",
+   "n": 5,
+   "counted": 5,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 2.824407374646398e-13,
+   "seconds": 5.33060359954834
+  },
+  {
+   "job": "mssm_I_IV_3_5",
+   "n": 5,
+   "counted": 5,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 4.4011017052980606e-11,
+   "seconds": 4.665757656097412
+  },
+  {
+   "job": "mssm_I_IX_0.3_10",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 5.5067062021407764e-14,
+   "seconds": 2.5223076343536377
+  },
+  {
+   "job": "mssm_I_IX_0.3_30",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 8.881784197001252e-15,
+   "seconds": 2.848135471343994
+  },
+  {
+   "job": "mssm_I_IX_0.3_5",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 9.57456336436735e-13,
+   "seconds": 2.1822822093963623
+  },
+  {
+   "job": "mssm_I_IX_0.75_10",
+   "n": 5,
+   "counted": 5,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 2.1024959551141364e-11,
+   "seconds": 5.788773536682129
+  },
+  {
+   "job": "mssm_I_IX_0.75_30",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.5774048733874224e-12,
+   "seconds": 2.5934622287750244
+  },
+  {
+   "job": "mssm_I_IX_0.75_5",
+   "n": 6,
+   "counted": 6,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 7.620570841027074e-13,
+   "seconds": 6.221725940704346
+  },
+  {
+   "job": "mssm_I_IX_3_10",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 5.400124791776761e-13,
+   "seconds": 3.1800923347473145
+  },
+  {
+   "job": "mssm_I_IX_3_30",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.120881165661558e-12,
+   "seconds": 3.0303266048431396
+  },
+  {
+   "job": "mssm_I_IX_3_5",
+   "n": 10,
+   "counted": 10,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 5.960416160633031e-09,
+   "seconds": 11.585139274597168
+  },
+  {
+   "job": "mssm_I_I_0.3_10",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 9.059419880941277e-14,
+   "seconds": 2.787405014038086
+  },
+  {
+   "job": "mssm_I_I_0.3_30",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 4.796163466380676e-14,
+   "seconds": 2.2520999908447266
+  },
+  {
+   "job": "mssm_I_I_0.3_5",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.199040866595169e-13,
+   "seconds": 2.0122714042663574
+  },
+  {
+   "job": "mssm_I_I_10_10",
+   "n": 7,
+   "counted": 7,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 2.948752353404416e-13,
+   "seconds": 7.554877281188965
+  },
+  {
+   "job": "mssm_I_I_10_30",
+   "n": 9,
+   "counted": 9,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 8.917311333789257e-13,
+   "seconds": 12.45408844947815
+  },
+  {
+   "job": "mssm_I_I_10_5",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 4.973799150320701e-14,
+   "seconds": 5.444453239440918
+  },
+  {
+   "job": "mssm_I_I_3_10",
+   "n": 5,
+   "counted": 5,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.6342482922482304e-13,
+   "seconds": 4.5568976402282715
+  },
+  {
+   "job": "mssm_I_I_3_30",
+   "n": 6,
+   "counted": 6,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 3.1441516057384433e-13,
+   "seconds": 5.471506834030151
+  },
+  {
+   "job": "mssm_I_I_3_5",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.0658141036401503e-13,
+   "seconds": 3.6566221714019775
+  },
+  {
+   "job": "mssm_V_II_0.2_10",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 2.842170943040401e-14,
+   "seconds": 4.4387123584747314
+  },
+  {
+   "job": "mssm_V_II_0.2_30",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 6.039613253960852e-14,
+   "seconds": 3.3729727268218994
+  },
+  {
+   "job": "mssm_V_II_0.2_5",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 4.085620730620576e-14,
+   "seconds": 3.946622133255005
+  },
+  {
+   "job": "mssm_V_II_0.3_10",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 2.3092638912203256e-14,
+   "seconds": 3.924835681915283
+  },
+  {
+   "job": "mssm_V_II_0.3_30",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 5.329070518200751e-15,
+   "seconds": 3.8908112049102783
+  },
+  {
+   "job": "mssm_V_II_0.3_5",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 4.440892098500626e-14,
+   "seconds": 3.63364315032959
+  },
+  {
+   "job": "mssm_V_II_0.5_10",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.9539925233402755e-14,
+   "seconds": 2.498018741607666
+  },
+  {
+   "job": "mssm_V_II_0.5_30",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 6.927791673660977e-14,
+   "seconds": 2.8074393272399902
+  },
+  {
+   "job": "mssm_V_II_0.5_5",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 4.263256414560601e-14,
+   "seconds": 3.693573474884033
+  },
+  {
+   "job": "mssm_V_II_3_10",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 8.704148513061227e-13,
+   "seconds": 2.6285650730133057
+  },
+  {
+   "job": "mssm_V_II_3_30",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.4210854715202004e-13,
+   "seconds": 2.744762420654297
+  },
+  {
+   "job": "mssm_V_II_3_5",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.859312703800242e-11,
+   "seconds": 2.191974401473999
+  },
+  {
+   "job": "mssm_V_VIII_0.1_10",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 3.197442310920451e-14,
+   "seconds": 6.036433935165405
+  },
+  {
+   "job": "mssm_V_VIII_0.1_30",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 6.572520305780927e-14,
+   "seconds": 4.186194658279419
+  },
+  {
+   "job": "mssm_V_VIII_0.1_5",
+   "n": 5,
+   "counted": 5,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 7.993605777301127e-14,
+   "seconds": 5.653514623641968
+  },
+  {
+   "job": "mssm_V_VIII_0.3_10",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 3.730349362740526e-14,
+   "seconds": 4.389296293258667
+  },
+  {
+   "job": "mssm_V_VIII_0.3_30",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 4.796163466380676e-14,
+   "seconds": 5.454952239990234
+  },
+  {
+   "job": "mssm_V_VIII_0.3_5",
+   "n": 5,
+   "counted": 5,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 3.019806626980426e-14,
+   "seconds": 6.855133295059204
+  },
+  {
+   "job": "mssm_V_VIII_0.5_10",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 4.618527782440651e-14,
+   "seconds": 4.042706727981567
+  },
+  {
+   "job": "mssm_V_VIII_0.5_30",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 3.375077994860476e-14,
+   "seconds": 2.6813437938690186
+  },
+  {
+   "job": "mssm_V_VIII_0.5_5",
+   "n": 5,
+   "counted": 5,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.794120407794253e-13,
+   "seconds": 5.040520429611206
+  },
+  {
+   "job": "mssm_V_VIII_3_10",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.0480505352461478e-13,
+   "seconds": 1.8810129165649414
+  },
+  {
+   "job": "mssm_V_VIII_3_30",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.1901590823981678e-13,
+   "seconds": 1.881037712097168
+  },
+  {
+   "job": "mssm_V_VIII_3_5",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 4.6842529854984605e-12,
+   "seconds": 1.8407478332519531
+  },
+  {
+   "job": "mssm_V_VII_0.1_10",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 2.842170943040401e-14,
+   "seconds": 4.684671878814697
+  },
+  {
+   "job": "mssm_V_VII_0.1_30",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 3.197442310920451e-14,
+   "seconds": 3.058027744293213
+  },
+  {
+   "job": "mssm_V_VII_0.1_5",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 3.730349362740526e-14,
+   "seconds": 4.157983064651489
+  },
+  {
+   "job": "mssm_V_VII_0.3_10",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 4.973799150320701e-14,
+   "seconds": 3.8936381340026855
+  },
+  {
+   "job": "mssm_V_VII_0.3_30",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.0658141036401503e-14,
+   "seconds": 3.959501028060913
+  },
+  {
+   "job": "mssm_V_VII_0.3_5",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 7.460698725481052e-14,
+   "seconds": 3.6152894496917725
+  },
+  {
+   "job": "mssm_V_VII_0.5_10",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 7.460698725481052e-14,
+   "seconds": 4.164693832397461
+  },
+  {
+   "job": "mssm_V_VII_0.5_30",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 5.1514348342607263e-14,
+   "seconds": 2.3631887435913086
+  },
+  {
+   "job": "mssm_V_VII_0.5_5",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 6.394884621840902e-14,
+   "seconds": 4.14130711555481
+  },
+  {
+   "job": "mssm_V_VII_3_10",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 5.186961971048731e-13,
+   "seconds": 2.915513038635254
+  },
+  {
+   "job": "mssm_V_VII_3_30",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 2.5224267119483557e-13,
+   "seconds": 2.129274845123291
+  },
+  {
+   "job": "mssm_V_VII_3_5",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 8.737899293009832e-12,
+   "seconds": 2.4085853099823
+  },
+  {
+   "job": "mssm_V_VI_0.1_10",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.5987211554602254e-14,
+   "seconds": 4.752460956573486
+  },
+  {
+   "job": "mssm_V_VI_0.1_30",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.4210854715202004e-14,
+   "seconds": 3.3221569061279297
+  },
+  {
+   "job": "mssm_V_VI_0.1_5",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 5.329070518200751e-15,
+   "seconds": 6.177751302719116
+  },
+  {
+   "job": "mssm_V_VI_0.3_10",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 5.684341886080802e-14,
+   "seconds": 5.05727219581604
+  },
+  {
+   "job": "mssm_V_VI_0.3_30",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 3.197442310920451e-14,
+   "seconds": 3.329834222793579
+  },
+  {
+   "job": "mssm_V_VI_0.3_5",
+   "n": 5,
+   "counted": 5,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 4.085620730620576e-14,
+   "seconds": 6.353399991989136
+  },
+  {
+   "job": "mssm_V_VI_0.5_10",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 6.217248937900877e-14,
+   "seconds": 4.699361562728882
+  },
+  {
+   "job": "mssm_V_VI_0.5_30",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.2434497875801753e-13,
+   "seconds": 3.0323803424835205
+  },
+  {
+   "job": "mssm_V_VI_0.5_5",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.509903313490213e-13,
+   "seconds": 4.505318641662598
+  },
+  {
+   "job": "mssm_V_VI_3_10",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 4.085620730620576e-14,
+   "seconds": 1.9400789737701416
+  },
+  {
+   "job": "mssm_V_VI_3_30",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 2.6645352591003757e-14,
+   "seconds": 1.9447879791259766
+  },
+  {
+   "job": "mssm_V_VI_3_5",
+   "n": 2,
+   "counted": 2,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.9308998844280723e-12,
+   "seconds": 1.9913380146026611
+  },
+  {
+   "job": "mssm_V_V_0.1_10",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 5.861977570020827e-14,
+   "seconds": 4.682359933853149
+  },
+  {
+   "job": "mssm_V_V_0.1_30",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 4.085620730620576e-14,
+   "seconds": 4.909630537033081
+  },
+  {
+   "job": "mssm_V_V_0.1_5",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.1723955140041653e-13,
+   "seconds": 4.775714874267578
+  },
+  {
+   "job": "mssm_V_V_0.3_10",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 5.5067062021407764e-14,
+   "seconds": 5.415037393569946
+  },
+  {
+   "job": "mssm_V_V_0.3_30",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 2.4868995751603507e-14,
+   "seconds": 4.183332681655884
+  },
+  {
+   "job": "mssm_V_V_0.3_5",
+   "n": 5,
+   "counted": 5,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 5.790923296444817e-13,
+   "seconds": 7.117303848266602
+  },
+  {
+   "job": "mssm_V_V_0.5_10",
+   "n": 5,
+   "counted": 5,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 5.684341886080802e-14,
+   "seconds": 4.499506950378418
+  },
+  {
+   "job": "mssm_V_V_0.5_30",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 6.927791673660977e-14,
+   "seconds": 4.002277374267578
+  },
+  {
+   "job": "mssm_V_V_0.5_5",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 6.217248937900877e-14,
+   "seconds": 5.147372484207153
+  },
+  {
+   "job": "mssm_V_V_3_10",
+   "n": 5,
+   "counted": 5,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 2.9665159217984183e-13,
+   "seconds": 7.794718027114868
+  },
+  {
+   "job": "mssm_V_V_3_30",
+   "n": 10,
+   "counted": 10,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.1013412404281553e-12,
+   "seconds": 10.676898956298828
+  },
+  {
+   "job": "mssm_V_V_3_5",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 1.8776091792460647e-12,
+   "seconds": 5.613577604293823
+  },
+  {
+   "job": "sm_extra_I",
+   "n": 288,
+   "counted": 288,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 0.00815525590540922,
+   "seconds": 39.29147696495056
+  },
+  {
+   "job": "sm_extra_IV",
+   "n": 288,
+   "counted": 288,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 0.0010849565739388112,
+   "seconds": 38.81836533546448
+  },
+  {
+   "job": "sm_extra_V",
+   "n": 288,
+   "counted": 288,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 7.103430690413859e-05,
+   "seconds": 41.60979390144348
+  },
+  {
+   "job": "sm_extra_VI",
+   "n": 288,
+   "counted": 288,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 1,
+   "max_dlog": 0.15476752659937354,
+   "seconds": 36.96750330924988
+  },
+  {
+   "job": "sm_main_II",
+   "n": 288,
+   "counted": 288,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 0.00197901628681052,
+   "seconds": 50.365267276763916
+  },
+  {
+   "job": "sm_main_III",
+   "n": 288,
+   "counted": 288,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 0.007612992954515008,
+   "seconds": 48.212867975234985
+  },
+  {
+   "job": "sm_main_IX",
+   "n": 288,
+   "counted": 288,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 0.0016048189941795243,
+   "seconds": 47.95116901397705
+  },
+  {
+   "job": "sm_main_VII",
+   "n": 288,
+   "counted": 288,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 0.004381510703002078,
+   "seconds": 49.26807260513306
+  },
+  {
+   "job": "sm_main_VIII",
+   "n": 288,
+   "counted": 288,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 0.002059555821237069,
+   "seconds": 41.6579315662384
+  },
+  {
+   "job": "trh_0_V",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 0.0069921506655212795,
+   "seconds": 2.3193721771240234
+  },
+  {
+   "job": "trh_0_VI",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 0.00511228715980927,
+   "seconds": 2.9704723358154297
+  },
+  {
+   "job": "trh_0_VIII",
+   "n": 5,
+   "counted": 5,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 0.010913788520477752,
+   "seconds": 4.898823022842407
+  },
+  {
+   "job": "trh_1_II",
+   "n": 3,
+   "counted": 3,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 0.0036575211099556526,
+   "seconds": 2.8600311279296875
+  },
+  {
+   "job": "trh_1_VII",
+   "n": 4,
+   "counted": 4,
+   "nan_ref": 0,
+   "nan_ref_new_nan": 0,
+   "fails": 0,
+   "max_dlog": 0.007069513087014201,
+   "seconds": 4.143529891967773
+  }
+ ],
+ "derived": [
+  {
+   "job": "mssm_I_III_0.3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -4.3794849885096276e-08,
+   "new": -4.379484988509282e-08,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_III_0.3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -4.303936769034618e-08,
+   "new": -4.303936769034414e-08,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_III_0.3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -4.240076463732887e-08,
+   "new": -4.240076463737729e-08,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_III_10_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.017596997624552e-10,
+   "new": 6.01759699762531e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_III_10_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.350062098660948e-10,
+   "new": 6.350062098656902e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_III_10_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.209321409075545e-10,
+   "new": 6.209321409074798e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_III_3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.11285321891675e-10,
+   "new": 6.112853218936532e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_III_3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.242900223273801e-10,
+   "new": 6.242900223276297e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_III_3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 5.950201977087628e-10,
+   "new": 5.950201977114204e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IV_0.3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -2.1996568420718416e-08,
+   "new": -2.1996568420723223e-08,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IV_0.3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -2.8531584666143324e-08,
+   "new": -2.8531584666139555e-08,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IV_0.3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -1.8175768541817088e-08,
+   "new": -1.817576854180953e-08,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IV_10_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.056352763720983e-10,
+   "new": 6.056352763722044e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IV_10_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.097554975776779e-10,
+   "new": 6.097554975776768e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IV_10_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.10255072432483e-10,
+   "new": 6.102550724315255e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IV_3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -1.0166793092429716e-10,
+   "new": -1.0166793092842801e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IV_3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 5.943390711527978e-10,
+   "new": 5.94339071152775e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IV_3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -3.588019170447815e-11,
+   "new": -3.58801917045555e-11,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IX_0.3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -7.076566664613234e-09,
+   "new": -7.076566664613676e-09,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IX_0.3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -1.360020446270933e-08,
+   "new": -1.3600204462709509e-08,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IX_0.3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -6.4599561869323096e-09,
+   "new": -6.459956186946543e-09,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IX_0.75_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -1.57215167438246e-12,
+   "new": -1.5721516744585766e-12,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IX_0.75_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -7.289867191522059e-10,
+   "new": -7.289867191495571e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IX_0.75_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 5.976542257111916e-10,
+   "new": 5.976542257112665e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IX_3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -2.3635784864421586e-10,
+   "new": -2.3635784864430824e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IX_3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -2.817795743934766e-09,
+   "new": -2.817795743934721e-09,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_IX_3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 1.6305058648748465e-11,
+   "new": 1.6305058648525e-11,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_I_0.3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -2.17929683236005e-08,
+   "new": -2.1792968323605038e-08,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_I_0.3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -1.9240938851928553e-08,
+   "new": -1.924093885193066e-08,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_I_0.3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -2.2353371940492443e-08,
+   "new": -2.235337194048628e-08,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_I_10_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.212675694150068e-10,
+   "new": 6.212675694152487e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_I_10_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.623958298805211e-10,
+   "new": 6.623958298809176e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_I_10_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.042426424846563e-10,
+   "new": 6.042426424847274e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_I_3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.294423602333279e-10,
+   "new": 6.294423602333878e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_I_3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 5.940746385384853e-10,
+   "new": 5.940746385388182e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_I_I_3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.086949106721646e-10,
+   "new": 6.086949106721738e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_II_0.2_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.153948427678209e-10,
+   "new": 6.153948427678627e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_II_0.2_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.231278447059867e-10,
+   "new": 6.231278447059516e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_II_0.2_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.196179979123404e-10,
+   "new": 6.196179979123442e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_II_0.3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.133306210316593e-10,
+   "new": 6.133306210316551e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_II_0.3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.201262357322068e-10,
+   "new": 6.20126235732209e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_II_0.3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.1454638681864e-10,
+   "new": 6.145463868185786e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_II_0.5_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.276399790475955e-10,
+   "new": 6.276399790475909e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_II_0.5_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.160154658376146e-10,
+   "new": 6.160154658375569e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_II_0.5_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.301758109073853e-10,
+   "new": 6.301758109073937e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_II_3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -1.31237082650959e-09,
+   "new": -1.3123708265099044e-09,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_II_3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -6.960793499415246e-10,
+   "new": -6.960793499414633e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_II_3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -1.0152066327649384e-09,
+   "new": -1.0152066328084012e-09,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VIII_0.1_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.139894920457192e-10,
+   "new": 6.139894920457137e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VIII_0.1_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.257416023202731e-10,
+   "new": 6.257416023201772e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VIII_0.1_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.133083728120177e-10,
+   "new": 6.133083728119026e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VIII_0.3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.179309113639792e-10,
+   "new": 6.179309113639636e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VIII_0.3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.120916453230353e-10,
+   "new": 6.120916453230557e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VIII_0.3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.179380409678393e-10,
+   "new": 6.179380409678629e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VIII_0.5_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.164708389635923e-10,
+   "new": 6.164708389636132e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VIII_0.5_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.268122408197696e-10,
+   "new": 6.26812240819734e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VIII_0.5_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.149541288015939e-10,
+   "new": 6.14954128801848e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VIII_3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -2.1449925779900148e-09,
+   "new": -2.1449925779902853e-09,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VIII_3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -4.491971528055257e-09,
+   "new": -4.491971528054175e-09,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VIII_3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -1.6030666484522943e-09,
+   "new": -1.6030666484350037e-09,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VII_0.1_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.127623314182713e-10,
+   "new": 6.127623314182781e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VII_0.1_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.231951035522022e-10,
+   "new": 6.231951035521558e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VII_0.1_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.165521575614453e-10,
+   "new": 6.165521575613918e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VII_0.3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.133811325435844e-10,
+   "new": 6.133811325435735e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VII_0.3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.185249864148531e-10,
+   "new": 6.185249864148549e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VII_0.3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.257027036741918e-10,
+   "new": 6.257027036742651e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VII_0.5_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.140741794544503e-10,
+   "new": 6.14074179454482e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VII_0.5_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.188559568640631e-10,
+   "new": 6.188559568641068e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VII_0.5_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.218587231328645e-10,
+   "new": 6.21858723132956e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VII_3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -3.088937975412696e-09,
+   "new": -3.0889379754114223e-09,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VII_3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -9.802815314088402e-10,
+   "new": -9.802815314087476e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VII_3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -4.138227116618375e-09,
+   "new": -4.138227116701633e-09,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VI_0.1_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.127316204134902e-10,
+   "new": 6.127316204135005e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VI_0.1_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.143673047338253e-10,
+   "new": 6.143673047338032e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VI_0.1_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.241079753897096e-10,
+   "new": 6.24107975389709e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VI_0.3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.19644031493567e-10,
+   "new": 6.196440314935555e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VI_0.3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.305258583267286e-10,
+   "new": 6.305258583266809e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VI_0.3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.189679778326791e-10,
+   "new": 6.189679778326554e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VI_0.5_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.175973285974706e-10,
+   "new": 6.175973285974833e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VI_0.5_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.258252947201332e-10,
+   "new": 6.258252947201217e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VI_0.5_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.230644330714865e-10,
+   "new": 6.230644330716861e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VI_3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -1.9335256971454745e-09,
+   "new": -1.9335256971456544e-09,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VI_3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -2.7015377664392753e-09,
+   "new": -2.7015377664393377e-09,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_VI_3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -3.9377802017532877e-10,
+   "new": -3.937780201735785e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_V_0.1_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.130824729808295e-10,
+   "new": 6.130824729809126e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_V_0.1_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.10244788534003e-10,
+   "new": 6.102447885339461e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_V_0.1_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.180663648818767e-10,
+   "new": 6.180663648818635e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_V_0.3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.191971025578701e-10,
+   "new": 6.191971025579226e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_V_0.3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.26510261492241e-10,
+   "new": 6.265102614922773e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_V_0.3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.196467710163126e-10,
+   "new": 6.196467710163348e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_V_0.5_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.159242772237052e-10,
+   "new": 6.159242772236234e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_V_0.5_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.128671446159671e-10,
+   "new": 6.128671446160647e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_V_0.5_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.274841623355535e-10,
+   "new": 6.274841623356e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_V_3_10",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 6.099357981284213e-10,
+   "new": 6.099357981285371e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_V_3_30",
+   "what": "M1min point eta (last bisection step)",
+   "ref": 3.3052742251205956e-10,
+   "new": 3.3052742251247827e-10,
+   "ok": true
+  },
+  {
+   "job": "mssm_V_V_3_5",
+   "what": "M1min point eta (last bisection step)",
+   "ref": -4.3685259131492694e-10,
+   "new": -4.368525913143909e-10,
+   "ok": true
+  },
+  {
+   "job": "sm_extra_I",
+   "what": "min lighter mass (GeV)",
+   "ref": 562341325190.3491,
+   "new": 562341325190.3491,
+   "ok": 1.0
+  },
+  {
+   "job": "sm_extra_IV",
+   "what": "min lighter mass (GeV)",
+   "ref": 562341325190.3491,
+   "new": 562341325190.3491,
+   "ok": 1.0
+  },
+  {
+   "job": "sm_extra_V",
+   "what": "min lighter mass (GeV)",
+   "ref": 56234132519.034904,
+   "new": 56234132519.034904,
+   "ok": 1.0
+  },
+  {
+   "job": "sm_extra_VI",
+   "what": "min lighter mass (GeV)",
+   "ref": 31622776601.683796,
+   "new": 31622776601.683796,
+   "ok": 1.0
+  },
+  {
+   "job": "sm_main_II",
+   "what": "min lighter mass (GeV)",
+   "ref": 105409255338.94598,
+   "new": 105409255338.94598,
+   "ok": 1.0
+  },
+  {
+   "job": "sm_main_III",
+   "what": "min lighter mass (GeV)",
+   "ref": 316227766016.83795,
+   "new": 316227766016.83795,
+   "ok": 1.0
+  },
+  {
+   "job": "sm_main_IX",
+   "what": "min lighter mass (GeV)",
+   "ref": 562341325190.3491,
+   "new": 562341325190.3491,
+   "ok": 1.0
+  },
+  {
+   "job": "sm_main_VII",
+   "what": "min lighter mass (GeV)",
+   "ref": 31622776601.683796,
+   "new": 31622776601.683796,
+   "ok": 1.0
+  },
+  {
+   "job": "sm_main_VIII",
+   "what": "min lighter mass (GeV)",
+   "ref": 31622776601.683796,
+   "new": 31622776601.683796,
+   "ok": 1.0
+  },
+  {
+   "job": "trh_0_V",
+   "what": "eta at T_RH,min (target 6.12e-10)",
+   "ref": 6.12e-10,
+   "new": 6.089547141327459e-10,
+   "ok": true
+  },
+  {
+   "job": "trh_0_VI",
+   "what": "eta at T_RH,min (target 6.12e-10)",
+   "ref": 6.12e-10,
+   "new": 6.115521954178963e-10,
+   "ok": true
+  },
+  {
+   "job": "trh_0_VIII",
+   "what": "eta at T_RH,min (target 6.12e-10)",
+   "ref": 6.12e-10,
+   "new": 6.133870263546248e-10,
+   "ok": true
+  },
+  {
+   "job": "trh_1_II",
+   "what": "eta at T_RH,min (target 6.12e-10)",
+   "ref": 6.12e-10,
+   "new": 6.127172806397199e-10,
+   "ok": true
+  },
+  {
+   "job": "trh_1_VII",
+   "what": "eta at T_RH,min (target 6.12e-10)",
+   "ref": 6.12e-10,
+   "new": 6.150381110641989e-10,
+   "ok": true
+  }
+ ]
+}
