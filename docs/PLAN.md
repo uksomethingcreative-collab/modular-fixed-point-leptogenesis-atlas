@@ -316,3 +316,23 @@ code preferred, complete printed inputs, numerical output, a fixed agreement cri
 independent solve of B1's printed equations (+5.3e-12 against ULYSSES's +4.4e-12) is kept as supporting, ungated
 evidence for the three-state solver. *Results seen when written:* as for A3.
 
+
+**A5 (22 December 2026, approved by Josh). Charged-lepton conjugation (Section 2; CONVENTIONS).** Whenever U_ℓ is
+complex, U_ℓ and U_ℓ* are both in the pre-listed convention set: overall conjugation may be applied before or after
+the charged-lepton rotation B. The reference order stays that of `a5_lepto.basis()`, m → (B m Bᵀ)^(*). Uniqueness
+is still required, and every model is re-admitted. Check: every new element fails A5 I–IX by at least 34× the
+tolerance, so gate 1 is unaffected. Source: `referee/reproducer_rulings.md` (A-conj).
+
+**A6 (22 December 2026, approved by Josh). Output rounding in the admission tolerance (Section 2).** Add (c): half
+a unit of the quoted observable's last printed digit. Tolerance = max((a) + (c), (b)). Source:
+`referee/reproducer_rulings.md` (A-tol).
+
+**A7 (22 December 2026, approved by Josh). Self-inconsistent quoted observables (Section 2).** A quoted observable
+is dropped from the admission test only if the paper's own other printed numbers contradict it, by more than the
+tolerance, through a model-independent relation (for example m_ββ = |Σ U_ei² m_i| from the paper's own angles,
+phases and masses). Inputs are never changed. The case is labelled "paper inconsistency", and each dropped
+observable is listed in the atlas. Source: `referee/reproducer_rulings.md` (A-incons).
+
+*Results seen when A5–A7 were written:* gates 1–3, and the reproducers' admission results (rebuilt mixing
+observables only). No atlas model had been run through leptogenesis, so no η_B, survivor or label of any
+atlas model was known.
