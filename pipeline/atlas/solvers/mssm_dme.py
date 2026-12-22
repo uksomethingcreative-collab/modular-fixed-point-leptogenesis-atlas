@@ -1,5 +1,14 @@
-# Vendored unchanged from a5-modular-leptogenesis commit 1221b18, file susy_dme/mssm_dme.py (sha256 ac52ed5494bb6f6b...).
-# Only the import line below the header may differ, to load sibling modules from this package.
+# Vendored from a5-modular-leptogenesis commit 1221b18, file susy_dme/mssm_dme.py (sha256 ac52ed5494bb6f6b...).
+# Atlas changes (gate 2, 22 December 2026; see gate2/REPORT.md), all marked "ATLAS":
+#  1. import path, to load sibling modules from this package;
+#  2. K1, K2 computed as kve(n,x) e^-x (smooth, underflow to exactly 0) instead of mydme's hard cut at x = 600;
+#  3. a heavy species i is switched off once r_i z > RZ_CUT (= 50), where its equilibrium abundance and all its
+#     source and washout terms are below e^-50 relative to their size at decay; without this, the numerical
+#     Jacobian of the stiff N_i equation breaks the Radau solver for M2/M1 >~ 300. Kept as an option, OFF by
+#     default (RZ_CUT = inf), because change 4 removes the cause;
+#  4. the exact Jacobian is passed to the Radau solver (the equations are linear in the abundances), replacing
+#     scipy's finite-difference Jacobian, whose adaptive step overflowed for large mass ratios.
+# Changes 2 and 4 alter only the numerics (same equations); gate 1 is re-run to confirm the A5 results hold.
 """MSSM version of the independent density-matrix solver (check/dme_check/mydme.py), two heavy neutrinos N_i and
 their sneutrinos, Maxwell-Boltzmann statistics, T = 0 CP asymmetries (Covi-Roulet-Vissani MSSM form).
 With susy=False it is mydme.solve exactly (validated against ULYSSES 2DME to <=0.1%, note Section 9.7).
@@ -19,7 +28,11 @@ MSSM changes, each switchable for the systematics study:
  breaking. wfac rescales the total sneutrino-era washout for the systematic study (1 = standard)."""
 import numpy as np, sys, os
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from mydme import K1, K2, xi, MPL, MTAU, MMU
+from mydme import xi, MPL, MTAU, MMU
+from scipy.special import kve as _kve
+def K1(x): return float(_kve(1, x) * np.exp(-x))   # ATLAS change 2
+def K2(x): return float(_kve(2, x) * np.exp(-x))   # ATLAS change 2
+RZ_CUT = np.inf   # ATLAS change 3 (switched off: not needed once change 4 is in)
 from scipy.integrate import solve_ivp
 from scipy.special import kve
 V=174.0
@@ -69,6 +82,7 @@ def solve(h_sm,M,init=0,susy=False,tanb=10.0,wfac=1.0,gfac=8e-3,zmin=1e-3,zmax=1
     def rhs(z,y):
         N=y[:2]; n=(y[2:11]+1j*y[11:20]).reshape(3,3); dN=np.zeros(2); dn=np.zeros((3,3),complex)
         for i in range(1 if decouple2 else 2):
+            if r[i]*z > RZ_CUT: continue   # ATLAS change 3
             dN[i]=-D(Kd[i],i,z)*(N[i]-Neq(i,z))
             dn+=ns*eps[i]*D(Kd[i],i,z)*(N[i]-Neq(i,z)) - wfac*ns*0.5*W(Kw[i],i,z)*(P[i]@n+n@P[i])
         dn-=gt*cm(It,cm(It,n))+gm*cm(Im_,cm(Im_,n))
@@ -76,5 +90,10 @@ def solve(h_sm,M,init=0,susy=False,tanb=10.0,wfac=1.0,gfac=8e-3,zmin=1e-3,zmax=1
     y0=np.zeros(20)
     if init==1: y0[0]=Neq(0,zmin); y0[1]=Neq(1,zmin)
     if N0 is not None: y0[0]=N0[0]; y0[1]=N0[1]     # per species, in units where relativistic equilibrium = 3/4
-    s=solve_ivp(rhs,(zmin,zmax),y0,method='Radau',rtol=rtol,atol=atol)
+    def jac(z,y):   # ATLAS change 4: the system is linear in y, so its exact Jacobian is A(z) = rhs(z, e_k) - rhs(z, 0)
+        f0=rhs(z,np.zeros(20)); J=np.empty((20,20))
+        for k in range(20):
+            e=np.zeros(20); e[k]=1.0; J[:,k]=rhs(z,e)-f0
+        return J
+    s=solve_ivp(rhs,(zmin,zmax),y0,method='Radau',rtol=rtol,atol=atol,jac=jac)
     return conv*np.trace((s.y[2:11,-1]+1j*s.y[11:20,-1]).reshape(3,3)).real
