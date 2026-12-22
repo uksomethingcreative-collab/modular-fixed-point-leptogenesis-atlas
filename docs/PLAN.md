@@ -1,11 +1,14 @@
-# Pre-registered plan (draft v0.3, 22 December 2026)
+# Pre-registered plan (draft v0.4, 22 December 2026)
 
 v0.2 answered the first referee round (`referee/plan_v0.1_A.md`, physics; `referee/plan_v0.1_B.md`,
 method). v0.3 answers the second (`referee/plan_v0.2_round2.md`, items N1–N10), with two decisions by Josh:
 supersymmetric three-heavy-neutrino models use the SM solver as a labelled proxy in v1 (a three-state MSSM
-solver is deferred to v2), and the radiative correction for zero-at-tree-level models is dropped. This file is authoritative: where `SCOPE.md`, `TEAM.md` or `GROUPS.md` differ, this file wins.
+solver is deferred to v2), and the radiative correction for zero-at-tree-level models is dropped. v0.4 adds
+the round-3 fixes (`referee/plan_v0.3_round3.md`, S1–S4 and minor items m-a to m-j). This file is authoritative: where `SCOPE.md`, `TEAM.md` or `GROUPS.md` differ, this file wins.
 
-**Freezing.** After a second referee pass and Josh's sign-off, the commit is tagged `prereg-v1`. Nothing new
+**Freezing.** After Josh's sign-off, the commit is tagged `prereg-v1`. The tag must contain
+`pipeline/CONVENTIONS.md`, `pipeline/BENCHMARKS.md` (the chosen three-heavy-neutrino and MSSM benchmarks) and
+the two random seeds (cross-check sample, Latin-hypercube points), all written before the tag. Nothing new
 is computed before the tag exists. After that, changes go only through dated amendments at the end of this
 file. Each amendment states which results had been seen when it was written and needs Josh's sign-off.
 Any result it affects is reported under both the old and the new rule.
@@ -20,12 +23,22 @@ models, each gravitino category?
 **Outputs.**
 1. The atlas table: one row per distinct model (Section 4), with its admission status, χ² and JUNO pulls,
    tree-level CP status, leptogenesis verdict, ordering and minimum M₁, minimum T_RH, a verdict per
-   gravitino category, tier flags, all labels from Section 7, and its predictions (δ, sin²θ₂₃, m_ββ, mass
-   ordering).
+   gravitino category, tier flags, all labels from Section 7, and its predictions (δ, sin²θ₂₃, m_ββ, Σm_ν,
+   mass ordering). 2111.05674's row is labelled "indicative".
 2. The validated pipeline: model files plus the leptogenesis runner.
 3. The descriptive map of Section 9.
 4. A list of every case with its status, including "not reproducible", "convention-ambiguous" and "not run
    (budget)".
+
+**What v1 can and cannot claim (consequences of the two decisions).** The census has 11 supersymmetric
+three-heavy-neutrino cases (G2: 3, G4: 4, G5: 2, G9 Model B: 1, G10: 1). About 9 are expected to be zero at
+tree level and about 2 to be SM proxy; the counts are updated after the pre-screen.
+- SM-proxy rows and zero-at-tree-level rows are **never survivors** in any category, including split
+  supersymmetry. They are shown in the table with their own status: "SM proxy" or "not assessed beyond tree
+  level".
+- Zero-at-tree-level models are **not failures** and are excluded from every denominator. Exactly degenerate
+  heavy states are the standard setting for resonant leptogenesis, which v1 does not compute.
+- The supersymmetric survivor set in v1 contains two-heavy-neutrino models only, and the atlas says so.
 
 ## 2. Conventions and admission
 
@@ -34,9 +47,13 @@ models, each gravitino category?
   factorisation when M_R is not diagonal), PDG parametrisation, and the ULYSSES conjugation convention as in
   the A5 analysis. Conventions change only by editing that file, the change applies to every model, and
   every model is then re-admitted.
+- **Benchmark (the point where survival is decided).** The paper's admitted best-fit point, unless it lies
+  more than Δχ² = 9 from our own NuFIT 6.1 minimum (Section 3), in which case our minimum is used and the row
+  is flagged "re-fitted". For "paper-fit" models, the paper's point. "The benchmark's ordering and ratio" means
+  the ordering and ratio at which the benchmark's minimum M₁ is reached.
 - **Pre-listed convention set.** Each case is rebuilt under a fixed, finite set of conventions tried
-  automatically: overall complex conjugation; the six charged-lepton permutations; the paper's stated
-  rephasing. Nothing outside this set may be tried.
+  automatically: overall complex conjugation; the six charged-lepton permutations; Y versus Yᵀ; the paper's
+  stated rephasing. Nothing outside this set may be tried.
 - **Admission test.** At the paper's best fit, the rebuild must reproduce every observable the paper quotes
   (sin²θ₁₂, sin²θ₁₃, sin²θ₂₃, δ, mass ratios or masses, m_ββ where given). The tolerance is the larger of
   (a) the change in the observable when every input is varied within its last quoted digit, and (b) 0.5°
@@ -47,22 +64,31 @@ models, each gravitino category?
 - **GUT-scale fits.** The admission test uses the paper's stated running. For leptogenesis, the paper's
   high-scale Yukawa matrix is used without further running (no MSSM running code with heavy-neutrino
   thresholds exists in this project), labelled "high-scale Yukawa, not run". These models are run at the
-  paper's own best fit only (labelled "paper-fit"); their fit region is not explored.
+  paper's own best fit only (labelled "paper-fit"); their fit region is not explored. Their fit and JUNO cuts
+  use the paper's quoted low-scale predictions (one point, no interval). No model's Yukawa matrix is run from
+  its fit scale to M_i in v1.
 
 ## 3. Goodness of fit and JUNO
 
 - **Data.** NuFIT 6.1 for sin²θ₁₃, sin²θ₂₃, δ and both Δm². Before any run, check whether NuFIT 6.1
   already includes JUNO data and record the answer. JUNO's θ₁₂ is kept out of the χ² and tested separately.
 - **χ².** The sum of NuFIT 6.1's one-dimensional Δχ² profiles for sin²θ₁₃, sin²θ₂₃, δ, Δm²₂₁ and Δm²₃ℓ, for
-  the model's mass ordering, with NuFIT's offset between the orderings included. The best fit is our own
+  the model's mass ordering. For inverted ordering, the NuFIT offset between the orderings is removed from
+  each profile and added once. The profiles used include Super-Kamiokande atmospheric data (NuFIT's default
+  "with SK" tables). Summing 1D profiles is an approximation to the full fit, stated as such. The best fit is our own
   re-minimisation over the model's parameters, started from the paper's best fit.
 - **Absolute fit cut** (independent of degrees of freedom): at that best fit, each of the five observables
-  lies within its NuFIT 6.1 3σ range. Failures are reported, not counted as survivors.
+  lies within its NuFIT 6.1 3σ range. Failures are reported, not counted as survivors. The cut is
+  deliberately lenient, so the χ² value is reported beside it for every model.
+- **Low predictivity** (tier flag): a model with five or more free real parameters in its light-neutrino fit.
 - **Fit region.** Points with Δχ² ≤ 9 from the model's own minimum, using the same χ². The quantities that
   decide pass or fail (the extremes of sin²θ₁₂ and δ) are found by constrained optimisation, not sampling.
+  The 16 Latin-hypercube points of Section 7 are drawn in the region's bounding box, keeping the first 16
+  inside Δχ² ≤ 9 (seeded).
   Not done for "paper-fit" models (Section 2).
 - **JUNO cut (primary).** The published 59-day result, sin²θ₁₂ = 0.3092 ± 0.0087. A model passes if the
-  minimum or maximum of its predicted sin²θ₁₂ over its fit region (found by optimisation) lies within 3σ.
+  interval [minimum, maximum] of its predicted sin²θ₁₂ over its fit region (found by optimisation) overlaps
+  the 3σ band.
   When JUNO publishes the 207-day result in a journal or on arXiv, a dated amendment makes it primary.
 - **JUNO (secondary).** The 207-day preliminary result, 0.3036 ± 0.0064. Every model's pull against both
   values is reported. Models whose status differs between the two are flagged.
@@ -72,11 +98,20 @@ models, each gravitino category?
 - **Same structure:** two cases share a structure if they have the same modular group, fixed points,
   representations and weights in the neutrino sector, and so the same Dirac and right-handed matrices up to
   basis choice and free parameters.
-- **Same fit:** the light-neutrino fit fixes, for each heavy state, the combination Ŷ = Y·diag(M_i)^(−1/2),
-  which does not depend on the scanned heavy masses. Two cases of one structure are merged only if their
+- **Free ratios and the rescaling rule.** Define Ŷ = v Y diag(M_i)^(−1/2) in the heavy-mass basis (v = v_u for
+  supersymmetric models, so Ŷ does not depend on tan β). A heavy-mass ratio is **free** only if the model's
+  own couplings can absorb it by a pure rescaling of the matching column in the mass basis. Then Ŷ is fixed by
+  the light-neutrino fit, and the scan sets Y = Ŷ diag(M_i)^(1/2)/v. Otherwise the ratio is **fixed** (set by
+  the model) or **natural-range** (a model parameter not fixed by oscillations, such as 1812.05620's
+  right-handed parameters or 2103.16311's weighton). For natural-range ratios, the stated or natural range is
+  scanned, Ŷ is recomputed at every point, and the row is labelled. Each reproducer records every ratio as
+  fixed, natural-range or free.
+- **Same fit:** for free ratios, Ŷ does not depend on the scanned heavy masses. Two cases of one structure are merged only if their
   Ŷ matrices at the best fit agree to 1% up to rephasing of lepton fields and permutation of heavy states,
-  compared through invariants: the column moduli |Ŷ_αi| (columns sorted), and every flavoured CP invariant
-  Im[Ŷ*_αi Ŷ_αj (Ŷ†Ŷ)_ij] divided by the largest. Fixed heavy-mass ratios must also agree.
+  compared through invariants: the column moduli |Ŷ_αi| (columns sorted), |(Ŷ†Ŷ)ᵢⱼ|, and every flavoured CP
+  invariant Im[Ŷ*_αi Ŷ_αj (Ŷ†Ŷ)ᵢⱼ] and Im[Ŷ*_αi Ŷ_αj (Ŷ†Ŷ)ⱼᵢ]. The tolerance is 1% relative or 10⁻³ of the
+  largest, whichever is larger, so that texture zeros compare cleanly. Heavy states may be re-signed but not
+  freely rephased. Fixed ratios must also agree. Cases are compared only after the ratio classification.
 - **Counting unit:** one atlas row per distinct Ŷ class. Structures with several distinct fits give several
   rows, grouped together. Survivor counts are given by row, by structure and by paper.
 - A planted duplicate (one case entered twice under different bases) must be merged by the procedure
@@ -84,12 +119,18 @@ models, each gravitino category?
 
 ## 5. Tree-level CP pre-screen (before any run)
 
-For every admitted model, compute analytically and numerically the CP invariants:
+First test for degeneracy: full degeneracy of all heavy states, or a degenerate pair among three. Within a
+degenerate subspace the basis is arbitrary, so the pair's mutual terms are set to zero and only the
+remaining terms are evaluated. Then compute, in the heavy-mass basis, the full flavoured asymmetry matrix
+ε⁽ⁱ⁾_αβ (both loop terms, every α, β and i), and record these CP invariants:
 - **unflavoured:** Im[(Y†Y)ᵢⱼ²] for i ≠ j (vanish, for example, when Y†Y is real);
 - **flavoured:** Im[Y*_αi Y_αj (Y†Y)ᵢⱼ] and Im[Y*_αi Y_αj (Y†Y)ⱼᵢ] for every flavour α and i ≠ j.
 
 Outcomes:
-- **"zero at tree level"** if every flavoured invariant vanishes (for example Y†Y ∝ 1, a Dirac matrix
+- **Zero threshold:** an element counts as zero if it is below 10⁻¹² of the Davidson–Ibarra value at the
+  same M₁. The pre-screen is evaluated at the benchmark and at the fit-region extreme points; a structural
+  zero must vanish at all of them.
+- **"zero at tree level"** if every element of ε⁽ⁱ⁾_αβ vanishes (for example Y†Y ∝ 1, a Dirac matrix
   proportional to a unitary or permutation matrix), or if the heavy states are exactly degenerate. Reported,
   not counted as survivors, and not run further. No radiative or resonant correction is computed in v1; the
   atlas states that such a model would need one.
@@ -97,7 +138,8 @@ Outcomes:
   Y†Y real with complex Y). These are run normally: the primary treatment is flavoured.
 
 Groups G2, G4, G9 (Model B) and G10 are expected to contain zero-at-tree-level cases; 1812.05620 is expected
-to be "flavoured only".
+to be "flavoured only". 2212.10666 is recorded as zero for two separate reasons (exact degeneracy and real
+couplings).
 
 ## 6. Leptogenesis
 
@@ -121,19 +163,31 @@ to be "flavoured only".
     ratios). Then bisection in M₁ to 0.05 in log₁₀ to find the minimum M₁ for each ordering.
   - Perturbativity: every |Y_ij| ≤ 1 at every point, or the point is excluded.
   - A minimum at the edge of the scan is reported as "≤ 10⁸ GeV" (or "at upper edge"), not as a value.
-- **Success.** η_B ≥ 6.1×10⁻¹⁰, with the sign fixed by the model's own predicted δ, at two neighbouring grid
-  points with the same sign. Neighbouring means one step apart along any scanned direction (a ratio
-  axis, or M₁ when no ratio is free). Two points on opposite sides of the excluded window are not
-  neighbours.
+- **Success.** η_B ≥ 6.1×10⁻¹⁰ with the sign fixed by the model's own predicted δ.
+  - A **ratio point** (one value of each free ratio) succeeds if success occurs at some M₁ grid value up to the
+    cap, with every |Y_ij| ≤ 1, and the M₁ bracket used for bisection contains no sign change.
+  - A model succeeds for an ordering if two ratio points one step apart, on the same side of every excluded
+    window, both succeed. With no free ratio, two consecutive M₁ grid values must both succeed. In that case
+    the test is close to automatic (η_B grows with M₁ within a regime), which is acceptable because the ratio
+    is then a prediction of the model.
+  - Windows narrower than one grid step fail by design.
+  - The bisection bracket is the last failing and first succeeding coarse M₁ value. Near any sign change in a
+    ratio, the ratio grid is refined once by a factor of 2.
 - **Supersymmetric models (two heavy states).** The minimum reheating temperature T_RH,min is computed
   directly (as in the A5 note, Section 5.2), not set equal to M₁. Two gravitino categories, each with a
   pass rule:
-  - **Mini-split** (m₃/₂ ≈ 0.1–1 PeV, higgsino LSP at or above LEP's 100 GeV floor): pass if
-    T_RH,min ≤ 1.4×10¹⁰ GeV. This is the value at which gravitino decays give Ω_LSP h² = 0.12 for a 100 GeV
-    LSP with production coefficient c = 3.2 (A5 note Section 5.2). The thresholds for c = 2.3 and c = 4.5
-    are reported as labels.
+  - **Mini-split:** the gravitino decays before nucleosynthesis, but too late for LSP annihilation to erase
+    the LSPs it produces (m₃/₂ ≈ 0.1–1 PeV), with a higgsino LSP at or above LEP's 100 GeV floor. Pass if
+    T_RH,min ≤ 1.37×10¹⁰ GeV. This is the value at which gravitino decays give Ω_LSP h² = 0.12 for a 100 GeV
+    LSP with production coefficient c = 3.2 (A5 note Section 5.2). The thresholds for c = 2.3
+    (≈ 1.9×10¹⁰ GeV) and c = 4.5 (≈ 1.0×10¹⁰ GeV) are reported as labels, and T_RH,min is also computed at
+    tan β = 2 as a label, since A5 found shifts of about 30%.
   - **Split** (m₃/₂ ≳ 2 PeV for a higgsino LSP, ≳ 40 PeV for a wino LSP): no reheating bound; the verdict
     equals the leptogenesis verdict.
+  - The 1–2 PeV range between the two categories depends on factor-2 estimates (A5's edges) and is reported
+    as ambiguous. A light-gravitino category (T_RH ≲ 10⁶ GeV) is not included: it fails by construction,
+    because the scan starts at 10⁸ GeV.
+  - Instant reheating makes T_RH,min an upper estimate; this is stated.
   No single category is the headline. Survivor counts are given per category.
 
 ## 7. Survivors and labels
@@ -151,11 +205,17 @@ M₁ (or T_RH,min) moves by more than 0.3 in log₁₀. Being near threshold at 
 - **treatment-dependent:** the verdict changes with thermal initial abundance, the Boltzmann cross-check
   (only where valid; for MSSM models, the A5 patched 2BE2F/2BE3F, two heavy states only), or ΔL = 1
   scatterings (ULYSSES 3DMEsct, SM only; for MSSM models this check is "not available");
-- **tan β-dependent:** the verdict differs at tan β = 5 or 30;
+- **tan β-dependent:** the verdict differs at tan β = 2 or 30;
+- **decoherence-dependent:** the verdict differs with the flavour decoherence rates scaled by 0.3 or 3;
 - **washout-dependent:** the verdict differs with the sneutrino washout factor at 4/3 or 4;
-- **resonant only:** success only inside |x − 1| < 0.1 (from a separate resonant run, reported apart).
+- (No "resonant only" label in v1: no resonant solver is used, in line with the decision to drop resonant and
+  radiative corrections.)
 
-Systematics are run on the coarse grid along the M₁ direction at the benchmark's ordering and ratio.
+**How systematics are run.** For each systematic, the minimum M₁ (or T_RH,min) is re-bisected to 0.05 in log₁₀ at
+the benchmark's ordering and ratio, starting from the primary bracket. "Changes the verdict" then means: the
+sign flips, there is no success up to the cap, or the minimum moves by more than 0.3 in log₁₀ (this replaces
+the general rule above for systematics). Many supersymmetric rows are expected to be washout-dependent: A5's
+washout systematic alone moved M₁ by up to 0.43 in log₁₀.
 
 ## 8. Validation gates (each must pass before the next step)
 
@@ -180,11 +240,12 @@ Systematics are run on the coarse grid along the M₁ direction at the benchmark
 
 - All admitted models are plotted in the (δ, sin²θ₂₃) plane, failures and survivors in different symbols,
   with each model's fit-region extent, separately for each heavy ordering. The CP-conjugate image
-  (δ → 360° − δ) of each model is shown too. Its required ordering is not assumed: it is the ordering
-  found by running the conjugate model, which is cheap. All patterns are conditional on the primary
+  (δ → 360° − δ) of each model is shown too. Its required ordering is read from the existing runs, since the
+  conjugate model's η_B is −η_B of the original at every point, with one rerun per group as a check. All patterns are conditional on the primary
   treatment, and the map says so.
 - **Candidate patterns, fixed now:** (P1) the sign of sin δ among survivors that need a given ordering,
-  labelled as partly built in, since conjugation links the two; (P2) the octant of θ₂₃ among survivors;
+  labelled as partly built in, since conjugation links the two, and compared only between structures with
+  the same named heavy states; (P2) the octant of θ₂₃ among survivors;
   (P3) whether survivors avoid any δ quadrant.
 - A candidate pattern is reported as holding only if it holds for survivors from at least three different
   groups and at least three different papers. All three outcomes are reported whatever they are, with
@@ -201,6 +262,9 @@ Systematics are run on the coarse grid along the M₁ direction at the benchmark
   (4) labels (fit region and systematics).
   Within a phase the order is gates 1–3, then G7 (X–XIV), G1, G2–G6, G9–G11, G8. If the budget runs out,
   later phases are cut, never earlier ones.
+- **Phase 2 has its own share:** 200 of the 300 core-hours. If, after G7–G11, phase 2 is projected to overrun,
+  G8 is run on a 0.5-in-log₁₀ grid. If that still overruns, a seeded random subset of G8 is run. The rest are
+  listed as "not run (budget)".
 - **Lean mode:** models failing the fit or JUNO cut, and low-predictivity models, stop after phase 2.
 - Models not reached within the budget are listed as "not run (budget)", never silently dropped.
 - If gate 1 or 2 fails, nothing new is run until the cause is found and recorded.
