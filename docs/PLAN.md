@@ -299,3 +299,20 @@ reason. The G8 fallbacks (0.5-in-log₁₀ grid, then a seeded subset) are no lo
 Their trigger is now a run that is impractical on the available machines, recorded with its reason if it is
 used. Core-hours are still recorded per run. *Results seen when written:* gate 1 only; no atlas model had been
 run. This amendment removes a limit; it changes no survivor rule and no criterion.
+
+**A3 (22 December 2026, approved by Josh). Reading of B3 criterion 2.** "Equal to their Eqs. 24–25" is read up
+to the overall sign convention of ε: the paper defines ε with the opposite sign and its Y_B formula carries the
+compensating sign, so both conventions give a positive baryon asymmetry. Magnitudes must still agree to 1% (they
+agree to better than 0.1%). *Results seen when written:* gate 1, gate 3, and the gate 2 runs recorded in
+`gate2/REPORT.md` (interim). No atlas model had been run.
+
+**A4 (22 December 2026, approved by Josh). Replace benchmark B1.** B1 (Mummidi and Patel, arXiv:2109.04050) failed
+its criterion (η_B / 4.2e-10 = 0.01). An independent investigation (`referee/gate2_B1_investigation.md`) found the
+cause in the benchmark: the paper's Table I is not self-consistent, and its numerical η_B cannot be reproduced from
+its own printed equations, while our Yukawa matrix is confirmed by the paper's own analytic Eq. 45 (+6.10e-10). The
+failed result stays on record in `gate2/REPORT.md`. B1 is replaced by a new three-heavy-neutrino benchmark, chosen
+and transcribed by a scout **before it is run**, under the same rules as the original BENCHMARKS.md (independent
+code preferred, complete printed inputs, numerical output, a fixed agreement criterion). The investigator's
+independent solve of B1's printed equations (+5.3e-12 against ULYSSES's +4.4e-12) is kept as supporting, ungated
+evidence for the three-state solver. *Results seen when written:* as for A3.
+
