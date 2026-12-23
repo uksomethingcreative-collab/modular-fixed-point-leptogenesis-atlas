@@ -16,7 +16,7 @@ for rid in REG['rows']:
         raise SystemExit('missing ' + rid)
     rows[rid] = json.load(open(p))
 
-LABEL = dict(T13='sin2t13', T23='sin2t23', DCP='delta', DMS='Dm21', DMA='Dm3l')
+LABEL = dict(T13='sin2t13', T23='sin2t23', DCP='delta', DMS='Dm21', DMA='Dm3l', T12='sin2t12')
 meta = dict(nufit='NuFIT 7.0 (arXiv:2612.27390), papers/nufit/v70/v70.release-TByes-{NO,IO}.txt.xz, 1D projections',
             offset_IO_minus_NO=NF.offset, ranges_3sigma=NF.ranges, juno_primary=JUNO_PRIMARY,
             juno_secondary=JUNO_SECONDARY, seed_base=20261223,
@@ -30,12 +30,12 @@ def f3(x):
 
 L = []
 A = L.append
-A('# Fit stage: goodness of fit, fit regions and JUNO cuts (PLAN Section 3, amendment A8)\n')
+A('# Fit stage: goodness of fit, fit regions and JUNO cuts (PLAN Section 3, amendments A8 and A9)\n')
 A('Written by the fitter, 22 December 2026, with `pipeline/fit/` (`nufit.py`, `rowmodels.py`, `fit.py`, `run_rows.py`, '
   '`write_outputs.py`). Machine-readable copy, with every row\'s benchmark parameters and Yhat, its four extreme points '
   'and its 16 Latin-hypercube points: `models/fit.json`. No leptogenesis was run and no gate leptogenesis number was '
   'read.\n')
-A('*Results seen when written:* the registry (admission, pre-screen), the rulings, PLAN amendments A1-A8; no '
+A('*Results seen when written:* the registry (admission, pre-screen), the rulings, PLAN amendments A1-A9, and the provisional NuFIT 7.0 fit stage that A9 replaces; no '
   'leptogenesis result of any atlas model.\n')
 A('## Data\n')
 A('- **NuFIT 7.0** (arXiv:2612.27390, A8), tables `papers/nufit/v70/v70.release-TByes-{NO,IO}.txt.xz` (with tabulated '
@@ -43,36 +43,45 @@ A('- **NuFIT 7.0** (arXiv:2612.27390, A8), tables `papers/nufit/v70/v70.release-
   'Δm²₃₂ for IO, 10⁻³ eV²) are used, interpolated with monotone cubics. Hashes in `papers/MANIFEST.md` (checked).')
 A('- **JUNO in NuFIT 7.0:** the JUNO 207.2-day spectrum (156 data points) is in the global fit (paper Sec. 1, Sec. 3, '
   'App. A), both in the "12" sector and, through RMBL+J, in Δm²₃ℓ and the mass-ordering preference. So the Δm²₂₁ and '
-  'Δm²₃ℓ profiles and the NO-IO offset used here contain JUNO data; the θ₁₂ profile (which also contains it) is not in '
-  'the χ².')
+  'Δm²₃ℓ profiles and the NO-IO offset used here contain JUNO data. The 7.0 θ₁₂ profile (which also contains it) is not '
+  'used.')
+A('- **NuFIT 6.0 sin²θ₁₂ profile (A9):** `papers/nufit/v60/v60.release-TByes-{NO,IO}.txt.xz`, section "T12 projection" '
+  '(solar plus KamLAND, before JUNO), for the point\'s ordering, minus that profile\'s own minimum (the 6.0 IO profile '
+  'carries the 6.0 IO−NO offset, %.3f). Hashes re-checked against `papers/MANIFEST.md`.' % NF.t12_60_min['IO'])
 A('- **NO-IO offset:** Δχ²(IO−NO) = %.3f, the common minimum of all IO 1D profiles in the TByes-IO table; the paper '
   'quotes 14.2 (abstract; Table 2, "with ATM-tables"). For IO points the offset is removed from each of the five '
-  'profiles and added once.' % NF.offset)
-A('- **χ²** = sum of the five 1D profiles (an approximation to the full fit, PLAN Section 3).\n')
-A('3σ ranges (Δχ² ≤ 9 from each ordering\'s own minimum), from the profiles; they agree with the paper\'s Table 2 '
-  '("with ATM-tables") to its printed digits:\n')
-A('| Ordering | sin²θ₁₃ | sin²θ₂₃ | δ (°) | Δm²₂₁ (10⁻⁵ eV²) | Δm²₃ℓ (10⁻³ eV²) | sin²θ₁₂ (not in χ²) |')
-A('|---|---|---|---|---|---|---|')
+  'NuFIT 7.0 profiles and added once; the 6.0 θ₁₂ term carries no offset.' % NF.offset)
+A('- **χ²** = sum of six 1D profiles: NuFIT 7.0 sin²θ₁₃, sin²θ₂₃, δ, Δm²₂₁, Δm²₃ℓ, and NuFIT 6.0 sin²θ₁₂ (A9). An '
+  'approximation to the full fit, PLAN Section 3.\n')
+A('3σ ranges (Δχ² ≤ 9 from each ordering\'s own minimum), from the profiles. The five 7.0 ranges agree with the 7.0 '
+  'paper\'s Table 2 ("with ATM-tables") to its printed digits; the 6.0 sin²θ₁₂ range agrees with NuFIT 6.0 '
+  '(0.275 → 0.345). The NuFIT 7.0 sin²θ₁₂ range (with JUNO) is shown for information only:\n')
+A('| Ordering | sin²θ₁₃ | sin²θ₂₃ | δ (°) | Δm²₂₁ (10⁻⁵ eV²) | Δm²₃ℓ (10⁻³ eV²) | sin²θ₁₂ (NuFIT 6.0, in χ² and cut) | sin²θ₁₂ (NuFIT 7.0, not used) |')
+A('|---|---|---|---|---|---|---|---|')
 for o in ('NO', 'IO'):
     r = NF.ranges[o]
     dp = r['DCP']['pieces']
     dtxt = ' ∪ '.join('[%.1f, %.1f]' % (a % 360 if a < 0 else a, b % 360 if b < 0 else b) for a, b in
                       sorted(dp, key=lambda t: t[0] % 360)) if o == 'IO' else '[%.1f, 360) ∪ [0, %.1f]' % (dp[1][0], dp[0][1])
-    A('| %s | %.5f → %.5f | %.4f → %.4f | %s | %.3f → %.3f | %.4f → %.4f | %.4f → %.4f |' % (
+    A('| %s | %.5f → %.5f | %.4f → %.4f | %s | %.3f → %.3f | %.4f → %.4f | %.4f → %.4f | %.4f → %.4f |' % (
         o, r['T13']['lo'], r['T13']['hi'], r['T23']['lo'], r['T23']['hi'], dtxt, 10 ** r['DMS']['lo'] * 1e5,
-        10 ** r['DMS']['hi'] * 1e5, r['DMA']['lo'], r['DMA']['hi'], r['T12']['lo'], r['T12']['hi']))
+        10 ** r['DMS']['hi'] * 1e5, r['DMA']['lo'], r['DMA']['hi'], r['T12']['lo'], r['T12']['hi'],
+        NF.ranges70_t12[o]['lo'], NF.ranges70_t12[o]['hi']))
 A('')
 A('## Method (PLAN Section 3)\n')
 A('- **Re-minimisation** over each row\'s own light-neutrino fit parameters (its lead case\'s printed inputs; free '
   'heavy ratios do not enter), under the row\'s admitted convention element, from the admitted benchmark (Nelder-Mead, '
   'Powell, Nelder-Mead, then 8 seeded perturbed restarts; a local minimisation from the paper\'s point, as the plan '
   'says). Benchmark = paper point if χ²(paper) − χ²_min ≤ 9, else our minimum ("re-fitted").')
-A('- **Absolute fit cut** at our best fit: each of the five observables inside its 3σ range above.')
+A('- **Absolute fit cut** at our best fit: each of the six observables (the five 7.0 ones and, A9, sin²θ₁₂ from 6.0) '
+  'inside its 3σ range above.')
 A('- **Fit region** Δχ² ≤ 9 from the row\'s own minimum. The extremes of sin²θ₁₂ and δ, and of each parameter (the '
   'bounding box), by constrained optimisation (SLSQP with 9 − Δχ² ≥ 0 from several starts, then a penalised '
   'Nelder-Mead polish; best feasible point kept). δ is unwrapped around its value at the minimum; its range is printed '
-  'as [from, to] going upward through the region. The optimiser bounds (eta ± 1, angles ± 180°, positive scales ×/÷ 10) '
-  'are recorded per row; a box edge on such a bound is flagged.')
+  'as [from, to] going upward through the region. Periodic parameters (eta, period 2; the angles θ, α₁, α₂, period 360°) '
+  'are treated as periodic: the χ² wraps them, and the region is searched within one period centred on the minimum; a '
+  'region that fills the whole period is reported as "full period". Other bounds: positive scales ×/÷ 1000, couplings '
+  '± max(20|y|, 10). A box edge on a non-periodic bound is flagged.')
 A('- **16 Latin-hypercube points** per row: `scipy.stats.qmc.LatinHypercube(d, seed=numpy.random.default_rng(20261223 + '
   'i))`, batches of 64 over the bounding box scanned in order, the first 16 with Δχ² ≤ 9 kept. The sin²θ₁₂ and δ '
   'extremes were then re-optimised from the kept points as extra starts.')
@@ -86,9 +95,10 @@ A('### Readings made by the fitter (for the coordinator)\n')
 A('1. **Census index for the seed.** `CENSUS.md` lists papers, not cases. Index i = 0-based position of the row\'s lead '
   'case among all 93 registry cases, ordered by the paper order of `CENSUS.md` Section 1 (arXiv-id order), then '
   'registry order within a paper. R59a and R59b share one case and so one seed.')
-A('2. **1812.05620 (R64):** the admission builder fixes the overall scale from the paper\'s Δm²₃₁; here the overall scale '
-  'is a fit parameter (`scale`, 1 at the paper\'s point), since it is one of the model\'s own parameters. The registry\'s '
-  'low-predictivity flag (4 free parameters) is kept as it is.')
+A('2. **1812.05620 (R64):** the admission builder normalises m_ν to the paper\'s Δm²₃₁, so the overall size of '
+  '(y, y₁, y₂, y₃) is an exact flat direction of the χ² (checked: unchanged under y_i → λ y_i). y is held at the paper\'s '
+  '−1.28 and the overall scale is a fit parameter (`scale`, 1 at the paper\'s point): four free parameters (y₁, y₂, y₃, '
+  'scale), matching the registry\'s count. The registry\'s low-predictivity flag is kept as it is.')
 A('3. **R59b** (I10, P132 conj U_l*): `registry.json` stores only the first class\'s R5 benchmark; the second class\'s was '
   'recomputed with the registrar\'s own `_r5_benchmark` and reproduces the stored R59b Yhat exactly.')
 A('4. **G2 region rows (R09, R10):** the TM1 parametrisation of `atlas.g2_g3` (θ_R, α₁, α₂, Δm²₂₁, Δm²₃₁), normal '
@@ -162,7 +172,10 @@ A('')
 A('- Re-fitted (paper point more than Δχ² = 9 from our minimum): %s.' % (', '.join(n['refit']) or 'none'))
 A('- Lean mode: %s.' % (', '.join('%s (%s)' % (k, ', '.join(rows[k]['lean_reasons'])) for k in n['lean']) or 'none'))
 A('- JUNO status differs between primary and secondary: %s.' % (', '.join(n['differs']) or 'none'))
-A('- Bounding-box edge on an optimiser bound: %s.' % (', '.join(n['edge']) or 'none'))
+A('- Bounding-box edge on a non-periodic optimiser bound: %s.' % (', '.join(n['edge']) or 'none'))
+fp = ['%s (%s)' % (k, ', '.join(nm for nm, f in zip(r['param_names'], r['full_period']) if f)) for k, r in rows.items()
+      if r['kind'] == 'fitted' and any(r.get('full_period', []))]
+A('- Fit region filling the full period of a periodic parameter: %s.' % (', '.join(fp) or 'none'))
 mixed = []
 for k, r in rows.items():
     if r['kind'] != 'fitted':
@@ -175,38 +188,52 @@ A('- Fit region reaching the other mass ordering (χ² evaluated with that order
 unres = [k for k, r in rows.items() if r.get('refine_log') and r['refine_log'][-1][2] > 0]
 A('- Refinement ended with probe points still beyond the optimised extremes (extremes may be underestimated): %s.' % (', '.join(unres) or 'none'))
 short = [k for k, r in rows.items() if r['lhs'] is not None and len(r['lhs']) < 16]
-A('- Fewer than 16 Latin-hypercube points found within the draw cap: %s.' % (', '.join('%s (%d)' % (k, len(rows[k]['lhs'])) for k in short) or 'none'))
+A('- Region too thin for the plan\'s Latin-hypercube rejection draw (fewer than 16 points in 75 minutes of drawing; '
+  'kept / drawn): %s.' % (', '.join('%s (%d / %d)' % (k, len(rows[k]['lhs']), rows[k]['lhs_drawn']) for k in short) or 'none'))
 A('')
-A('## Problem for the coordinator: θ₁₂ is outside the χ², so some fits drift to excluded θ₁₂\n')
+A('## θ₁₂ after A9\n')
 T12 = {o: (NF.ranges[o]['T12']['lo'], NF.ranges[o]['T12']['hi']) for o in ('NO', 'IO')}
-bad_min, bad_bench, wide = [], [], []
+bad_min, wide = [], []
 for k, r in rows.items():
-    if r['kind'] != 'fitted':
-        continue
-    o = r['our_min']['order']; lo, hi = T12[o]
-    if not lo <= r['our_min']['s12'] <= hi:
-        bad_min.append('%s (%.3f)' % (k, r['our_min']['s12']))
-    if not lo <= r['benchmark']['s12'] <= hi:
-        bad_bench.append('%s (%.3f)' % (k, r['benchmark']['s12']))
+    o = r['best']['order'] if r['kind'] == 'paper-fit' else r['our_min']['order']
+    s0 = r['best']['s12'] if r['kind'] == 'paper-fit' else r['our_min']['s12']
+    if not T12[o][0] <= s0 <= T12[o][1]:
+        bad_min.append('%s (%.3f)' % (k, s0))
     if r['s12_range'][1] - r['s12_range'][0] > 0.05:
         wide.append('%s [%.3f, %.3f]' % (k, r['s12_range'][0], r['s12_range'][1]))
-A('PLAN Section 3 sums only the sin²θ₁₃, sin²θ₂₃, δ, Δm²₂₁ and Δm²₃ℓ profiles, so neither JUNO nor solar θ₁₂ data '
-  'constrain the re-fit or the fit region; θ₁₂ is tested only through the JUNO interval cut. This was applied as '
-  'written. For models where θ₁₂ moves together with δ or the splittings at fixed sin²θ₁₃ and sin²θ₂₃ (the 2607.07865 '
-  'IO cases, whose θ₁₃ and θ₂₃ are fixed by the residual symmetry; 2107.04042 IO; 1812.05620), the χ² minimum moves to '
-  'θ₁₂ far outside NuFIT 7.0\'s own 3σ range (%.4f to %.4f, NO), and the fit region then spans so much of sin²θ₁₂ that '
-  'the JUNO interval cut is passed trivially. For a re-fitted row the benchmark itself (our minimum) then has an '
-  'excluded θ₁₂.\n' % T12['NO'])
-A('- Our χ² minimum outside the NuFIT 7.0 θ₁₂ 3σ range (for its ordering): %s. Where the row\'s sin²θ₁₂ interval is '
-  'narrow this is the model\'s own prediction, which the JUNO cut tests as intended; where it is wide (list below) it is '
-  'the drift described above.' % (', '.join(bad_min) or 'none'))
-A('- Benchmark (after the re-fit rule) outside that range: %s.' % (', '.join(bad_bench) or 'none'))
+A('- Best fit outside the NuFIT 6.0 sin²θ₁₂ 3σ range (these fail the fit cut on sin2t12): %s.' % (', '.join(bad_min) or 'none'))
 A('- Fit-region sin²θ₁₂ interval wider than 0.05: %s.' % (', '.join(wide) or 'none'))
 A('')
-A('These are reported, not acted on: a change (for example adding NuFIT 7.0\'s θ₁₂ profile, which already contains '
-  'JUNO, or a JUNO θ₁₂ term) needs a dated amendment. The G8 IO paper points are far from our minima mainly through '
-  'Δm²₂₁: the paper prints m₁ and m₂ (not Δm²₂₁), and in IO a 1% admission tolerance on the masses allows a large '
-  'change of Δm²₂₁.')
-A('')
+
+# ------------------------------------------------------------------------------------------ changes from provisional
+PROV = '/tmp/fitter/fit_provisional.json'
+if os.path.exists(PROV):
+    P = json.load(open(PROV))['rows']
+    A('## Changes from the provisional NuFIT 7.0 run (before A9)\n')
+    A('The provisional run (`models/FIT.md` in the commit before A9) used the five NuFIT 7.0 profiles only. Besides adding '
+      'the NuFIT 6.0 θ₁₂ term and the sixth fit-cut observable, this run changed the technical handling: periodic '
+      'parameters wrap (one period about the minimum), wider non-periodic bounds, R64\'s flat coupling direction removed, '
+      'and an LHS cap of 75 minutes per row instead of 9.6 million draws.\n')
+    def st(r):
+        return dict(cut=r['fit_cut'], prim=r['juno']['primary']['pass_'], sec=r['juno']['secondary']['pass_'],
+                    refit=r['refitted'], lean=r['lean_mode'])
+    ch = []
+    for k, r in rows.items():
+        a_, b_ = st(P[k]), st(r)
+        d = ['%s %s→%s' % (f, 'yes' if a_[f] else 'no', 'yes' if b_[f] else 'no') for f in a_ if a_[f] != b_[f]]
+        if d:
+            ch.append('%s: %s' % (k, '; '.join(d)))
+    A('Rows whose fit cut, JUNO primary/secondary, re-fitted flag or lean mode changed (cut, prim, sec, refit, lean):\n')
+    for c in ch:
+        A('- ' + c)
+    if not ch:
+        A('- none')
+    def cnt(R):
+        return (sum(x['fit_cut'] for x in R.values()), sum(x['juno']['primary']['pass_'] for x in R.values()),
+                sum(x['juno']['secondary']['pass_'] for x in R.values()), sum(x['refitted'] for x in R.values()),
+                sum(x['lean_mode'] for x in R.values()))
+    A('')
+    A('Totals over 65 rows (fit cut, JUNO primary, JUNO secondary, re-fitted, lean mode): provisional %s; now %s.\n' % (
+        cnt(P), cnt(rows)))
 open(os.path.join(REPO, 'models', 'FIT.md'), 'w').write('\n'.join(L) + '\n')
 print('\n'.join(L[-8:]))

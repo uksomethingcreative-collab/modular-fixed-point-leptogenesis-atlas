@@ -50,6 +50,7 @@ CENSUS_PAPERS = ['1812.05620', '1906.02208', '1908.02770', '1910.03460', '2103.0
                  '2111.05674', '2211.00654', '2212.10666', '2304.05958', '2309.15901', '2312.09010', '2401.17810',
                  '2511.16348', '2601.09598', '2607.07865']
 BAD = 1e6
+LHS_SECONDS = 4500          # LHS draw cap per row (75 min); fewer than 16 is reported as 'too thin'
 
 
 def census_index(key):
@@ -58,15 +59,18 @@ def census_index(key):
     return [keys[i] for i in order].index(key)
 
 
+PERIOD = {'eta': 2.0, 'th': 360.0, 'a1': 360.0, 'a2': 360.0}    # e^{i pi eta}; angles in degrees
+
+
 def bounds_for(name, v):
-    if name == 'eta':
-        return (v - 1.0, v + 1.0)                      # e^{i pi eta}: one full period
-    if name in ('th', 'a1', 'a2'):
-        return (v - 180.0, v + 180.0)
+    """Optimiser bounds. Periodic parameters: one full period either side of the start for the minimisation, then
+    re-centred on the minimum (half a period either side) for the region. Others: wide."""
+    if name in PERIOD:
+        return (v - PERIOD[name], v + PERIOD[name])
     if name in ('y', 'y1', 'y2', 'y3'):
-        w = max(5 * abs(v), 3.0)
+        w = max(20 * abs(v), 10.0)
         return (v - w, v + w)
-    return (v / 10.0, v * 10.0) if v > 0 else (v * 10.0, v / 10.0)
+    return (v / 1000.0, v * 1000.0) if v > 0 else (v * 1000.0, v / 1000.0)
 
 
 def s12_of(o):
@@ -100,6 +104,10 @@ class Fitter:
 
     def chi2(self, x):
         self.nev += 1
+        x = np.array(x, float)
+        for i, k in enumerate(self.names):            # periodic parameters: the model is periodic, so wrap
+            if k in PERIOD:
+                x[i] = self.lo[i] + (x[i] - self.lo[i]) % PERIOD[k]
         if np.any(x < self.lo) or np.any(x > self.hi):
             return BAD
         o = self.obs(x)
@@ -125,6 +133,9 @@ class Fitter:
                 if rr.fun < f - 1e-9:
                     x, f = np.array(rr.x), float(rr.fun)
         self.xmin, self.fmin = x, f
+        for i, k in enumerate(self.names):              # periodic parameters: re-centre on the minimum
+            if k in PERIOD:
+                self.lo[i], self.hi[i] = x[i] - PERIOD[k] / 2, x[i] + PERIOD[k] / 2
         return x, f
 
     # ------------------------------------------------------------------ region
@@ -166,6 +177,8 @@ class Fitter:
             bisection along the segment from a feasible point zfeas."""
             nonlocal best
             x = X(z)
+            if np.any(x < self.lo - 1e-9 * np.maximum(1, abs(self.lo))) or np.any(x > self.hi + 1e-9 * np.maximum(1, abs(self.hi))):
+                return                                   # outside the optimiser bounds (periodic: one period about the minimum)
             dc = self.dchi2(x)
             if dc > 9.0 + 1e-6:
                 if dc > 50.0 or self.dchi2(X(zfeas)) > 9.0:
@@ -345,7 +358,7 @@ class Fitter:
         sampler = qmc.LatinHypercube(d=n, seed=np.random.default_rng(seed))
         kept, drawn = [], 0
         t_lhs = time.time()
-        while len(kept) < 16 and drawn < 64 * 150000 and time.time() - t_lhs < 3600:
+        while len(kept) < 16 and time.time() - t_lhs < LHS_SECONDS:
             u = sampler.random(64)
             for row in u:
                 drawn += 1
@@ -465,8 +478,11 @@ def run_row(rid):
         e = F.ext
         rec['scales'] = F.scale.tolist()
         rec['bbox'] = [[b[0][0], b[1][0]] for b in F.box]
-        rec['bbox_at_bound'] = [bool(abs(b[0][0] - lo) < 1e-6 * max(1, abs(lo)) or abs(b[1][0] - hi) < 1e-6 * max(1, abs(hi)))
-                                for b, lo, hi in zip(F.box, F.lo, F.hi)]
+        rec['full_period'] = [bool(k in PERIOD and (b[1][0] - b[0][0] >= PERIOD[k] * (1 - 1e-6)
+                                                    or abs(b[0][0] - lo) < 1e-6 * PERIOD[k] or abs(b[1][0] - hi) < 1e-6 * PERIOD[k]))
+                              for k, b, lo, hi in zip(F.names, F.box, F.lo, F.hi)]
+        rec['bbox_at_bound'] = [False if k in PERIOD else bool(abs(b[0][0] - lo) < 1e-6 * max(1, abs(lo)) or abs(b[1][0] - hi) < 1e-6 * max(1, abs(hi)))
+                                for k, b, lo, hi in zip(F.names, F.box, F.lo, F.hi)]
         rec['s12_range'] = [e['s12_min'][0], e['s12_max'][0]]
         rec['delta_range'] = [(F.dmin + e['d_min'][0]) % 360, (F.dmin + e['d_max'][0]) % 360]
         rec['delta_span'] = e['d_max'][0] - e['d_min'][0]

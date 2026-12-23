@@ -66,10 +66,14 @@ class RowModel:
                   and q.name not in {d['obs'] for d in REG['cases'][self.lead]['dropped']}]
             p, _ = _r5_benchmark(self.case, self.el, qs)
             self.p0 = {k: float(p[k]) for k in self.names}
-        if self.lead.startswith('1812.05620'):
-            self.names = self.names + ['scale']
-            self.p0['scale'] = 1.0
         self.fixed = dict(self.case.fixed_inputs)
+        if self.lead.startswith('1812.05620'):
+            # The builder normalises m_nu to the paper's Delta m^2_31, so the overall size of (y, y1, y2, y3) is an exact
+            # flat direction (checked: chi^2 unchanged under y_i -> lambda y_i). y is held at the paper's -1.28 to remove
+            # it; the overall scale is a fit parameter instead (4 free: y1, y2, y3, scale).
+            self.fixed['y'] = self.p0.pop('y')
+            self.names = [k for k in self.names if k != 'y'] + ['scale']
+            self.p0['scale'] = 1.0
 
     # ------------------------------------------------------------------------------------------------------------
     def build(self, p):
@@ -83,7 +87,7 @@ class RowModel:
             Yraw = g2_g3.P23 @ W.conj() @ np.diag(1 / np.sqrt(d))        # sqrt(eV); m = -Yraw Yraw^T
             return 1j * Yraw * np.sqrt(1e3), d
         q = dict(self.fixed)
-        q.update({k: p[k] for k in self.case.inputs})
+        q.update({k: p[k] for k in self.case.inputs if k in p})
         Yh, heavy = self.case.build(q, self.el['transpose'])
         Yh = apply(self.el, np.asarray(Yh, complex))
         if 'scale' in p:

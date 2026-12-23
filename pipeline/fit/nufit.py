@@ -18,7 +18,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
 DIR = os.path.join(REPO, 'papers', 'nufit', 'v70')
 FILES = {o: os.path.join(DIR, 'v70.release-TByes-%s.txt.xz' % o) for o in ('NO', 'IO')}
-KEYS = ('T13', 'T23', 'DCP', 'DMS', 'DMA')
+KEYS7 = ('T13', 'T23', 'DCP', 'DMS', 'DMA')          # NuFIT 7.0 profiles (A8)
+KEYS = KEYS7 + ('T12',)                              # + NuFIT 6.0 sin^2 theta12 profile (A9)
+FILES60 = {o: os.path.join(REPO, 'papers', 'nufit', 'v60', 'v60.release-TByes-%s.txt.xz' % o) for o in ('NO', 'IO')}
 JUNO_PRIMARY = (0.3092, 0.0087)          # 59-day published (PLAN Section 3)
 JUNO_SECONDARY = (0.3036, 0.0064)        # 207-day preliminary
 
@@ -58,13 +60,23 @@ class NuFIT:
     def __init__(self):
         raw = {o: _read(p) for o, p in FILES.items()}
         self.raw = raw
-        self.prof = {o: {k: Profile(raw[o][k][:, 0], raw[o][k][:, 1]) for k in KEYS + ('T12',)} for o in raw}
-        mins = [float(raw['IO'][k][:, 1].min()) for k in KEYS + ('T12',)]
+        self.prof = {o: {k: Profile(raw[o][k][:, 0], raw[o][k][:, 1]) for k in KEYS7} for o in raw}
+        mins = [float(raw['IO'][k][:, 1].min()) for k in KEYS7 + ('T12',)]
         if max(mins) - min(mins) > 1e-4:
             raise ValueError('IO profile minima differ: %s' % mins)
         self.offset = float(np.mean(mins))                        # Delta chi^2 (IO - NO)
         self.offset_by_order = {'NO': 0.0, 'IO': self.offset}
-        self.ranges = {o: {k: self._range(o, k) for k in KEYS + ('T12',)} for o in raw}
+        # A9: NuFIT 6.0 (pre-JUNO) sin^2 theta12 profile, minus its own minimum (the 6.0 IO profile carries the 6.0
+        # IO-NO offset, 6.075); the ordering offset enters once, from 7.0.
+        self.raw60 = {o: _read(p) for o, p in FILES60.items()}
+        self.t12_60_min = {o: float(self.raw60[o]['T12'][:, 1].min()) for o in self.raw60}
+        for o in raw:
+            a = self.raw60[o]['T12']
+            self.prof[o]['T12'] = Profile(a[:, 0], a[:, 1] - self.t12_60_min[o])
+        self.ranges = {o: {k: self._range(o, k) for k in KEYS7} for o in raw}
+        self.ranges70_t12 = {o: self._range(o, 'T12') for o in raw}         # NuFIT 7.0 theta12 (with JUNO): info only
+        for o in raw:
+            self.ranges[o]['T12'] = self._range_arr(self.raw60[o]['T12'])
 
     @staticmethod
     def vars_from_obs(o):
@@ -74,11 +86,13 @@ class NuFIT:
         d = ((o['d'] + 180.0) % 360.0) - 180.0                     # tables use (-180, 180]
         dms = np.log10(o['dm21'] * 1e-6) if o['dm21'] > 0 else -99.0
         dma = (o['dm31'] if o['order'] == 'NO' else o['dm32']) * 1e-3
-        return dict(T13=s13, T23=s23, DCP=d, DMS=dms, DMA=dma)
+        s12 = np.sin(np.radians(o['t12'])) ** 2
+        return dict(T13=s13, T23=s23, DCP=d, DMS=dms, DMA=dma, T12=s12)
 
     def chi2_vars(self, v, order):
         off = self.offset_by_order[order]
-        terms = {k: self.prof[order][k](v[k]) - off for k in KEYS}
+        terms = {k: self.prof[order][k](v[k]) - off for k in KEYS7}
+        terms['T12'] = self.prof[order]['T12'](v['T12'])
         return sum(terms.values()) + off, terms
 
     def chi2(self, o):
@@ -86,7 +100,10 @@ class NuFIT:
 
     def _range(self, order, k):
         """3 sigma range: Delta chi^2 <= 9 relative to this ordering's own minimum (as NuFIT's Table 2)."""
-        x, y = self.raw[order][k][:, 0], self.raw[order][k][:, 1]
+        return self._range_arr(self.raw[order][k])
+
+    def _range_arr(self, a):
+        x, y = a[:, 0], a[:, 1]
         y = y - y.min()
         p = Profile(x, y)
         xs = np.linspace(x.min(), x.max(), 200001)
