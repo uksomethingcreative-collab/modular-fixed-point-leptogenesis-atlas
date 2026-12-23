@@ -1,0 +1,94 @@
+{
+ "key": "2107.04042_NO",
+ "paper": "2107.04042",
+ "case": "NO fit (Table V)",
+ "model_notes": "two modular A4, tau_l = tau_T (diagonal charged leptons), tau_nu = i; M_D = y_D v_u P23 (3 RH neutrinos); M_R rebuilt from Eq. (56) with M_i = -y_D^2 v_u^2/m_i and the printed theta, alpha1, alpha2, m1, m3",
+ "admission": "Admitted",
+ "passing_elements": [
+  "Y|Ul|P=emt|conj"
+ ],
+ "admission_table": {
+  "label": "Y|Ul|P=emt|conj",
+  "obs": {
+   "th12": {
+    "paper": 35.72,
+    "model": 35.72264125436901,
+    "diff": 0.002641254369009971,
+    "tol": 0.5,
+    "a": 0.00043979887723111233,
+    "ok": true,
+    "dropped": false
+   },
+   "th23": {
+    "paper": 49.4,
+    "model": 49.430370607894176,
+    "diff": 0.030370607894177226,
+    "tol": 0.5,
+    "a": 0.002859389369312737,
+    "ok": true,
+    "dropped": false
+   },
+   "th13": {
+    "paper": 8.56,
+    "model": 8.565201743013164,
+    "diff": 0.005201743013163451,
+    "tol": 0.5,
+    "a": 0.0040592755434296635,
+    "ok": true,
+    "dropped": false
+   },
+   "delta": {
+    "paper": 224,
+    "model": 223.99663042286235,
+    "diff": -0.003369577137647184,
+    "tol": 0.5106502288992658,
+    "a": 0.010650228899265812,
+    "ok": true,
+    "dropped": false
+   },
+   "dm21": {
+    "paper": 7.42e-05,
+    "model": 7.392828669972702e-05,
+    "diff": -2.71713300272985e-07,
+    "tol": 7.420000000000001e-07,
+    "a": 4.322737411030801e-07,
+    "ok": true,
+    "dropped": false
+   },
+   "dm31": {
+    "paper": 0.002514,
+    "model": 0.002515599999999998,
+    "diff": 1.5999999999978705e-06,
+    "tol": 2.5140000000000003e-05,
+    "a": 6.625000000010529e-06,
+    "ok": true,
+    "dropped": false
+   },
+   "mee": {
+    "paper": 0.0131,
+    "model": 0.013063675158196971,
+    "diff": -3.63248418030291e-05,
+    "tol": 0.000131,
+    "a": 4.910922150333334e-05,
+    "ok": true,
+    "dropped": false
+   }
+  }
+ },
+ "heavy_masses_rel": [
+  1.0,
+  3.1547479680494757,
+  3.695035460992906
+ ],
+ "tree_CP": "zero at tree level",
+ "cp_screen": {
+  "YdY_offdiag_max": 2.533184653598699e-16,
+  "YdY_diag": [
+   1.0000000000000002,
+   1.0000000000000007,
+   1.0000000000000007
+  ],
+  "note": "Y = P23 W* is unitary, Y^dagger Y = 1: every eps^(i)_ab vanishes (Dirac matrix proportional to a unitary matrix)"
+ },
+ "leptogenesis": "not run (zero at tree level)"
+}

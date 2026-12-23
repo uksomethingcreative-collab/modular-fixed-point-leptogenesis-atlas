@@ -1,0 +1,107 @@
+{
+ "key": "2111.05674_NH",
+ "paper": "2111.05674",
+ "case": "NH benchmark (Table IV)",
+ "model_notes": "non-SUSY A4 modular DM model at tau = i; N_R1 has no Dirac coupling (DM), N_R2,N_R3 mix (2x2 block, Takagi); m_nu = kappa mD~ MN~^-1 mD~^T; charged-lepton left rotation from Me Me^dagger (U_l and U_l* both tried)",
+ "admission": "Not reproducible",
+ "passing_elements": [],
+ "closest_element": {
+  "label": "Y|Ul*|P=emt|conj",
+  "obs": {
+   "datm": {
+    "paper": 0.00247,
+    "model": 0.004136943228023924,
+    "diff": 0.0016669432280239241,
+    "tol": 0.00015660422762150115,
+    "a": 0.00015160422762150114,
+    "ok": false,
+    "dropped": false
+   },
+   "dm21": {
+    "paper": 7.94e-05,
+    "model": 7.743689520374691e-05,
+    "diff": -1.963104796253091e-06,
+    "tol": 1.1830640224376241e-06,
+    "a": 1.1330640224376242e-06,
+    "ok": false,
+    "dropped": false
+   },
+   "s12": {
+    "paper": 0.52,
+    "model": 0.5171454708144292,
+    "diff": -0.002854529185570831,
+    "tol": 0.007454006799641092,
+    "a": 0.0015958084367964087,
+    "ok": true,
+    "dropped": false
+   },
+   "s23": {
+    "paper": 0.759,
+    "model": 0.7608446012828952,
+    "diff": 0.0018446012828952085,
+    "tol": 0.005681837554404423,
+    "a": 0.0012612074998176181,
+    "ok": true,
+    "dropped": false
+   },
+   "s13": {
+    "paper": 0.146,
+    "model": 0.1560684097662238,
+    "diff": 0.010068409766223807,
+    "tol": 0.008633136667320504,
+    "a": 0.001979930629603305,
+    "ok": false,
+    "dropped": false
+   },
+   "delta": {
+    "paper": 211,
+    "model": 215.8077671488891,
+    "diff": 4.8077671488890985,
+    "tol": 0.9034585770974957,
+    "a": 0.40345857709749566,
+    "ok": false,
+    "dropped": false
+   },
+   "summ": {
+    "paper": 0.0586,
+    "model": 0.07311889766990846,
+    "diff": 0.014518897669908465,
+    "tol": 0.001267258420651679,
+    "a": 0.001217258420651679,
+    "ok": false,
+    "dropped": false
+   },
+   "mee": {
+    "paper": 0.00317,
+    "model": 0.0036433081698516844,
+    "diff": 0.00047330816985168434,
+    "tol": 6.685399852564558e-05,
+    "a": 6.185399852564558e-05,
+    "ok": false,
+    "dropped": false
+   }
+  }
+ },
+ "input_box_scan": {
+  "datm_box": [
+   0.003992,
+   0.004289
+  ],
+  "summ_box": [
+   0.07194,
+   0.07433
+  ],
+  "s13_box": [
+   0.1541,
+   0.158
+  ],
+  "delta_box": [
+   215.4,
+   216.2
+  ]
+ },
+ "tolerance_inputs": "every printed matrix entry (real and imaginary parts, 3 s.f.) and kappa^2 varied by half a unit; (a) = sum over inputs of the larger one-sided change; 3000-sample corner Monte Carlo gives the same verdict",
+ "tree_CP": "not assessed (not reproducible); structurally normal (unflavoured invariant |Im[(Y^dag Y)_12^2]| = 1.57e-01 of |Y|^4 scale)",
+ "leptogenesis": "not run",
+ "discrepancy": "Dm_atm^2 4.14e-3 vs 2.47e-3 eV^2, sum m 73.1 vs 58.6 meV, sin th13 0.156 vs 0.146, delta 215.8 vs 211 (best element U_l*, P=emt, conj)"
+}

@@ -1,0 +1,1421 @@
+                                         Revisiting Trimaximal TM2 mixing in two A4 modular symmetries
+
+
+                                                                             Han Zhang1,2,3∗ and Ye-Ling Zhou1,†
+
+
+                                                                1 School of Fundamental Physics and Mathematical Sciences,
+
+                                                         Hangzhou Institute for Advanced Study, UCAS, Hangzhou 310024, China
+                                                 2 Institute of Theoretical Physics, Chinese Academy of Sciences, Beijing 100190, China
+                                                            3 University of Chinese Academy of Sciences, Beijing 100049, China
+
+
+
+
+                                                                                             Abstract
+arXiv:2401.17810v2 [hep-ph] 6 Mar 2024
+
+
+
+
+                                               We discuss a minimal lepton flavour model with two modular A4 symmetries, one acting on neutrinos
+                                               and the other acting on charged leptons. Two corresponding moduli fields are restricted at stabilisers.
+                                               To avoid vanishing or degenerate lepton masses, the stabiliser in the charged lepton sector always
+                                               preserves a Z3 symmetry, and that in the neutrino preserves a Z2 symmetry. By scanning all viable
+                                               stabilisers, a unique Trimaximal TM2 mixing is predicted. However, the prediction of the lightest
+                                               neutrino mass and the mass parameter in neutrinoless double beta decay, as well as two Majorana
+                                               phases, are different and classified into three cases.
+
+
+
+
+                                         ∗
+                                             E-mail: zhanghan216@mails.ucas.ac.cn
+                                         †
+                                             E-mail: zhouyeling@ucas.ac.cn
+1    Introduction
+The origin of lepton flavour mixing is still a main puzzle in neutrino physics. For decades, non-Abelian
+discrete symmetries have been regarded as the most convincing way to understand this puzzle. In a
+traditional framework of flavour model construction, flavons for charged lepton and neutrino masses are
+introduced separately [1, 2]. They gain different vacuum expectation values (VEVs), break the flavour
+symmetry along different directions and give rise to the lepton flavour mixing. The unbroken residual
+symmetries can naturally predict some special flavour patterns [3, 4]. In particular, Trimaximal mixing
+1 (TM1) [5] and Trimaximal mixing 2 (TM2) [6], which preserve the first and second columns of the
+Tri-bimaximal mixing [7, 8], respectively, are still consistent with current oscillation data.
+     The modular invariance approach, where a finite modular symmetry ΓN plays the role of the flavour
+symmetry, provides an alternative way to solve the lepton flavour puzzle [9]. The main feature is
+that the Yukawa couplings and fermion mass matrices arise from modular forms which depend on
+the value of the modulus field. In addition, both the couplings and fields transform under a finite
+modular group ΓN . These modular forms transforms as multiplets of ΓN , replacing the role of flavons
+in the traditional approach. Along this approach, successful lepton flavour models have initiated in
+Γ2 ≃ S3 [10], Γ3 ≃ A4 [11], Γ4 ≃ S4 [12], Γ5 ≃ A5 [13] and Γ7 ≃ P SL(2, Z7 ) [14]. See also in [15–51] for
+examples of successful models and a recent review in [52].
+     Formalism of the modular invariance approach was generalised to multiple modular symmetries
+in [44, 47], with earlier phenomenological studies considered in [21, 43]. By introducing bi-triplet scalars
+as bridges to connect different modular groups, multiple modular symmetries can be spontaneously
+broken and at the lower energy scale, the Lagrangian appears as an effective theory in a single modular
+group of multiple moduli fields [44]. As more than moduli fields are allowed, moduli fields in the charged
+lepton sector and neutrino sector can be different and gain different VEVs. They break the modular
+symmetry in the charged lepton and neutrino mass matrices in different ways.
+     A modulus field may gain the VEV at a stabiliser. The latter by definition is a fixed point invariant
+under part of the modular transformations. The lepton mass matrix at the stabiliser can preserve
+a residual symmetry which is a subset of the modular symmetry. Implications of residual modular
+symmetries were proposed to derive simple structures of the modular form [43]. By assuming different
+residual symmetries, i.e., Z3 and Z2 in the charged lepton and neutrino sectors, respectively, TM2 mixing
+was discussed in the framework of A4 [21]. Concrete models to derive TM1 mixing were achieved in two
+S4 ’s [47] and TM2 mixing in two A4 ’s [53]. The approach of multiple modular symmetries was extended
+to quark flavours [54–56]. Those in the GUT framework were studied in [57, 58]. Modulus stabilisation
+mechanism was investigated in the multiple moduli framework [59].
+     In this paper, we will give a comprehensive study on lepton flavour mixing in two modular A4
+symmetries with moduli fields fixed at any stabilisers. The rest of the paper is organised as follows.
+We briefly review the framework of multiple modular symmetries in Section 2. In Section 3 we present
+an economical model in Al4 × Aν4 symmetries. In Section 4 we give more details when moduli fields are
+fixed at stabilisers and give both analytical and numerical results. We give the summary in Section 5.
+
+
+
+
+                                                     1
+2    Framework of modular A4 flavour models
+A modular transformation γ is defined as a linear fractional transformation acting on the modulus space
+τ = Re τ + i Im τ with Im τ > 0,
+                                                              aτ + b
+                                            γ : τ → γτ =             ,                                 (1)
+                                                              cτ + d
+where a, b, c, and d are integers satisfying ad − bc = 1. All such transformations form the modular
+group Γ, which is a discrete and infinite group. The group has two generators, S and T . They act on
+the modulus τ in the following way,
+                                             1
+                                       S:τ →− ,           T : τ → τ + 1,                               (2)
+                                             τ
+respectively. It is straightforward to check they satisfies S 2 = (ST )3 = 1. Respect to the integer
+coefficients a, b, c, and d, each element γ of Γ can be represented by a 2 × 2 matrix with entries, saying,
+                                 (       !                                    )
+                                     a b
+                             Γ=            /(±1) , a, b, c, d ∈ Z, ad − bc = 1 .                        (3)
+                                     c d
+
+In particular, the generators, are represented by 2 × 2 matrices as follows
+                                               !                    !
+                                           0 1                   11
+                                Sτ = η           ,      Tτ = η         ,                               (4)
+                                          −1 0                   01
+
+regardless to the sign difference η = ±1. The group A4 is a finite subgroup of Γ. It is obtained by
+requiring T 3 = 1. It is isotropic to the quotient group, A4 ≃ Γ3 ≡ Γ/Γ(3), where Γ(3) is an infinite
+subgroup of Γ labelled as
+                                 (       !            !       !        )
+                                     a b          a b      10
+                          Γ(3) =           ∈ Γ,         =       (mod 3) .                         (5)
+                                     c d          c d      01
+
+Using this correlation, we can write any element γ of A4 in the form
+                                                            !
+                                            3ka + a 3kb + b
+                                        η                     ,                                        (6)
+                                            3kc + c 3kd + d
+
+regardless to η and any integers ka , kb , kc and kd which satisfy 3ka kd + akd + dka = 3kb kc + bkc + ckb
+and η = ±1. Here, the sign difference η and integers are mathematical redundancies induced by the
+representation. Changing their values does not lead to any physical difference.
+    We follow the widely-considered framework of N = 1 supersymmetry with the A4 modular symme-
+tries, where the action takes the form
+                           Z                              Z
+                      S = d d θd θ̄ K(ϕi , ϕ̄i ; τ, τ̄ ) + d4 xd2 θ W (ϕi ; τ ) + h.c..
+                               4 2 2
+                                                                                                       (7)
+
+Here, K(ϕi , ϕ̄i ; τ, τ̄ ) is the Kähler potential. We assume the minimal form
+                                                                         X       ϕi ϕ̄i
+                       K(ϕi , ϕ̄i ; τ, τ̄ ) = −h log det(−iτ + iτ̄ ) +                       ,         (8)
+                                                                             (−iτ + iτ̄ )2ki
+                                                                         i
+
+
+
+                                                          2
+which can leave the kinetic terms of the supermultiplets ϕi and the modulus field as
+
+                                           ∂µ τ̄ ∂ µ τ   X ∂µ ϕ̄i ∂ µ ϕi
+                                     h                 +                                                (9)
+                                         ⟨−iτ + iτ̄ ⟩2    ⟨−iτ + iτ̄ ⟩2
+                                                               i
+
+with 2ki the modular weight of ϕi and h > 0 a coefficient of two units of mass dimension. Taking more
+complicated form of the Kähler potential introduces additional free parameters and as a consequence
+renders the model less predictive [60]. In the case of a single modular A4 symmetry, the superpotential
+W (ϕi ; τ ) is a function of the modulus field τ and superfields ϕi , which is invariant under the modular
+transformation [61]. The superpotential can be expanded in powers of the superfields ϕi , i.e.,
+                                              X X X
+                                W (ϕi ; τ ) =             (YIY ϕi1 · · · ϕin )1 ,                     (10)
+                                             n {i1 ,··· ,in } IY
+
+where YIY represents a collection of coefficients of the couplings. The chiral superfield ϕi , as a function
+of τ transforms as [61],
+
+                             γ : ϕi (τ ) → ϕi (γτ ) = (cτ + d)−2ki ρIi (γ)ϕi (τ ) ,                    (11)
+
+where −2ki is the modular weight of ϕi , Ii denotes the representation of ϕi and ρIi (γ) is a unitary
+representation matrix of γ with γ ∈ A4 depending on the representation of ϕi assigned in A4 . The
+coefficients YIY do not have to be constants, but modular forms in the framework of modular symmetries.
+A modular form of weight 2k and level 3 is a holograph function of the modulus τ . These modular
+forms form multiplets in the quotient group A4 ≃ Γ/Γ(3). For a modular transformation γ ∈ A4 , the
+transformation appears to be
+
+                         γ : Y (2k) (τ ) → Y (2k) (γτ ) = (cτ + d)2k ρIY (γ)Y (2k) (τ ) ,              (12)
+
+where ρIY (γ) is the unitary matrix of γ in the representation IY . At 2k = 2, there are three modular
+forms which form an irreducible triplet of A4 and can be expressed in terms of the Dedekind eta functions
+and its derivative (see Appendix B). We denoted them as Y = (Y1 , Y2 , Y3 )T , where Y22 + 2Y1 Y3 = 0 is
+satisfied. At 2k = 4, there are 5 modular forms, forming a trivial singlet 1, a non-trivial singlet 1′ and
+a triplet 3 of A4 . We denote them as follows
+
+                       X = Y12 + 2Y2 Y3 ,
+                      X ′ = Y32 + 2Y1 Y2 ,
+                       Z = (Z1 , Z2 , Z3 )T ≡ (Y12 − Y2 Y3 , Y32 − Y1 Y2 , Y22 − Y1 Y3 )T ,            (13)
+
+where the symbol T represents the transpose of a vector or matrix. Note the singlet 1′′ vanishes since
+Y22 + 2Y1 Y3 = 0. To be invariant under the modular transformation, the Yukawa couplings YIY can be
+arranged as modular forms of modular weight 2kY = 2ki1 + · · · + 2kin satisfied, and can be reduced to
+a set of irreducible representations of A4 .
+                                                                                  l       ν
+    We will discuss flavour models with two modular symmetries Γ and Γ . Their generators (S, T )
+are denoted by (Sl , Tl ) and (Sν , Tν ), respectively. We only consider the direct product of them, and
+the moduli fields are denoted as τl and τν , respectively. Any two modular transformations γl × γν in
+ l     ν
+Γ × Γ take forms as
+                                                                                           
+                                                                      al τl + bl aν τν + bν
+                          γl × γν : (τl , τν ) → (γl τl , γν τν ) =             ,             .      (14)
+                                                                      cl τl + dl cν τν + dν
+
+                                                           3
+Two finite modular groups Al4 and Aν4 can be obtained by imposing Tl3 = Tν3 = 1. The Kähler potential
+K(ϕi , ϕ̄i ; τl , τ̄l , τν , τ̄ν ) and superpotential W (ϕi ; τl , τν ) are now expanded as
+
+                      K(ϕi , ϕ̄i ; τl , τ̄l , τν , τ̄ν ) = −hl log det(−iτl + iτ̄l ) − hν log det(−iτν + iτ̄ν )
+                                                             X                         ϕi ϕ̄i
+                                                           +                       2k
+                                                              i
+                                                                 (−iτl + iτ̄l )        l,i (−iτν + iτ̄ν )2kν,i
+                                               X X                                          
+                      W (ϕi ; τl , τν ) =                       Y(IY,l ,IY,ν ) ϕi1 · · · ϕin       ,                             (15)
+                                                                                           (1,1)
+                                              n {iI ,··· ,in }
+
+                                                                                       l       ν
+respectively, where 2kl,i and 2kν,i are modular weights of ϕi in Γ × Γ , respectively. The chiral field ϕi
+and the modular form Y(IY,l ,IY,ν ) respectively transform as
+
+                  ϕi (τl , τν ) → ϕi (γl τl , γν τν )
+                                     = (cl τl + dl )−2ki,l (cν τν + dν )−2ki,ν ρIi,l (γl )ϕi (τl , τν )ρT
+                                                                                                        Ii,ν (γν ) ,
+        Y(IY,l ,IY,ν ) (τl , τν ) → Y(IY,l ,IY,ν ) (γl τl , γν τν )
+                                     = (cl τl + dl )2kY,l (cν τν + dν )2kY,ν ρIY,l (γl )Y(IY,l ,IY,ν ) (τl , τν )ρT
+                                                                                                                  IY,ν (γν ) .   (16)
+
+Here, we have arranged ϕi and Y(IY,l ,IY,ν ) as matrices instead of vectors, and let γl act on them vertically
+and γν act on them horizontally. Including twin modular symmetries allows us to break modular
+symmetries into different subgroups for charged lepton sector and neutrino sector respectively.
+
+
+3    Flavour Model
+The flavour model is outlined below. It is invariant under two modular symmetries, Al4 and Aν4 , with
+moduli fields labelled by τl and τν , respectively. We follow the sketch as introduced in [44, 47] that
+the multiple modular symmetries are first broken to a single modular symmetry and later is then
+further broken after the moduli fields gain different VEVs. The lepton flavour mixing arises due to the
+misalignment of the VEVs.
+     Lepton chiral superfields are arranged in the left panel of Table 1. They are summarised below: 1)
+the right-handed charged leptons ec , µc and τ c are singlets 1, 1′′ and 1′ of Al4 , and trivial singlets 1 of
+Aν4 , and have weights 2kl = +2 or +4 for Al4 , 2kν = +2 for Aν4 ; 2) the three lepton doublets form a
+triplet L = (L1 , L2 , L3 )T of Al4 with zero weight, and a trivial singlet 1 of Aν4 with weight 2kν = −2;
+3) We introduce three right-handed neutrinos ν c which form a triplet (ν1c , ν2c , ν3c )T of Aν4 with weight
+2kν = +2. In addition, we introduce a bi-triplet scalar Φ ∼ (3, 3), which are crucial to achieve the
+breaking Al4 × Aν4 → A4 . The modular-invariant superpotential terms to generate lepton masses are
+given by
+
+            W ⊃ [ye ec (Yl (τl )L)1 + yµ µc (Yl (τl )L)1′ + yτ τ c (Yl (τl )L)1′′ ] Hd
+                yν c                    1                      1                       1
+              +    (ν ΦL)(1,1) Hu + M1 (τν )(ν c ν c )1 + M1′ (τν )(ν c ν c )1′′ + M3 (τν )(ν c ν c )3 ,                         (17)
+                 Λ                      2                      2                       2
+where ye,µ,τ are free parameters which can always be chosen to be real and positive by rotating phases
+of ec , µc and τ c . Yukawa couplings and right-handed neutrino masses are arranged as modular forms
+to be consistent with the invariance of modular symmetries, which are presented in the right panel of
+Table 1. Yl is a 3-plet modular form of Al4 . yν can only be a modulus-independent coefficient in this
+model instead of a modular form. M1 (τν ) = µ1 X, M1′ (τν ) = µ1′ X ′ and M3 (τν ) = µ3 Z represents 1-,
+
+                                                                      4
+           Fields    Al4   Aν4      2kl      2kν
+           ec        1      1     +2(+4)     +2        Yukawas / masses         Al4   Aν4      2kl      2kν
+           µc        1′′    1     +2(+4)     +2        Yl (τl )                  3     1    +2(+4)        0
+           τc        1′     1     +2(+4)     +2        M1 (τν )                  1     1      0          +4
+           L         3      1       0        −2        M1′ (τν )                 1     1′     0          +4
+           νc        1      3       0        +2        M3 (τν )                  1     3      0          +4
+           Φ         3      3       0        0
+           Hu,d      1      1       0        0
+
+Table 1: Representations arrangements for fields, Yukawa couplings and Majorana masses for right-
+handed neutrinos.
+
+
+
+1′ - and 3-plets modular forms appearing in right-handed neutrino mass terms and µ1 , µ1′ and µ3 are
+free parameters of a mass dimension.
+     The scalar Φ is used for the connection between two A4 ’s and its VEV is the key to break two groups
+to a single group. The operator (ν c ΦL)(1,1) Hu is expanded as
+                                                                      
+                                                     Φ11 Φ12 Φ13        L1
+                                   c c c
+                                 (ν1 , ν2 , ν3 )P23 Φ21 Φ22 Φ23  P23 L2  Hu .                                  (18)
+                                                                      
+
+                                                     Φ31 Φ32 Φ33        L3
+
+In the main text, we will fix the VEV of Φ at ⟨Φ⟩αi = vΦ (P23 )αi , where α, i = 1, 2, 3 and P23 is a
+permutation matrix
+                                                   
+                                               100
+                                       P23 = 0 0 1 .                                           (19)
+                                                   
+
+                                               010
+
+Note that the VEV is not unique. We discuss the VEV alignment and the equivalence of all VEVs up to
+basis transformation in Appendix C. Fixing Φ at its VEV, this term is left with yD (ν1c L1 +ν3c L2 +ν2c L3 )Hu ,
+where yD = yν vΦ /Λ. We can rewrite it as (ν c )T yD P23 LHu .
+   Now the superpotential terms become
+                                                                                        1
+        W |⟨Φ⟩ ⊃ [ec Ye (τl )L + µc Yµ (τl )L + τ c Yτ (τl )L] Hd + (ν c )T yD P23 LHu + (ν c )T Mν c (τν )ν c .   (20)
+                                                                                        2
+In the charged lepton sector, Ye , Yµ and Yτ are rearrangements of the triplet modular form Yl . In
+Table 1, we have listed two values of modular weight for Yl . For modular weight 2kl = 2, we have
+Ye = ye (Y1 , Y3 , Y2 )T ,Yµ = yµ (Y2 , Y1 , Y3 )T , and Yτ = yτ (Y3 , Y2 , Y1 )T . The mass matrix for charged
+leptons is given by
+                                                        
+                                                Y1 Y2 Y3
+                                   Ml∗ = Y3 Y1 Y2  diag{ye , yµ , yτ }vd .                               (21)
+                                                        
+
+                                                Y2 Y3 Y1
+
+Here and below, we use the left-right convention, (e.g., lL Ml lR + h.c.) and thus the complex conjugation
+∗ appears in some mass matrices. Similarly, for modular weight 2kl = 4, we have the Yukawa form
+
+                                                           5
+modified to Ye = ye (Z1 , Z3 , Z2 )T ,Yµ = yµ (Z2 , Z1 , Z3 )T , and Yτ = yτ (Z3 , Z2 , Z1 )T . Then the charged
+lepton mass matrix is modified to
+                                                     
+                                           Z1 Z2 Z3
+                                  Ml∗ = Z3 Z1 Z2  diag{ye , yµ , yτ }vd .                                 (22)
+                                                     
+
+                                           Z2 Z3 Z1
+
+The Majorana mass matrix for right-handed neutrinos MR = Mν∗c is in general expressed as
+                                                                   
+                              µ1 X    0 µ1′ X ′        2Z1 −Z3 −Z2
+                   MR∗ =  0 µ1′ X ′ µ1 X  + µ3 −Z3 2Z2 −Z1  .                                                 (23)
+                                                                   
+
+                             µ1′ X ′ µ1 X  0           −Z2 −Z1 2Z3
+
+The effective neutrino mass matrix is obtained by the Type-I seesaw mechanism after the moduli fields
+and Higgs gains VEVs,
+
+                                              Mν = −MD MR−1 MD
+                                                             T
+                                                               ,                                                  (24)
+
+where MD = yD P23 vu .
+
+
+4    Flavour textures at stabilisers
+We consider the case that τl and τν are fixed at stabilisers, where some analytical results can be obtained.
+   Given any modular transformation γ ∈ Γ3 , a stabiliser τγ refers to some special value in the moduli
+space which satisfies γτγ = τγ . Note that γτγ = τγ may have more than one solutions. In such case, we
+denote each stabiliser as τγi . Stabilisers satisfy the following properties:
+
+    • A stabiliser of γ is also a stabiliser of γ 2 , i.e., τγ = τγ 2 .
+
+    • If τγ is a stabiliser of γ, γ1 τγ is a stabiliser of γ1 γγ1−1 , i.e., τγ1 γγ −1 = γ1 τγ , for any given γ1 ∈ A4 .
+                                                                                1
+
+    • The stabiliser τγ preserves the residual symmetry generated by γ.
+
+There are 14 independent stabilisers in the fundamental domain of Γ3 [30, 53, 62]. They and the corre-
+sponding residual symmetries are listed in Table 2, where the former eight preserve Z3 symmetries and
+the rest preserve Z2 symmetries.
+    Stabilisers restrict flavour structures: Once τ takes a VEV at a stabiliser τγ , Γ3 is spontaneously
+broken, but the subgroup generated by γ is still conserved in the relevant superpotential terms and the
+consequence mass terms in the Lagrangian, leading to restrictions on the mass matrix. In detail, given
+left- and right-handed fermions fL and fR transformed following the ordinary modular transformation
+
+                                           fL → (cτ + d)2kfL ρfL (γ) fL ,
+                                           fR → (cτ + d)2kfR ρfR (γ) fR ,                                         (25)
+
+where 2kfL and 2kfR are modular weights of fL and fR , and ρfL (γ) ρfR (γ) are unitary representation
+matrices of γ along the representations of fL and fR , respectively. Once τ takes the VEV at τγ , the mass
+terms, fL Mf fR + h.c., is invariant under the transformation, and thus Mf should satisfy the following
+identity
+
+                                (cγ τγ + dγ )2kfR −2kfL ρfL (γ)† Mf ρfR (γ) = Mf ,                                (26)
+
+                                                           6
+                 Stabilisers τγ                                Residual modular symmetry at τγ
+                                                 1
+                 τT 1 = i∞,            τT 2 = − ω−1 +1         Z3T = {1, T, T 2 }
+                 τST S1 = 0,           τST S2 = ω − 1          Z3ST S = {1, ST S, ST 2 S}
+                 τST 1 = 1,            τST 2 = ω               Z3ST = {1, ST, T 2 S}
+                 τT S1 = −1,           τT S2 = ω + 1           Z3T S = {1, T S, ST 2 }
+                 τS1 = i,              τS2 = 23 + 2i           Z2S = {1, S}
+                                                                     2
+                 τT ST 2 1 = 1 + i,    τT ST 2 2 = − 12 + 2i   Z2T ST = {1, T ST 2 }
+                                                                   2
+                 τT 2 ST 1 = −1 + i,   τT 2 ST 2 = 21 + 2i     Z2T ST = {1, T 2 ST }
+
+                                                                                             √
+     Table 2: Stabilisers and residual symmetries at stabilisers, where ω = (−1 +                3i)/2 = e2πi/3 .
+
+
+where cγ and dγ are values of c and d at γ. Below, we will give a comprehensive discussion on the
+charged lepton and neutrino mass structure at stabilisers.
+   We first discuss the viable stabilisers in the charged lepton sector. For modular weight at +2, The
+determinant of charged lepton mass matrix Eq. (21) is given by
+
+                 Det(Ml∗ ) = ye yµ yτ (Y1 + Y2 + Y3 )(Y12 + Y22 + Y32 − Y1 Y2 − Y2 Y3 − Y1 Y3 ) .                   (27)
+
+It is invariant under the T transformation, τl → τl + 1. Following this properties, we discuss variable
+                                                                           √            √                       √
+stabilisers as follows. At τl = τS1 , τS2 , Y is calculated to be (− 3 − 2, 3 + 1, 1)T Y3 (τS1 ), (1, 3 +
+     √
+1, − 3 − 2)T Y1 (τS2 ), respectively, where Y3 (τS1 ) ≈ −0.273987 and Y1 (τS2 ) ≈ 0.54798. The determinant
+Det(Ml∗ ) vanishes in these cases, which conflicts with masses of charged leptons. Under the T trans-
+formation, we checked Det(Ml∗ ) = 0 at τl = τT ST 2 1 , τT ST 2 2 , τT 2 ST 1 , τT 2 ST 2 . We are then left with the
+rest eight stabilisers. The Yukawa form Y and charged lepton mass matrix Ml at these stabilisers are
+calculated directly. At τl = τT 1 , Y = (1, 0, 0)T . We obtain a diagonal charged lepton mass matrix at τT 1 ,
+Ml (τT 1 ) = MlT , where MlT is a notation of the following matrix invariant under the T transformation,
+                                                            
+                                                      ye 0 0
+                                           MlT =  0 yµ 0  vd .                                                 (28)
+                                                            
+
+                                                      0 0 yτ
+In other word, a modular Z3 residual symmetry generated by T is left unbroken in the mass matrix,
+which is denoted as MlT . At τl = τT 2 , Y = (0, 0, 1)T Y3 (τT 2 ) with Y3 (τT 2 ) ≈ −4.26903. The mass matrix
+Ml is not diagonal, Ml (τT 2 ) = P 2 MlT with
+                                                           
+                                                      010
+                                              P = 0 0 1 .                                               (29)
+                                                           
+
+                                                      100
+The Yukawa form and charged lepton mass matrix at other stabilisers are also obtained directly. We
+classify all viable stabilisers in the charged lepton sector into two sets, labelled as case A and case B
+below. The modular form Y and mass matrix Ml at these stabilisers are given below,
+                                
+                                
+                                  τl = τT 1 , Y = (1, 0, 0)T ,               Ml = MlT ,
+                                                        1 2 2 T
+                                                                              Ml = SMlT ,
+                                
+                                         ST S1 , Y ∝ (− 3 , 3 , 3 ) ,
+                                τ = τ
+                                    l
+                     Case A :                                                                        (30)
+                                
+                                  τl = τST 1 , Y ∝ (− 13 , 23 ω, 23 ω 2 )T , Ml = T ST 2 MlT ,
+                                
+                                   τl = τT S1 , Y ∝ (− 31 , 23 ω 2 , 23 ω)T , Ml = T 2 ST MlT ;
+                                
+
+
+                                                           7
+                               
+                               
+                                τl = τT 2 , Y ∝ (0, 0, 1)T ,                Ml = P 2 MlT ,
+                                                     2 2         1 T
+                                                                             Ml = SP 2 MlT ,
+                               
+                                       ST S2 , Y ∝ ( 3 , 3 , − 3 ) ,
+                               τ = τ
+                                  l
+                      Case B :                                                                                           (31)
+                               
+                                τl = τST 2 , Y ∝ ( 23 , 23 ω, − 13 ω 2 )T , Ml = T ST 2 P 2 MlT ,
+                               
+                                 τl = τT S2 , Y ∝ ( 23 , 23 ω 2 , − 13 ω)T , Ml = T 2 ST P 2 MlT .
+                               
+
+Here and below, without leading to any misunderstanding, we do not distinguish S, T, · · · with their
+triplet representation matrices in the complex basis, which are given in Appendix A. In some of the
+formulas of Ml above, we have dismissed an overall unphysical phase factor. We then discuss the modular
+weight at 2kl = 4. The charged lepton mass matrix is given in Eq. (22). Its determinant vanishes at
+τl = τS1 , τS2 , τT ST 2 1 , τT ST 2 2 , τT 2 ST 1 , τT 2 ST 2 , and thus we will not consider them. At the other stabilisers,
+we find that Ml can also be written in similar forms as above. Again, we classify the stabilisers into two
+sets, and the modular form Z and mass matrix Ml are listed below.
+                                          
+                                          
+                                             τl = τT 1 , Z = (1, 0, 0)T ,                Ml = MlT ,
+                                                                        1 2 2 T
+                                                                                          Ml = SMlT ,
+                                          
+                                                       ST S1 , Z ∝ (− 3 , 3 , 3 ) ,
+                                          τ = τ
+                                               l
+                          Case A :                                                                                       (32)
+                                          
+                                             τl = τST 1 , Z ∝ (− 13 , 32 ω, 23 ω 2 )T , Ml = T ST 2 MlT ,
+                                          
+                                              τl = τT S1 , Z ∝ (− 13 , 32 ω 2 , 23 ω)T , Ml = T 2 ST MlT ;
+                                          
+                                          
+                                          
+                                             τl = τT 2 , Z ∝ (0, 1, 0)T ,                Ml = P MlT ,
+                                                                      2    1 2 T
+                                                                                          Ml = SP MlT ,
+                                          
+                                                       ST S2 , Z ∝ ( 3 , − 3 , 3 ) ,
+                                          τ = τ
+                                               l
+                          Case C :                                                                                       (33)
+                                          
+                                             τl = τST 2 , Z ∝ ( 23 , − 13 ω, 23 ω 2 )T , Ml = T ST 2 P MlT ,
+                                          
+                                              τl = τT S2 , Z ∝ ( 23 , − 13 ω 2 , 23 ω)T , Ml = T 2 ST P MlT .
+                                          
+
+The first set gives the same direction for Z as those for Y in Eq. (30). Thus the same prediction is
+expected as that in Eq. (30) and we denote them also as case A. Case C give directions of modular
+forms different from cases A and B. In summary, we obtain 12 viable Ml ’s at different stabilisers which
+can be expressed in the form
+
+                                                Ml = T i S j T −i P k MlT                                                (34)
+
+for i = 0, 1, 2, j = 0, 1 and k = 0, 1, 2. We have also checked that by taking 2kl = 6, which is weight used
+in [53], only those with k = 0 is obtained. Even greater modular weights does not give more possibilities
+to the flavour structure. In all these cases, we can write Ml in the unified form
+
+                                                      Ml = Ul MlT                                                        (35)
+
+with Ul a unitary matrix which can be directly read from Eq. (34). Each of these matrices preserves a
+modular Z3 residual symmetry of A4 .
+    Now we consider mass matrices for neutrinos. Reminder the Majorana mass matrix for right-
+handed neutrinos in Eq. (23), we discuss its behaviour at stabilisers. Among fourteen stabilisers, eight
+of them (τT 1 , τST 1 , τT S1 , τST S1 , τT 2 , τST 2 , τT S2 , τST S2 ) lead to degenerate eigenvalues for neutrino masses,
+no matter what the values of µ1 , µ1′ and µ3 are. Thus, we will focus on the rest six.
+                                           √            √
+    At τν = τS1 , we have Y = (− 3 − 2, 3 + 1, 1)T Y3 (τS1 ) and
+                                                          √         
+                                              X = 3 2 3 + 3 Y32 (τS1 ) ,
+                                                            √          
+                                            X ′ = −3 2 3 + 3 Y32 (τS1 ) ,
+                                                               √ 
+                                               Z = 3 2 + 3 Y32 (τS1 ) (1, 1, 1)T ,                                     (36)
+
+                                                              8
+where Y3 (τS1 ) ≈ −0.273987. It is convenient to rewrite the right-handed neutrino mass matrix in an
+S-invariant simplified form (namely satisfying SMR S T = MRS )
+                                                                   
+                                     2 −1 −1          100            001
+                       MRS = M0 −1 2 −1 + g 0 0 1 + g ′ 0 1 0 ,                         (37)
+                                                                   
+
+                                    −1 −1 2           010            100
+
+where M0 is a real and undetermined overall mass scale, and g and g ′ are two complex dimensionless
+parameters. Applying the seesaw formula, we obtain the light neutrino mass matrix as
+                                                                                 
+                    2 −1 −1           2   100             ′2   010          ′      001
+                              3−g             3−g                gg + 3 
+     MνS = m0  −1 2 −1  +            0 0 1+             1 0 0+             0 1 0  , (38)
+                                                                                       
+                                  g+g ′              g+g   ′              g+g  ′
+                   −1 −1 2                010                  001                 100
+
+where
+                                                         yD2 v2
+                                                              u
+                                         m0 =                                                                   (39)
+                                                M0 (9 − g 2 − g ′2 + gg ′ )
+
+is an overall mass parameter for light neutrinos. Ref. [21] construct the light neutrino mass via the Wein-
+berg operator, where the third term on the right-hand side of the above equation cannot be obtained.
+It is convenient to check that MνS preserves a modular Z2 symmetry generated by S.
+                                   √         √
+    At τν = τS2 , we have Y = (1, 3 + 1, − 3 − 2)T Y1 (τS2 ) and
+                                              √       
+                                    X = −3 2 3 + 3 Y12 (τS2 ) ,
+                                            √      
+                                   X ′ = 3 2 3 + 3 Y12 (τS2 ) ,
+                                               √ 
+                                    Z = 3 2 + 3 Y12 (τS2 ) (1, 1, 1)T ,                                (40)
+
+where Y1 (τS2 ) ≈ 0.54798. We can find that the mass matrix Mν c at τν = τS2 is exactly the same as
+that at τν = τS1 once we consider parameter replacements µ1 Y32 (τS1 ) → −µ1 Y12 (τS2 ), µ1′ Y32 (τS1 ) →
+−µ1′ Y12 (τS2 ) and µ3 Y32 (τS1 ) → µ3 Y12 (τS2 ). Therefore, the mass matrices in Eqs. (37) and (38) still
+apply. Neutrino mass matrix at stabilisers τT ST 2 1 , τT 2 ST 1 , τT ST 2 2 and τT 2 ST 2 are obtained following the
+transformation T n (for n = 1, 2), i.e., τν → T n τν = τν + n, τSi → T n τSi = τT n ST −n i ,
+
+                                         MR (τT n ST −n i ) = T n MRS T n .                                     (41)
+
+Considering the seesaw formula, the light neutrino mass matrix is transformed as
+
+                          Mν (τT n ST −n i ) = −MD MR−1 (τT n ST −n i )MD
+                                                                        T
+                                                                          = T n MνS T n ,                       (42)
+
+where T MD = MD T 2 has been used. In conclusion, we have six stabilisers to give non-degenerate
+neutrino masses. stabilisers and mass matrices for heavy neutrinos and light neutrinos are respectively
+given by
+                     
+                      τν = τS1 , τS2 ,
+                                                     MR = MRS ,     Mν = MνS ,
+                         τν = τT ST 2 1 , τT ST 2 2 , MR = T MRS T, Mν = T MνS T,                  (43)
+                                                             2   S 2       2    S 2
+                     
+                         τν = τT 2 ST 1 , τT 2 ST 2 , MR = T MR T , Mν = T Mν T .
+                     
+
+
+
+                                                          9
+The neutrino mass matrix can be analytically diagonalised via Uν† Mν Uν∗ = diag{m1 , m2 , m3 }. Here
+three mass eigenvalues are solved to be
+
+                                     (yD vu )4
+                              m22 =                ,
+                                   M02 |g + g ′ |2
+                                   (yD vu )4             1
+                             m2± =      2
+                                                                        √   .                                 (44)
+                                     M0 9 + |g| − Re(g g ∗ ) + |g ′ |2 ∓ 3A
+                                                     2 ′
+
+
+We can let m+ = m3 and m− = m1 for normal ordering (NO) for light neutrino masses, and m− = m3
+and m+ = m1 for inverted ordering (IO) for light neutrino masses. The unitary matrix in NO and IO
+is given by
+                                  q                  q        
+                                     4                  4
+                                                 C−                          C+
+                                              q
+                                             6                1          6
+                                 q B− q        3   q B+ q
+                                                                
+                                   1     1          1      1
+                                                                
+                                  −   C −   D     −    C  −   D
+                                              q
+                       Uν = T n    6 −         1    6 +         P+                          for NO,
+                                         2                 2
+                                                                
+                                 q B− q        3       B +     
+                                 − 1 C + 1 D q −q 1 C +q 1 D 
+                                         6   −        2       1      6   +        2
+                                         B−                   3       B+
+                                       q                            q                    
+                                          4                            4
+                                            C                            C
+                                                          q
+                                          6 +                 1        6 −
+                                     q  B  + q               3   q  B  − q
+                                   1      1         1      1
+                                                                
+                       Uν = T n  − 6 C+ − 2 D   1 − 6 C− − 2 D  P−
+                                               q
+                                                                                              for IO,         (45)
+                                                               
+                                 q B+ q         3      B −     
+                                 − 1 C + 1 D q −q 1 C +q 1 D 
+                                         6   +        2       1      6   −        2
+                                             B+               3          B−
+
+                                                                                      ′
+respectively for n = 0, 1, 2, where P± = diag{eiArg(E∓ )/2 , eiArg(g+g )/2 , eiArg(E± )/2 } and
+                              p
+                        A = 6(Reg)2 + 6(Reg ′ )2 + 6(Reg − Reg ′ )2 + [Im(g ′ g ∗ )]2 ,
+                              q
+                      B± = C±     2 + |D|2 ,
+                              √
+                      C± = 3Re(g ′ − 2g) ± A ,
+                        D = 3Reg ′ + iIm(g ′ g ∗ ) ,
+                                         √ ′ ∗
+                                     g′       3g D
+                       E± = 3 + g − −                .                                                        (46)
+                                     2       2C±
+   We discuss the property of the lepton flavour mixing matrix, which is a combination of unitary
+matrices Ul and Uν , U = Ul† Uν . The mixing matrix is parameterised in the form
+                                                                                      
+                                   c12 c13                  c13 s12           e−iδ s13
+                U = Pl  −c23 s12 − c12 eiδ s13 s23 c12 c23 − eiδ s12 s13 s23 c13 s23  Pν , (47)
+                                                                                      
+                                             iδ                     iδ
+                          s12 s23 − c12 c23 e s13 −c12 s23 − c23 e s12 s13 c13 c23
+
+where cij = cos θij , sij = sin θij with three mixing angles θ12 , θ13 and θ23 , Pν = diag{1, eiα21 /2 , eiα31 /2 }
+parametrises the contribution of two Majorana phases α21 and α31 , and Pl = diag{eiβ1 , eiβ2 , eiβ3 } refers
+to the three unphysical phases which can be rotated away by a phase redefinition of right-handed charged
+leptons. Given general forms of Ul and Uν from Eqs. (35) and (45), one can prove that
+                                                           
+                                                    × √13 ×
+                                                       √1
+                                                           
+                                                   × 3 × .
+                                            |U | =                                                          (48)
+                                                            
+                                                        1
+                                                     × √3 ×
+
+                                                              10
+Figure 1: The prediction of δ versus sin2 θ23 for neutrino mass in the NO. Points for χ2 < 10 (blue) and
+χ2 < 100 (light blue) are listed. The IO gives the same distribution and thus is not presented separately.
+
+
+Namely, the TM2 mixing, as well as the corresponding sum rule
+                                                             1
+                                         sin2 θ12 =                                                       (49)
+                                                      3(1 − sin2 θ13 )
+is always predicted at any available stabilisers in the framework of two modular A4 symmetries.
+    We show in Fig. 1 the numerical correlation between θ23 and the Dirac CP phase δ. Here we used
+a simple χ2 analysis with the χ2 function defined as
+                                               4 
+                                                   Pi − BFi 2
+                                               X           
+                                           2
+                                         χ =                         .                                    (50)
+                                                            σi
+                                               i=1
+
+Here Pi (for i = 1, 2, 3, 4) ∈ {θ12 , θ23 , θ13 , α} with α = ∆m221 /∆m231 for NO, and ∆m221 /∆m232 for IO. BFi
+and σi are the best fit (BF) value and the 1σ error of Pi , which are obtained from NuFIT v5.2 [63, 64].
+We let τl and τν be fixed at stabilisers we discussed above and scan parameters g and g ′ randomly in the
+complex plane with the absolute value restricted in (0, 10]. Then, we present the prediction of the Dirac
+phase δ versus sin2 θ23 for both NO and IO. Using the Type-I seesaw mechanism, we found that such
+prediction will always be same, no matter what the mass order, the values of τl and τν or the weight 2kl
+are. Therefore all values are put in on single figure. The independence of mass ordering is simply seen
+in Eq. (45) by changing signs for g and g ′ in Eq. (46). The prove of insensitivity to cases A, B, and C
+are not that straightforward. Instead, we first write out the expression of θ23 and δ in terms of C+ and
+D in the normal ordering for case A as
+                                                                  √
+                                                2       1 ReD 3C+ |D|
+                                            sin θ23 = +            2 + 3|D|2
+                                                        2    |D| C+
+                                                          2 + 3|D|2
+                                                   ImD C+
+                                       sin δ = −           2 − 3D 2 |                                     (51)
+                                                    |D| |C+
+
+These values are directly calculated by identify the mixing matrix U to Uν in Eq. (45) up to diagonal
+phase matrix. In Case B, the mixing matrix is different from U by including P 2 on the right hand
+
+                                                       11
+side. Expressions of sin2 θ23 and sin δ in terms of C+ and D is more complicated than those in Eq. (52).
+However, with a reparametrisation,
+
+                                ′      1
+                                         q                 √
+                               C+ = −       C+2 − 3|D|2 − 2 3C ReD
+                                                               +
+                                       2
+                                       √
+                                    − 23 (C+ 2 − |D|2 ) + C ReD + 2iC ImD
+                                                           +          +
+                               D′ =        q                 √              ,                       (52)
+                                              C+2 − 3|D|2 − 2 3C ReD
+                                                                 +
+
+
+we have proved that sin2 θ23 and sin δ are expressed in a similar forms as Eq. (52) with C+ and D
+replaced by C+  ′ and D ′ , respectively. Case C can be proved similarly, which will not be repeated. In all
+
+three cases, we observe that the µ-τ permutation symmetry in the mixing matrix, i.e., |Uµi | = |Uτ i | for
+i = 1, 2, 3, which predicts θ23 = 45◦ and δ√= ±90◦ if θ23 ̸= 0 [65, 66], is included in the parameter space.
+Setting ReD = 0 in case A (or ReD′ ∝ 23 (C+       2 − |D|2 ) + C ReD = 0 in case B), we arrive at the µ-τ
+                                                                  +
+permutation symmetry. Furthermore, we obtain an approximate sum rule between θ23 and δ as
+                                        2  2            1 2
+                                              sin θ 23 −      + sin2 δ ≈ 1 .                            (53)
+                                     sin2 θ13            2
+                                                                                            2C 2
+This can be proved, e.g., in case A, by using the approximation sin2 θ13 ≈ 3|D|+2 and sin δ ≈ − ImD              |D| .
+    We also present predictions for mee which contributes to neutrinoless double beta decay vs the
+lightest neutrino mlightest which is either m1 for NO or m3 for IO, as well as the Majorana phases α21 vs
+α31 in Fig. 2. Different from the prediction of mixing angles and the Dirac CP phase, we obtain different
+predictions for these mass parameters. As discussed in Eqs. (30)-(33), three sets of lepton masses are
+classified into cases A, B, and C, respectively. These three cases lead to three different regions of
+predictions, while τν taking any of the six available stabilisers (τS1 , τS2 , τT ST 2 1 , τT ST 2 2 , τT 2 ST 1 , τT 2 ST 2 )
+does not lead to a difference. To see how the difference comes from, we write the light neutrino mass
+matrix in the flavour basis, Mfν = U † Mν U ∗ . In cases A, B, and C, M fν is respectively expressed in the
+                                       l     l
+form
+                                                                                                      
+                        2 −1 −1               2    100           ′2   010                 ′           001
+  fνA = m0 T m                     3−g                 3−g                 gg + 3                       m
+  M              ±  −1 2 −1  +                0 0 1+           1 0 0+                      0 1 0  T ,
+                     
+                                         g+g   ′             g+g  ′                   g+g      ′
+                       −1 −1 2                     010                001                             100
+                                                                                                      
+                        2 −1 −1                    0 1 0              0   0 1                         1  0  0
+  fB = m0 T m                      3 − g2              3 − g ′2            gg ′ + 3                     m
+  M              ±  −1 2 −1  +                  1 0 0   +          0   1 0  +                 0 0 1  T ,
+                     
+    ν                                          ′                  ′                            ′
+                                         g+g                 g+g                      g+g
+                                                                  
+                       −1 −1 2                     001                100                             010
+                                                                                                      
+                        2 −1 −1               2    001           ′2   100                 ′           010
+  fνC = m0 T m                     3−g                 3−g                 gg + 3                       m
+  M              ±  −1 2 −1  +                0 1 0+           0 0 1+                      1 0 0  T .
+                     
+                                         g+g   ′             g+g  ′                   g + g′
+                       −1 −1 2                     100                010                             001
+                                                                                                                         (54)
+
+Here, T m (for m = 0, 1, 2) and the ± sign on the right-hand side come from the different choices of
+stabilisers in corresponding sets for τl and τν . They do not lead to any difference on the prediction
+because: 1) T m gives only an unphysical phase rotation on the left-hand side of the mixing matrix, and
+2) The ± signs are connected via (g, g ′ ) ↔ (−g, −g ′ ), and thus scanning g and g ′ in the complex plane
+does not distinguish the sign difference. Then, the only difference comes from the different combination
+between the three permutation matrices and the coefficients g and g ′ on the right-hand side of the
+
+                                                             12
+                        (a) τl in case A and τν at any of the six available stabilisers.
+
+
+
+
+                        (b) τl in case B and τν at any of the six available stabilisers.
+
+
+
+
+                        (c) τl in case C and τν at any of the six available stabilisers.
+
+Figure 2: Predictions of mass parameters mee vs mlightest , Majorana phases α31 vs α21 , and right-handed
+neutrino mass ratios M2 /M1 vs M3 /M1 in three cases. τl and τν are fixed at stabilisers mentioned in
+subcaptions. Points for χ2 < 10 (blue for NO, red for IO) and χ2 < 100 (light blue for NO, light red
+for IO) are listed.
+
+
+formula. Numerically, we have checked that the distributions of mee vs mlightest are quite different in
+three cases. In the NO, predicted values of m1 are mainly distributed between 0.01 eV and 0.05 eV for
+case A and case B, and around 0.004 eV for case C, and values of mee between 0.001 eV and 0.05 eV
+for case A, between 0.002 and 0.01 for case B, around 0.005 eV for case C. In the IO, predicted values
+of m3 are mainly distributed between 0.01 eV and 0.1 eV for all three cases, and values of mee between
+0.012 eV and 0.1 eV for case A, around 0.05 eV for case B, between 0.012 eV and 0.05 eV for case C.
+All these cases show mee above meV, not falling into the “dark well” region [67–69]. For each cases, we
+
+
+                                                      13
+                                  Normal ordering                       Inverted ordering
+                       Case A         Case B      Case C       Case A        Case B       Case C
+             χ2           8.80          8.80        8.83         8.75          8.76         8.75
+              g       5.08e  i6.04   1.76e i3.31 1.39ei2.37   3.91e i1.81   0.78e i0.15 1.92ei6.23
+              g′      1.42ei3.49     2.46ei5.97  2.66ei3.28   0.37ei5.48    1.63ei3.99  5.55ei5.74
+             θ12        35.72◦        35.72◦      35.72◦        35.73◦        35.73◦      35.73◦
+             θ23        49.28◦        49.11◦      49.35◦        49.44◦        49.57◦      49.60◦
+             θ13         8.58◦         8.57◦       8.58◦         8.60◦         8.59◦       8.59◦
+              δ          134◦          228◦        225◦          224◦          222◦        222◦
+              α         0.0295        0.0295      0.0296       −0.0297      −0.0298      −0.0297
+          mlightest   0.0126 eV 0.0108 eV 0.0030 eV           0.0658 eV 0.0329 eV 0.0231 eV
+           mee        0.0139 eV 0.0022 eV 0.0036 eV           0.0759 eV 0.0517 eV 0.0535 eV
+           α21          354.9◦        183.6◦      319.8◦        313.6◦        303.0◦        1.6◦
+           α31          209.8◦        335.8◦      248.6◦        105.5◦        329.5◦      157.9◦
+          M2 /M1         3.386         3.706       5.497        1.005         1.011        1.012
+          M3 /M1         4.101         4.732      16.527        1.256         1.818        2.384
+
+
+Table 3: Inputs and predictions for points with minimal χ2 values for each cases in our scan. In case
+A, we take τl = τT 1 , in cases B and C, we take τl = τT 2 , and τν = τS1 in all cases. α = ∆m221 /∆m231 for
+NO, and ∆m221 /∆m232 for IO.
+
+
+show benchmark points with minimal χ2 values in Table 3.
+    We have also checked the prediction of right-handed neutrino mass spectrum. According to the
+seesaw formula and MD ∝ P23 , M1 , M2 and M3 can be obtained via a permutation of (yD vu )2 /m1 ,
+(yD vu )2 /m2 and (yD vu )2 /m3 . For NO of light neutrino masses, the mass ratios satisfy M2 /M1 = m3 /m2
+and M3 /M1 = m3 /m1 ; for IO, M2 /M1 = m2 /m1 and M3 /M1 = m2 /m3 . Here we used the convention
+M1 < M2 < M3 for both NO and IO. As ∆m221 , ∆m231 and ∆m232 have been measures, we have
+correlations for the right-handed neutrino mass ratios
+                                              s
+                                   M3    M2        1−α
+                                       =               M2 2
+                                                                    for NO ,
+                                   M1    M1 1 − α( M       )
+                                                         1
+                                              s
+                                   M3    M2             α
+                                       =                 M2 2
+                                                                     for IO                            (55)
+                                   M1    M1 (1 + α)( M        ) − 1
+                                                            1
+
+
+in all three cases. However, the predicted regions of M2 /M1 and M3 /M1 are different, as seen in Fig. 2.
+In particular, case C prefers a mass hierarchy larger than the other two cases, M2 /M1 ≃ (5, 6) and
+M3 /M1 ≃ (10, 30).
+
+
+5    Summary
+We discussed lepton flavour mixing in modular Al4 × Aν4 symmetries. With the help of a bi-triplet
+scalar, two A4 symmetries are spontaneously broken to a single A4 after the scalar gains the VEV. The
+lower-energy theory appears as an effective flavour model in one modular A4 symmetry evolving two
+
+
+                                                     14
+                              1   1′   1′′    3 in complex basis        3 in real basis
+                                                                               
+                                                    1 0 0                    010
+                          T   1   ω    ω2         0 ω 0                  0 0 1
+                                                                               
+
+                                                    0 0 ω2                   100
+                                                                                 
+                                                   −1 2 2                  1 0 0
+                                               1
+                          S   1    1    1      3  2 −1 2               0 −1 0 
+                                                                                  
+
+                                                    2 2 −1                 0 0 −1
+
+Table 4: The representation matrices for the A4 generators T and S used in the main text. T and S
+in the triplet complex basis ρ3 and the triplet real basis ρ̃3 are connected via Eq. (58).
+
+
+
+moduli fields, τl contributing to charged lepton Yukawa couplings and τν contributing to right-handed
+neutrino mass matrix.
+    We gave a comprehensive study on lepton flavour mixing for moduli fields fixed at stabilisers. We
+let both moduli fields τl and τν scan among all 14 stabilisers of Γ3 , 8 of them preserving modular Z3
+symmetries and the other 6 preserving modular Z2 symmetries. In order to generate correct charged
+lepton mass spectrum, τl has to take a Z3 -invariant stabiliser. τν should be fixed at a Z2 stabiliser to
+avoid degenerate masses for light neutrinos. We have proved that the TM2 mixing pattern is always
+generated at any of these stabilisers. However the predicted region of mee vs mlightest , as well as the
+correlation between two Majorana phases α21 and α31 , are different, and classified into three cases for
+light neutrino masses in either normal ordering or inverted ordering.
+
+   Acknowledgement
+   The work was partly supported by National Natural Science Foundation of China under Grant No.
+12205064 and Zhejiang Provincial Natural Science Foundation of China under Grant No. LDQ24A050002.
+
+
+Appendix
+
+A     Multiplication rule of A4 group
+A4 is the group of even permutations of four objects. It is a subgroup of Γ, with generators satisfying
+S 2 = (ST )3 = T 3 = 1. It contains 12 elements. The latter are classified into four conjugacy classes
+
+                                        C1 = {1} ,
+                                        C2 = {S, T ST 2 , T 2 ST } ,
+                                        C3 = {T, ST S, ST, T S} ,
+                                        C3′ = {T 2 , ST 2 S, T 2 S, ST 2 } .                          (56)
+
+A4 contains 4 irreducible representations, 1, 1′ , 1′′ and 3. The representations follow the multiplicities
+
+                   1⊗1=1 ,          1′ ⊗ 1′ = 1′′ ,         1′′ ⊗ 1′′ = 1′ ,    1′ ⊗ 1′′ = 1 .
+                          1(′,′′) ⊗ 3 = 3 ,      3 ⊗ 3 = 1 ⊕ 1′ ⊕ 1′′ ⊕ 3S ⊕ 3A .                     (57)
+
+
+
+                                                       15
+    Generators in the representations are given by matrices in Table 4. We listed the triplet represen-
+tation of T and S in both the complex basis ρ3 and real basis ρ̃3 . The former one is widely used to
+derive the flavour mixing and the latter is more convenient to derive the VEV of the bi-triplet scalar Φ
+as discussed in appendix C. The two bases are connected via a unitary Uω ,
+                                                                             
+                                                                      1 1 1
+                                                                  1 
+                      ρ3 (γ) = Uω ρ̃3 (γ)Uω† , ã = Uω† a , Uω = √ 1 ω 2 ω  ,                     (58)
+                                                                              
+                                                                   3        2
+                                                                      1 ω ω
+
+where a and ã are triplets in the complex basis and real basis, respectively.
+    In the complex basis, the representation matrix satisfies ρT3 (γ)P23 ρ3 (γ) = P23 . The multiplication
+rule is listed as follows:
+                           
+                     a1       b1
+                   a2  ⊗ b2  = (a1 b1 + a2 b3 + a3 b2 )1 ⊕ (a3 b3 + a1 b2 + a2 b1 )1′
+                           
+
+                     a3 3     b3 3
+                                  ⊕ (a2 b2 + a1 b3 + a3 b1 )1′′
+                                                                                
+                                         2a1 b1 − a2 b3 − a3 b2      a2 b3 − a3 b2
+                                    1                            1
+                                  ⊕ 2a3 b3 − a1 b2 − a2 b1  ⊕ a1 b2 − a2 b1  ,
+                                                                                  
+                                    3                             2
+                                         2a2 b2 − a1 b3 − a3 b1 3    a3 b1 − a1 b3 3
+                                   
+                             b1       ab3
+                     a1′ ⊗ b2  = ab1  ,
+                                   
+
+                             b3       ab2
+                             3     3
+                             b1       ab2
+                     a1′′ ⊗ b2  = ab3  .                                                         (59)
+                                   
+
+                             b3 3     ab1 3
+
+In the real basis, it is given by
+                            
+                    a1         b1
+                                                                           2
+                                                                                     
+                 a2  ⊗ b2  = (a1 b1 + a2 b2 + a3 b3 )1 ⊕ a1 b1 + ω a2 b2 + ωa3 b3 1′
+                            
+
+                    a3 3       b3 3
+                                    ⊕ a1 b1 + ωa2 b2 + ω 2 a3 b3 1′′
+                                                                
+                                                                             
+                                           a2 b3 + a3 b2          a2 b3 − a3 b2
+                                      1                      1
+                                    ⊕ a3 b1 + a1 b3  ⊕ a3 b1 − a1 b3  ,
+                                                                               
+                                      3                       2
+                                           a1 b2 + a2 b1 3        a1 b2 − a2 b1 3
+                                             
+                               b1        ab1
+                       a1′ ⊗ b2  =  ωab2  ,
+                                             
+
+                               b3 3     ω 2 ab3 3
+                                             
+                               b1        ab1
+                      a1′′ ⊗ b2  = ω 2 ab2  .                                                    (60)
+                                             
+
+                               b3 3     ωab3 3
+
+
+
+
+                                                   16
+B      Modular forms of weight 2 for A4
+At 2k = 2, there are three modular forms which form an irreducible triplet of A4 . They are expressed
+in terms of the Dedekind eta functions η(τ ) and its derivative:
+                                                            ∞
+                                                            Y
+                                           η(τ ) = q 1/24       (1 − q n ), q = e2πiτ .                   (61)
+                                                            n=1
+
+In the complex basis, the triplet Y = (Y1 , Y2 , Y3 )T can be expressed as
+                                     "                                                             #
+                                   i η ′ ( τ3 ) η ′ ( τ +1
+                                                         3 )      η ′ ( τ +2
+                                                                          3 )            η ′ (3τ )
+                        Y1 (τ ) =                + τ +1 + τ +3 − 27                                  ,
+                                  2π η( τ3 )       η( 3 )         η( 3 )                 η(3τ )
+                                     "                                                  #
+                                    i η ′ ( τ3 )         ′ τ +1
+                                                    2η ( 3 )               η ′ ( τ +2
+                                                                                   3 )
+                        Y2 (τ ) = −              +ω                + ω τ +3                ,
+                                    π η( τ3 )          η( τ +13 )          η( 3 )
+                                     "                                                  #
+                                    i η ′ ( τ3 )     η ′ ( τ +1 )          η ′ ( τ +2 )
+                        Y3 (τ ) = −              + ω τ +1    3
+                                                                  + ω 2 τ +3       3
+                                                                                           .              (62)
+                                    π η( τ3 )        η( 3 )                η( 3 )
+
+In the real basis, we have Ỹ = (Ỹ1 , Ỹ2 , Ỹ3 )T = Uω† Y :
+                                    √ " ′ τ                                                         #
+                                   i 3         η ( 3 ) η ′ ( τ +1
+                                                               3  )     η ′ ( τ +2 )
+                                                                                3         η ′ (3τ )
+                        Ỹ1 (τ ) =         − τ + τ +1               + τ +3           −9               ,
+                                    2π         η( 3 )    η( 3 )         η( 3 )            η(3τ )
+                                    √ "                                                          #
+                                   i 3 η ′ ( τ3 ) η ′ ( τ +13 )     η ′ ( τ +2
+                                                                             3 )      η ′ (3τ )
+                        Ỹ2 (τ ) =                   − τ +1 + τ +3 − 9                              ,
+                                    2π η( τ3 )         η( 3 )        η( 3 )           η(3τ )
+                                    √ "                                                          #
+                                   i 3 η ′ ( τ3 ) η ′ ( τ +13 )     η ′ ( τ +2
+                                                                             3 )      η ′ (3τ )
+                        Ỹ3 (τ ) =                   + τ +1 − τ +3 − 9                              .     (63)
+                                    2π η( τ3 )         η( 3 )        η( 3 )           η(3τ )
+
+
+C      Vacuum alignments for Φ
+In this appendix, we discuss how to break Al4 × Aν4 to a single A4 via the VEV of a bi-triplet Φ.
+    Vacuum alignments for the bi-triplet scalar Φ can be realised using the driving field method. It
+has been proved in [44] that in the framework of S4 × S4 , by introducing one bi-triplet and one triplet
+driving fields, the minimisation of the superpotential gives 24 solutions, each of them mapping to an
+element of S4 . All these VEVs are equivalent to each other following a group transformation of S4 and
+lead to the breaking of S4 × S4 to a single S4 . Thus, one can fix the VEV ⟨Φ⟩ ∝ P23 without loss of
+generality. The situation in A4 × A4 is slightly different and we will discuss below.
+    We consider the same setup as used in [53], one bi-triplet driving field χlν ∼ (3, 3) and one triplet
+driving field χν ∼ (1, 3) (or alternatively, χl ∼ (3, 1)) of Al4 × Aν4 . A renormalisable superpotential
+terms for the vacuum alignment are given by
+
+                       wd = gS (ΦΦ)(3S ,3S ) + gA (ΦΦ)(3A ,3A ) + MΦ χlν + gS′ (ΦΦ)(1,3) χν ,
+                                                                   
+                                                                                                          (64)
+
+where M is a mass-dimensional coefficient, gS and gA are dimensionless parameters. Minimisation of
+the superpotential gives rise to equations, in the real triplet basis, as
+                      X        X
+                                     (gS |ϵαβγ ||ϵijk | + gA ϵαβγ ϵijk )Φ̃βj Φ̃γk + MΦ̃αi = 0 ,
+                         j,k=1,2,3; β,γ=1,2,3
+
+
+                                                                  17
+                       X         X
+                                          |ϵijk |Φ̃βj Φ̃βk = 0                                           (65)
+                     j,k=1,2,3; β=1,2,3
+
+for α = 1, 2, 3 and i = 1, 2, 3. For general values of gS and gA , with gS ̸= gA and gS ̸= −gA , these
+equations gives 24 non-trivial solutions, instead of 12. As summarised in [53], they are classified into
+two sets,
+                                                                       
+                         100
+                                        1 0 0          −1 0 0         −1 0 0
+                  ⟨Φ̃⟩ ∈  0 1 0  ,  0 −1 0  ,  0 −1 0  ,  0 1 0  ,
+                                                                        
+                        
+                              001        0 0 −1          0 0 1          0 0 −1
+                        
+                                                                      
+                           001          0 0 −1        0 0 −1         0 0 1
+                         1 0 0  ,  −1 0 0  ,  1 0 0  ,  −1 0 0  ,
+                                                                      
+
+                           010          0 1 0         0 −1 0         0 −1 0
+                                                                       
+                           010          0 1 0          0 −1 0       0 −1 0     
+                         0 0 1  ,  0 0 −1  ,  0 0 1  ,  0 0 −1  vΦ
+                                                                       
+                                                                                
+                           100         −1 0 0         −1 0 0        1 0 0
+                                                                                
+                                                                       
+                         100
+                                        1 0 0          −1 0 0         −1 0 0
+                       ∪  0 0 1  ,  0 0 −1  ,  0 0 1  ,  0 0 −1  ,
+                                                                        
+                        
+                              010        0 −1 0          0 −1 0         0 1 0
+                        
+                                                                      
+                           010          0 1 0         0 −1 0         0 −1 0
+                         1 0 0  ,  −1 0 0  ,  1 0 0  ,  −1 0 0  ,
+                                                                      
+
+                           001          0 0 −1        0 0 −1         0 0 1
+                                                                       
+                           001         0 0 −1          0 0 −1         0 0 1    
+                         0 1 0  ,  0 −1 0  ,  0 1 0  ,  0 −1 0  vΦ ,                        (66)
+                                                                       
+                                                                                
+                           100         1 0 0          −1 0 0        −1 0 0
+                                                                                
+
+where vΦ is a constant which satisfies vΦ ∝ M/(gS + gA ) for the first set and vΦ ∝ M/(gS − gA ) for the
+second set. In the specific case gS = gA , only solutions of the first set are valid. Similarly, if gS = −gA ,
+only solutions of the second set are valid.
+    The first set correspond to all 12 elements of A4 in the triplet real basis, i.e., ρ̃3 (γ)vΦ . The second
+set are different from elements of A4 by an permutation matrix, e.g., ρ̃3 (γ)P23 vΦ .
+                                                                        P
+    Using the basis transformation, we obtain solutions for ⟨Φ⟩iα = j,β (Uω )ij (Uω )αβ ⟨Φ̃⟩jβ in the com-
+plex basis. With the help of Uω† = Uω P23 , we can express all these solutions as
+
+                                             ⟨Φ⟩ = ρ3 (γ)P23 vΦ , ρ3 (γ)vΦ                               (67)
+
+with γ being any element of A4 . Below, we prove that any of these VEVs breaks two A4 ’s to a single
+A4 .
+     Given any modular transformation γl ∈ Al4 and γν ∈ Aν4 , the Dirac Yukawa coupling term for
+neutrinos (ν c ΦL)(1,1) Hu = (ν c )T P23 ΦP23 LHu , before Φ gains the VEV, transforms as
+
+                  (ν c )T P23 ΦP23 LHu → (ν c )T ρT                    T
+                                                  3 (γν )P23 ρ3 (γν )Φρ3 (γl )P23 ρ3 (γl )LHu .          (68)
+
+Using the identity ρT3 P23 ρ3 = P23 , we see that the right-hand side is identical to the left-hand side. Now
+let us fix Φ at one of VEVs and discuss the breaking of two A4 ’s.
+
+
+                                                             18
+• If Φ takes a VEV of the first set, i.e., ρ3 (γ)P23 vΦ , the coupling becomes (ν c )T P23 ρ3 (γ)LvΦ Hu .
+  Under the modular transformation, we have
+
+                                                                                              −1
+        (ν c )T P23 ρ3 (γ)L → (ν c )T ρT                              c T T
+                                       3 (γν )P23 ρ3 (γ)ρ3 (γl )L = (ν ) ρ3 (γν )P23 ρ3 (γγl γ )ρ3 (γ)L .   (69)
+
+  The right-hand side is identical to the left-hand side only if γν = γγl γ −1 . Namely, the modular
+  transformation in the neutrino sector is conjugate to that in the lepton sector. It is convenient
+  to re-write ν c in a new basis νγc = ρ−1        c               c T                c T
+                                          3 (γ)ν , and then (ν ) P23 ρ3 (γ)L = (νγ ) P23 L. Once the
+  conjugacy relation between γν and γl is imposed, a modular transformation in the lepton sector
+  L → ρ3 (γl )L results in a modular transformation in the neutrino sector νγc → ρ3 (γl )νγc , and
+  (νγc )T P23 L is invariant. Here and below, we ignore flavour-independent overall factors (cτ + d)2k .
+  The Majorana mass term 21 (ν c )T Mν c (τν )ν c after the basis transformation is given by
+
+                                             1 c T
+                                              (ν ) Mν c (γτν )νγc .                                         (70)
+                                             2 γ
+  Therefore, a VEV at ρ3 (γ)P23 vΦ is equivalent to fixing the VEV at P23 vΦ and shifting the Majorana
+  mass from Mν c (τν ) to Mν c (γτν ) after the basis of right-handed neutrino transforming from ν c to
+  νγc = ρ−1    c
+         3 (γ)ν .
+
+• If Φ takes a VEV of the second set, i.e., ρ3 (γ)vΦ , the coupling becomes (ν c )T P23 ρ3 (γ)P23 LvΦ Hu .
+  Under the modular transformation, we have
+
+                        (ν c )T P23 ρ3 (γ)P23 L → (ν c )T ρT
+                                                           3 (γν )P23 ρ3 (γ)P23 ρ3 (γl )L .                 (71)
+
+  Here P23 is not a representation matrix of any element of A4 , but a representation matrix of an
+  outer automorphism. We denote it as ρ3 (U ). The automorphism group of A4 satisfies Aut(A4 ) ≃
+  S4 , the inner automorphism group Inn(A4 ) ≃ A4 , the outer automorphism group Out(A4 ) ≡
+  Aut(A4 )/Inn(A4 ) ≃ Z2 = {1, U }, and U can be regarded as the third generator of S4 which
+  satisfies U 2 = (SU )2 = (T U )2 = (ST U )4 = 1. Therefore, for any γl of A4 , there will always be an
+  element γl′ = U γl U of A4 . The right-hand side of the above formula equals
+
+                                              ′                                 ′ −1
+               (ν c )T ρT                                  c T T
+                        3 (γν )P23 ρ3 (γ)ρ3 (γl )P23 L = (ν ) ρ3 (γν )P23 ρ3 (γγl γ )ρ3 (γ)P23 L .          (72)
+
+  It is identical to the left-hand side of Eq. (71) only if γν = γγl′ γ −1 = (γU )γl (γU )−1 . For any
+  modular transformation in the charged lepton sector, there is always a follow-up modular trans-
+  formation in the neutrino sector to keep the Yukawa coupling invariant under a single A4 symmetry.
+  However, due to the involvement of U , the modular transformation in the neutrino sector is not
+  conjugate to that in the lepton sector. Using P23 ρ3 (γ) = ρT               −1
+                                                                          3 (γ )P23 and considering the basis
+  transformation νγ′c = P23 ρ−1        c                              c T
+                                3 (γ)ν , we may re-write (ν ) P23 ρ3 (γ)P23 L in a much simpler form
+  (νγ′c )T P23 L. Note that in this case, it is νγ′c , not νγc , following the same modular transformation as
+  that in the charged lepton sector. In the new basis, the Majorana mass term becomes
+                                             1 ′c T
+                                              (ν ) Mν c (γτν )νγ′c .                                        (73)
+                                             2 γ
+  Therefore, we have proven that a VEV at ρ3 (γ)vΦ is equivalent to fixing the VEV at P23 vΦ
+  and shifting Majorana mass from Mν c (τν ) to Mν c (γτν ) after the basis of right-handed neutrino
+  transforming from ν c to νγ′c = P23 ρ−1    c
+                                       3 (γ)ν .
+
+
+                                                     19
+References
+ [1] G. Altarelli and F. Feruglio, Nucl. Phys. B 720 (2005), 64-88 doi:10.1016/j.nuclphysb.2005.05.005
+     [arXiv:hep-ph/0504165 [hep-ph]].
+
+ [2] G. Altarelli and F. Feruglio, Nucl. Phys. B 741 (2006), 215-235 doi:10.1016/j.nuclphysb.2006.02.015
+     [arXiv:hep-ph/0512103 [hep-ph]].
+
+ [3] S. F. Ge, D. A. Dicus and W. W. Repko, Phys. Lett. B 702 (2011),                           220-223
+     doi:10.1016/j.physletb.2011.06.096 [arXiv:1104.0602 [hep-ph]].
+
+ [4] S. F. Ge, D. A. Dicus and W. W. Repko, Phys. Rev. Lett. 108 (2012),                         041801
+     doi:10.1103/PhysRevLett.108.041801 [arXiv:1108.0964 [hep-ph]].
+
+ [5] C. H. Albright and W. Rodejohann, Eur. Phys. J. C 62 (2009), 599-608 doi:10.1140/epjc/s10052-
+     009-1074-3 [arXiv:0812.0436 [hep-ph]].
+
+ [6] W. Grimus and L. Lavoura, JHEP 09 (2008), 106 doi:10.1088/1126-6708/2008/09/106
+     [arXiv:0809.0226 [hep-ph]].
+
+ [7] P. F. Harrison, D. H. Perkins and W. G. Scott, Phys. Lett. B 530 (2002), 167 doi:10.1016/S0370-
+     2693(02)01336-9 [arXiv:hep-ph/0202074 [hep-ph]].
+
+ [8] Z. z. Xing, Phys. Lett. B 533 (2002), 85-93 doi:10.1016/S0370-2693(02)01649-0 [arXiv:hep-
+     ph/0204049 [hep-ph]].
+
+ [9] F. Feruglio, doi:10.1142/9789813238053 0012 [arXiv:1706.08749 [hep-ph]].
+
+[10] T. Kobayashi, K. Tanaka and T. H. Tatsuishi, Phys. Rev. D 98 (2018) no.1, 016004
+     doi:10.1103/PhysRevD.98.016004 [arXiv:1803.10391 [hep-ph]].
+
+[11] J. C. Criado and F. Feruglio, SciPost Phys. 5 (2018) no.5, 042 doi:10.21468/SciPostPhys.5.5.042
+     [arXiv:1807.01125 [hep-ph]].
+
+[12] J. T. Penedo and S. T. Petcov,                   Nucl. Phys.       B    939     (2019),    292-307
+     doi:10.1016/j.nuclphysb.2018.12.016 [arXiv:1806.11040 [hep-ph]].
+
+[13] P. P. Novichkov, J. T. Penedo, S. T. Petcov and A. V. Titov, JHEP 04 (2019), 174
+     doi:10.1007/JHEP04(2019)174 [arXiv:1812.02158 [hep-ph]].
+
+[14] G. J. Ding, S. F. King, C. C. Li and Y. L. Zhou, JHEP 08 (2020), 164 doi:10.1007/JHEP08(2020)164
+     [arXiv:2004.12662 [hep-ph]].
+
+[15] T. Kobayashi, Y. Shimizu, K. Takagi, M. Tanimoto, T. H. Tatsuishi and H. Uchida, Phys. Lett. B
+     794 (2019), 114-121 doi:10.1016/j.physletb.2019.05.034 [arXiv:1812.11072 [hep-ph]].
+
+[16] T. Kobayashi, Y. Shimizu, K. Takagi, M. Tanimoto and T. H. Tatsuishi, PTEP 2020 (2020) no.5,
+     053B05 doi:10.1093/ptep/ptaa055 [arXiv:1906.10341 [hep-ph]].
+
+[17] H.    Okada    and  Y.    Orikasa,    Phys.    Rev.    D     100       (2019)    no.11,     115037
+     doi:10.1103/PhysRevD.100.115037 [arXiv:1907.04716 [hep-ph]].
+
+
+                                                  20
+[18] T. Kobayashi, N. Omoto, Y. Shimizu, K. Takagi, M. Tanimoto and T. H. Tatsuishi, JHEP 11
+     (2018), 196 doi:10.1007/JHEP11(2018)196 [arXiv:1808.03012 [hep-ph]].
+
+[19] F. J. de Anda, S. F. King and E. Perdomo, Phys. Rev. D 101 (2020) no.1, 015028
+     doi:10.1103/PhysRevD.101.015028 [arXiv:1812.05620 [hep-ph]].
+
+[20] H. Okada and M. Tanimoto, Phys. Lett. B 791 (2019), 54-61 doi:10.1016/j.physletb.2019.02.028
+     [arXiv:1812.09677 [hep-ph]].
+
+[21] P. P. Novichkov, S. T. Petcov and M. Tanimoto, Phys. Lett. B 793 (2019), 247-258
+     doi:10.1016/j.physletb.2019.04.043 [arXiv:1812.11289 [hep-ph]].
+
+[22] T. Nomura and H. Okada, Phys. Lett. B 797 (2019), 134799 doi:10.1016/j.physletb.2019.134799
+     [arXiv:1904.03937 [hep-ph]].
+
+[23] H. Okada and M. Tanimoto, Eur. Phys. J. C 81 (2021) no.1, 52 doi:10.1140/epjc/s10052-021-08845-
+     y [arXiv:1905.13421 [hep-ph]].
+
+[24] T. Nomura and H. Okada, Nucl. Phys. B 966 (2021), 115372 doi:10.1016/j.nuclphysb.2021.115372
+     [arXiv:1906.03927 [hep-ph]].
+
+[25] G. J. Ding, S. F. King and X. G. Liu, JHEP 09 (2019), 074 doi:10.1007/JHEP09(2019)074
+     [arXiv:1907.11714 [hep-ph]].
+
+[26] H. Okada and Y. Orikasa, [arXiv:1907.13520 [hep-ph]].
+
+[27] T. Nomura, H. Okada and O. Popov, Phys. Lett.                      B   803    (2020),   135294
+     doi:10.1016/j.physletb.2020.135294 [arXiv:1908.07457 [hep-ph]].
+
+[28] T. Kobayashi, Y. Shimizu, K. Takagi, M. Tanimoto and T. H. Tatsuishi, Phys. Rev. D 100 (2019)
+     no.11, 115045 [erratum: Phys. Rev. D 101 (2020) no.3, 039904] doi:10.1103/PhysRevD.100.115045
+     [arXiv:1909.05139 [hep-ph]].
+
+[29] T. Asaka, Y. Heo, T. H. Tatsuishi and T. Yoshida,                   JHEP     01   (2020),   144
+     doi:10.1007/JHEP01(2020)144 [arXiv:1909.06520 [hep-ph]].
+
+[30] G. J. Ding, S. F. King, X. G. Liu and J. N. Lu, JHEP 12 (2019), 030 doi:10.1007/JHEP12(2019)030
+     [arXiv:1910.03460 [hep-ph]].
+
+[31] D. Zhang, Nucl. Phys.          B   952   (2020),   114935   doi:10.1016/j.nuclphysb.2020.114935
+     [arXiv:1910.07869 [hep-ph]].
+
+[32] T. Nomura,       H. Okada and S. Patra,            Nucl. Phys.     B   967    (2021),   115395
+     doi:10.1016/j.nuclphysb.2021.115395 [arXiv:1912.00379 [hep-ph]].
+
+[33] X. Wang, Nucl. Phys. B 957 (2020), 115105 doi:10.1016/j.nuclphysb.2020.115105 [arXiv:1912.13284
+     [hep-ph]].
+
+[34] T. Kobayashi, T. Nomura and T. Shimomura, Phys. Rev. D 102 (2020) no.3, 035019
+     doi:10.1103/PhysRevD.102.035019 [arXiv:1912.00637 [hep-ph]].
+
+
+
+                                                 21
+[35] S. J. D. King and S. F. King, JHEP 09 (2020), 043 doi:10.1007/JHEP09(2020)043 [arXiv:2002.00969
+     [hep-ph]].
+
+[36] G. J. Ding and F. Feruglio, JHEP 06 (2020), 134 doi:10.1007/JHEP06(2020)134 [arXiv:2003.13448
+     [hep-ph]].
+
+[37] H. Okada and M. Tanimoto, Phys. Dark Univ. 40 (2023), 101204 doi:10.1016/j.dark.2023.101204
+     [arXiv:2005.00775 [hep-ph]].
+
+[38] T. Nomura and H. Okada,         JCAP 09 (2022),       049 doi:10.1088/1475-7516/2022/09/049
+     [arXiv:2007.04801 [hep-ph]].
+
+[39] T. Asaka,       Y. Heo and T. Yoshida,             Phys. Lett.      B    811   (2020),    135956
+     doi:10.1016/j.physletb.2020.135956 [arXiv:2009.12120 [hep-ph]].
+
+[40] H. Okada and M. Tanimoto, JHEP 03 (2021), 010 doi:10.1007/JHEP03(2021)010 [arXiv:2012.01688
+     [hep-ph]].
+
+[41] C. Y. Yao, J. N. Lu and G. J. Ding, JHEP 05 (2021), 102 doi:10.1007/JHEP05(2021)102
+     [arXiv:2012.13390 [hep-ph]].
+
+[42] F. Feruglio, V. Gherardi, A. Romanino and A.               Titov,       JHEP   05   (2021),   242
+     doi:10.1007/JHEP05(2021)242 [arXiv:2101.08718 [hep-ph]].
+
+[43] P. P. Novichkov, J. T. Penedo, S. T. Petcov and A. V. Titov, JHEP 04 (2019), 005
+     doi:10.1007/JHEP04(2019)005 [arXiv:1811.04933 [hep-ph]].
+
+[44] I. de Medeiros Varzielas, S. F. King and Y. L. Zhou, Phys. Rev. D 101 (2020) no.5, 055033
+     doi:10.1103/PhysRevD.101.055033 [arXiv:1906.02208 [hep-ph]].
+
+[45] T. Kobayashi, Y. Shimizu, K. Takagi, M. Tanimoto and T. H. Tatsuishi, JHEP 02 (2020), 097
+     doi:10.1007/JHEP02(2020)097 [arXiv:1907.09141 [hep-ph]].
+
+[46] J. C. Criado, F. Feruglio and S. J. D. King, JHEP 02 (2020), 001 doi:10.1007/JHEP02(2020)001
+     [arXiv:1908.11867 [hep-ph]].
+
+[47] S. F. King and Y. L. Zhou, Phys. Rev. D 101 (2020) no.1, 015001 doi:10.1103/PhysRevD.101.015001
+     [arXiv:1908.02770 [hep-ph]].
+
+[48] X. Wang and S. Zhou, JHEP 05 (2020), 017 doi:10.1007/JHEP05(2020)017 [arXiv:1910.09473 [hep-
+     ph]].
+
+[49] X. Wang, Nucl. Phys. B 962 (2021), 115247 doi:10.1016/j.nuclphysb.2020.115247 [arXiv:2007.05913
+     [hep-ph]].
+
+[50] B. Y. Qu, X. G. Liu, P. T. Chen and G. J. Ding, Phys. Rev. D 104 (2021) no.7, 076001
+     doi:10.1103/PhysRevD.104.076001 [arXiv:2106.11659 [hep-ph]].
+
+[51] G. J. Ding, S. F. King and X. G. Liu, Phys. Rev. D 100 (2019) no.11, 115005
+     doi:10.1103/PhysRevD.100.115005 [arXiv:1903.12588 [hep-ph]].
+
+
+
+                                                22
+[52] G. J. Ding and S. F. King, [arXiv:2311.09282 [hep-ph]].
+
+[53] I. de Medeiros Varzielas and J. Lourenço, Nucl. Phys.                 B   979    (2022),   115793
+     doi:10.1016/j.nuclphysb.2022.115793 [arXiv:2107.04042 [hep-ph]].
+
+[54] S. Kikuchi, T. Kobayashi, K. Nasu, S. Takada and H. Uchida, JHEP 07 (2023), 134
+     doi:10.1007/JHEP07(2023)134 [arXiv:2302.03326 [hep-ph]].
+
+[55] S. T. Petcov and M. Tanimoto,           JHEP 08 (2023),       086 doi:10.1007/JHEP08(2023)086
+     [arXiv:2306.05730 [hep-ph]].
+
+[56] I. de Medeiros Varzielas, M. Levy, J. T. Penedo and S. T. Petcov, JHEP 09 (2023), 196
+     doi:10.1007/JHEP09(2023)196 [arXiv:2307.14410 [hep-ph]].
+
+[57] S. F. King and Y. L. Zhou, JHEP 04 (2021), 291 doi:10.1007/JHEP04(2021)291 [arXiv:2103.02633
+     [hep-ph]].
+
+[58] I. de Medeiros Varzielas, S. F. King and M. Levy, [arXiv:2309.15901 [hep-ph]].
+
+[59] S. F. King and X. Wang, [arXiv:2310.10369 [hep-ph]].
+
+[60] M. C. Chen, S. Ramos-Sánchez and M. Ratz, Phys. Lett. B 801 (2020),                        135153
+     doi:10.1016/j.physletb.2019.135153 [arXiv:1909.06910 [hep-ph]].
+
+[61] S. Ferrara, D. Lust, A. D. Shapere and S. Theisen, Phys. Lett. B 225 (1989), 363 doi:10.1016/0370-
+     2693(89)90583-2
+
+[62] I. de Medeiros Varzielas, M. Levy and Y. L.                   Zhou,    JHEP      11   (2020),   085
+     doi:10.1007/JHEP11(2020)085 [arXiv:2008.05329 [hep-ph]].
+
+[63] I. Esteban, M. C. Gonzalez-Garcia, M. Maltoni, T. Schwetz and A. Zhou, JHEP 09 (2020), 178
+     doi:10.1007/JHEP09(2020)178 [arXiv:2007.14792 [hep-ph]].
+
+[64] NuFIT 5.2 (2022), www.nu-fit.org.
+
+[65] Z. z. Xing and S. Zhou, Phys. Lett. B 666 (2008), 166-172 doi:10.1016/j.physletb.2008.07.011
+     [arXiv:0804.3512 [hep-ph]].
+
+[66] Z. z. Xing and S. Zhou, Phys. Lett. B 737 (2014), 196-200 doi:10.1016/j.physletb.2014.08.047
+     [arXiv:1404.7021 [hep-ph]].
+
+[67] Z. z. Xing, Z. h. Zhao and Y. L. Zhou, Eur. Phys. J. C 75 (2015) no.9, 423 doi:10.1140/epjc/s10052-
+     015-3656-6 [arXiv:1504.05820 [hep-ph]].
+
+[68] J. Cao, G. Y. Huang, Y. F. Li, Y. Wang, L. J. Wen, Z. Z. Xing, Z. H. Zhao and S. Zhou, Chin.
+     Phys. C 44 (2020) no.3, 031001 doi:10.1088/1674-1137/44/3/031001 [arXiv:1908.08355 [hep-ph]].
+
+[69] P. B. Denton and J. Gehrlein, [arXiv:2308.09737 [hep-ph]].
+
+
+
+
+                                                  23
+

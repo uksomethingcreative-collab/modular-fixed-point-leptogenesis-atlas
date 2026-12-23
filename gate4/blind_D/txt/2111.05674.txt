@@ -1,0 +1,1077 @@
+                                                                                                                          APCTP Pre2021 - 027
+                                                                                                                               EPHOU-21-018
+
+
+                                              Dark matter stability at fixed points in a modular A4 symmetry
+
+                                                                Tatsuo Kobayashi,1, ∗ Hiroshi Okada,2, 3, † and Yuta Orikasa4, ‡
+                                                         1
+                                                             Department of Physics, Hokkaido University, Sapporo 060-0810, Japan
+arXiv:2111.05674v2 [hep-ph] 13 Nov 2021
+
+
+
+
+                                                   2
+                                                       Asia Pacific Center for Theoretical Physics (APCTP) - Headquarters San 31,
+                                                                              Hyoja-dong, Nam-gu, Pohang 790-784, Korea
+                                                                    3
+                                                                        Department of Physics, Pohang University of Science
+                                                                         and Technology, Pohang 37673, Republic of Korea
+                                                                          4
+                                                                              Institute of Experimental and Applied Physics,
+                                                                                 Czech Technical University in Prague,
+                                                                         Husova 240/5, 110 00 Prague 1, Czech Republic
+                                                                                       (Dated: November 16, 2021)
+
+                                                                                               Abstract
+                                               We propose a new mechanism of stabilization for dark matter under fixed points of modular A4
+                                          symmetry, thanks to recovering a residual symmetry for each of fixed points at τ = ω, i, i × ∞. We
+                                          find that a model at τ = i successfully reproduces the neutrino oscillation data without conflict of
+                                          the DM stability.
+
+
+
+
+                                          ∗
+                                              Electronic address: kobayashi@particle.sci.hokudai.ac.jp
+                                          †
+                                              Electronic address: hiroshi.okada@apctp.org
+                                          ‡
+                                              Electronic address: Yuta.Orikasa@utef.cvut.cz
+
+
+                                                                                                  1
+I.    INTRODUCTION
+
+
+     Modular flavor symmetries are powerful tools not only to obtain predictions for lep-
+ton and quark masses and mixings but also to induce dark matter(DM) stability. One of
+the most attractive points is that one does not need to introduce so many bosons such
+as flavons anymore other than the fields contents of the standard model (SM) and right-
+handed neutrinos. Therefore one finds sharper predictions, which could be obtained without
+any assumptions such as alignment of Higgs of vacuum expectations(VEVs). It has origi-
+nally been proposed by the paper [1]. (See also for useful subgropus of the modular group
+Ref. [2].) Recently, a vast literature has arisen along the idea, e.g., A4 [1, 3–41], S3 [42–47],
+S4 [48–60], A5 [53, 61, 62], double covering of A4 [63–65], S4 [66, 67], A5 [68–71], multiple
+modular symmetries [72] and other types of groups [73–79], which have nicely predicted
+masses, mixings, and CP phases for the SM fermions 1 . Interesting ideas on DM have been
+proposed [6, 10, 13, 52], in which modular weights assure the stability of DM. A systematic
+approach to understanding the origin of CP transformations has been discussed in Ref. [88],
+CP or flavor violation with modular symmetry has been discussed in Refs. [89–91] 2 , the elec-
+tric dipole moment originated from modulus has been discussed in Ref. [93], and a possible
+correction from Kähler potential has been discussed in Ref. [94]. Furthermore, systematic
+analysis of the fixed points, which is called ”stabilizers”, has been discussed in Ref. [95],
+and moduli stabilization has also been investigated by three-form flux background [96] and
+Fayet-Iliopoulos terms [97]. These analyses show that the modulus τ is stabilized at fixed
+points, τ = ω and i, with a certain probability, where ω ≡ e2πi/3 .
+     In this letter, we propose a new mechanism for stabilization of DM, applying a residual
+symmetry, which is recovered at each of three fixed points at τ = i, ω, i × ∞. Since the
+DM stability is very stringent, we consider τ = i, ω only. 3 In fact it is known that Z3 is
+recovered at τ = ω, and Z2 is recovered at τ = i, as we will explain later in details. Also, we
+show how to get collect relic density of DM, introducing a gauged U (1)B−L symmetry as a
+simple example. Then, we discuss the neutrino oscillation data for each of the cases. Even
+
+1
+  As for any readers who need to know about these groups more, we give several review papers, which are
+  helpful to understand the non-Abelian groups and their applications to flavor structures [80–87].
+2
+  See also for spontaneous CP violation Ref. [92].
+3
+  If one would consider the stability of DM at nearby τ = i × ∞, the required τ be more than 10i.
+
+
+
+
+                                                 2
+though a model at τ = ω needs more parameters to reproduce the neutrino oscillation data,
+we find that a model at τ = i successfully reproduces the neutrino oscillation data.
+      This paper is organized as follows. In Sec. II, we explain our model setup and how to
+stabilize DM without conflict. Then, we show a simple example to induce the relic density
+and estimate how stringent for the stability of DM. After that, we discuss the lepton sector
+and show our successful model at τ = i, demonstrating the benchmark point for normal
+and inverted hierarchies. Finally, we conclude and discuss in Sec. III. In Appendix, we show
+various modular forms.
+
+
+II.        MODEL
+
+
+      In this section, we show a successful model that has a stable DM candidate at two
+fixed points τ = ω, i, introducing three heavy Majorana fermions where the lightest one
+is supposed to be DM. There are only 2 inequivalent finite points except τ = i∞ in the
+                                                               √
+fundamental domain of Γ, namely, τ = i and τ = ω = −1/2 + i 3/2. τ = i is invariant
+under the S transformation: τ = −1/τ . The subgroup of A4 : ZS2 = {I, S} is preserved at the
+fixed point. τ = ω is the left cusp in the fundamental domain of the modular group, which
+is invariant under the ST transformation: τ = −1/(τ + 1). Indeed, ZST
+                                                                   3  = {I, ST, (ST )2 }
+                                                                     √
+is one of subgroups of A4 group. The right cusp at τ = −ω 2 = 1/2 + i 3/2 is related to
+τ = ω by the T transformation: τ = τ + 1. There is also infinite point τ = i∞, in which
+the subgroup of A4 : ZT3 = {I, T, T 2 } is preserved. 4 It is possible to calculate the values of
+the A4 singlet and triplet modular forms of weights 2, 4, 6, 8 and 10 at τ = i, τ = ω and
+τ = i∞. The results are summarized in Table I. We use the modular forms in Appendix A.
+
+
+      A.    Model in case of τ = ω
+
+
+
+
+      We show an example how to get a DM candidate in case of τ = ω. The field contents
+and their assignments are summarized in Table II. Under this symmetry, the renormalizable
+
+4
+    Since τ = i∞ would be too difficult to deal with a model, we will not consider the case hereafter. S and
+    T are generators defined satisfying the following algebras S 2 = T 3 = (ST )3 = 1.
+
+
+
+                                                    3
+                   k         r                  τ =i           τ =ω                                   τ = i∞
+                                               √       √
+                   2         3          (1, 1 − 3, −2 + 3) (1, ω, − 12 ω 2 )                          (1, 0, 0)
+
+                   4         3                     (1, 1, 1)                 (1, − 12 ω, ω 2 )        (1, 0, 0)
+
+                         {1, 10 }              {1, 1}        {0, 1}                                   {1,       0}
+                                                √       √
+                   6        31          (1, 1 − 3, −2 + 3)    (0, 0, 0)                               (1, 0, 0)
+                                                √      √
+                            32           (1, 1 − 3, 1 + 3) (1, ω, − 12 ω 2 )                          (0, 0, 0)
+
+                             1                           0                           1                      1
+
+                   8        31                     (1, 1, 1)                    (0, 0, 0)             (1, 0, 0)
+
+                            32                     (1, 1, 1)                 (1, − 12 ω, ω 2 )        (0, 0, 0)
+
+                       {1, 10 , 100 }        {1, 1, 1}     {0, 0, 1} {1, 0, 0}
+                                                √       √
+                  10        31          (1, 1 − 3, −2 + 3)    (0, 0, 0)      (1, 0, 0)
+                                                √      √
+                            32           (1, 1 − 3, 1 + 3)    (0, 0, 0)      (0, 0, 0)
+                                                √       √
+                            33          (1, 1 − 3, −2 + 3) (1, ω, − 12 ω 2 ) (0, 0, 0)
+
+                         {1, 10 }                  {0,       0}                {0,       1}           {1,       0}
+
+TABLE I: Modular forms of weight k = 2, k = 4, k = 6, k = 8 and k = 10 at fixed points of τ ,
+where we ignore overall factors.
+
+
+                                                             Fermions                                           Bosons
+
+                           (LLe , LLµ , LLτ )            (eR , µR , τR ) (NR1 , NR2 , NR3 )                       H
+
+               SU (2)L                  2                         1                       1                       2
+                                        1                                                                            1
+                U (1)Y                  2                        −1                        0                         2
+
+                  A4             (1, 100 , 100 )             (1, 10 , 10 )           (10 , 1, 100 )                  1
+
+                  −k                  −2                         −4                      −2                          0
+
+TABLE II: Field contents of fermions and bosons and their charge assignments in case of τ = ω
+under SU (2)L × U (1)Y × A4 in the lepton and boson sector, where −k is the number of modular
+weight and the quark sector is the same as the SM.
+
+
+
+
+                                                                  4
+Lagrangian is given by
+
+              (6)                      (6)                             (6)           (6)               (6)
+ −L = a` Y1 LLe HeR + b` Y1 LLµ HµR + c` Y1 LLτ HτR + d` Y1 LLµ HτR + e` Y1 LLτ HµR
+              (4)                            (4)                              (4)
+      + aD Y1 LLµ H̃NR1 + bD Y1 LLe H̃NR2 + cD Y1 LLτ H̃NR1
+              (4)                            (4)                              (4)
+      + a0D Y10 LLe H̃NR3 + b0D Y10 LLµ H̃NR2 + c0D Y10 LLτ H̃NR2
+               (4)                           (4)                             (4)                 (4)
+      + M2 Y1 NRC2 NR2 + M13 Y1 NRC1 NR3 + M1 Y10 NRC1 NR1 + M23 Y10 NRC2 NR3 + h.c.,
+                                                                                                             (II.1)
+
+where H̃ ≡ iσ2 H ∗ , σ2 being the second Pauli matrix. Here, we denote H ≡ (h+ , (vH + h +
+    √
+iz)/ 2)T , where h+ and z are respectively eaten by gauge bosons W + and Z in the SM.
+                                                   (4)
+   When we focus on τ = ω; i.e., Y1                      = 0, the above Lagrangian is reduced to be
+
+                          (6)                              (6)                      (6)
+            −L = a` Y1 (ω)LLe HeR + b` Y1 (ω)LLµ HµR + c` Y1 (ω)LLτ HτR
+                          (6)                              (6)
+                    + d` Y1 (ω)LLµ HτR + e` Y1 (ω)LLτ HµR
+                           (4)                                   (4)                       (4)
+                    + a0D Y10 (ω)LLe H̃NR3 + b0D Y10 (ω)LLµ H̃NR2 + c0D Y10 (ω)LLτ H̃NR2
+                           (4)                                   (4)
+                    + M1 Y10 (ω)NRC1 NR1 + M23 Y10 (ω)NRC2 NR3 + h.c..                                       (II.2)
+
+It implies that NR1 cannot decay into SM particles any more due to the vanishing Dirac
+                                                   (4)
+terms which are proportional to Y1 . Therefore, the Z3 is restored at τ = ω. This is why
+NR1 is stable.
+
+
+   B.     Model in case of τ = i
+
+
+
+
+   In case of τ = i, we find rather large degrees of freedom on models that have a stable
+DM candidate at τ = i. Thus, we restrict ourselves that isospin doublet leptons L̄L ≡
+(1−4 , 100−4 , 10−4 ), NR ≡ (1−2 , 10−4 , 100−4 ), and (eR , µR , τR ) ≡ (1, 10 , 100 )−kR under the A4 symmetry
+and modular weight. Notice here that the number of modular weight for the right-handed
+charged-leptons, which is denoted by −kR , is allowed to be even numbers including zero;
+0, −2, −4, · · · . The field contents and their assignments are summarized in Table III. The
+degrees of freedom in the charged-lepton sector is straightforwardly found as follows: In
+case of −kR = 0, there exist six free parameters. In case of −kR = −2, there exist three
+                                (6)
+free parameters but Y1                is needed to be invariant. Thus, all the charged-lepton masses
+
+                                                                 5
+                                                            Fermions                                        Bosons
+
+                                (LLe , LLµ , LLτ )         (eR , µR , τR ) (NR1 , NR2 , NR3 )                     H
+
+                      SU (2)L           2                        1                        1                       2
+                                           1                                                                      1
+                      U (1)Y               2                    −1                         0                      2
+
+                        A4         (1, 100 , 10 )           (1, 10 , 100 )           (1, 10 , 100 )               1
+
+                        −k             −4                      −kR                  (−2, −4, −4)                  0
+
+TABLE III: Field contents of fermions and bosons and their charge assignments in case of τ = i
+under SU (2)L × U (1)Y × A4 in the lepton and boson sector, where −k is the number of modular
+weight and the quark sector is the same as the SM. −kR is allowed to be even numbers including
+zero;0, −2, −4, · · · .
+
+
+are vanishing at τ = i, and the model spoils. In case of −kR = −4, there exist nine free
+parameters, since there exist three types of non-vanishing singlets with modular weight 8;
+  (8)
+Y1,10 ,100 6= 0. If one assigns −kR = −6, the right-handed leptons have to be triplet under
+the A4 symmetry, since there exists one degree of freedom Y (10) only, while three types of
+triplets for modular weight 10. These degrees of freedom would be useful to build a lepton
+mass model. However since it is beyond our scope, we just select the simplest case, i.e.,
+−kR = 0 hereafter. Under this symmetry, the renormalizable Lagrangian is given by
+
+               (4)                   (4)                            (4)
+ −L = a` Y1 LLe HeR + b` Y1 LLµ HµR + c` Y1 LLτ HτR
+               (4)                   (4)                          (4)
+        + a0` Y10 LLe HτR + b0` Y10 LLµ HeR + c0` Y10 LLτ HµR
+                (6)                        (8)                                (8)
+        + aD Y1 LLe H̃NR1 + bD Y1 LLµ H̃NR2 + cD Y1 LLτ H̃NR3
+                (8)                            (8)                            (8)                           (8)
+        + a0D Y10 LLτ H̃NR2 + b0D Y10 LLe H̃NR3 + a00D Y100 LLµ H̃NR3 + b00D Y100 LLe H̃NR2
+                (4)                            (8)                           (8)                      (8)
+        + M1 Y1 NRC1 NR1 + M23 Y1 NRC2 NR3 + M2 Y10 NRC2 NR2 + M3 Y100 NRC3 NR3 + h.c.. (II.3)
+
+                                                     (6)
+   When we focus on τ = i; i.e., Y1                        = 0, NR1 cannot decay into SM particles due to
+                       (6)
+absence of aD Y1 LLe H̃NR1 . Therefore, the Z2 is restored at τ = i, and NR1 is stable.
+
+
+   C.     Relic density
+
+
+   The remaining task is to get a correct relic density to provide appropriate interactions
+of DM. One of the simplest ways is to introduce a gauged U (1)B−L symmetry, under which
+
+                                                                6
+we introduce an isospin singlet ϕ with +2 B − L charge and zero modular weight in order
+to break the spontaneous B − L symmetry. Therefore, ϕ has nonzero vacuum expectation
+                                               √
+value that is denoted by ϕ ≡ (v 0 + r + iz 0 )/ 2, where z 0 is absorbed by Z 0 vector gauge
+boson. Then, we have two promising channels via Z 0 and ϕ with s-channels. However since
+the channels via Z 0 is severely restricted by LEP and LHC, it would not be so easy to get
+sizable relic density of DM. In fact, sizable relic density; Ωh2 ≈ 0.12, is induced at s-channel
+via r; NRC1 NR1 → r → 2h, where NR ’s are assigned to be −1 under U (1)B−L symmetry. 5
+     Then, only the Majorana terms are changed into as follows:
+
+τ =ω:
+         (4)                        (4)                       (4)                          (4)
+yM2 ϕY1 (ω)NRC2 NR2 + yM13 ϕY1 (ω)NRC1 NR3 + yM1 ϕY10 (ω)NRC1 NR1 + yM23 ϕY10 (ω)NRC2 NR3 + h.c..
+                                                                                                 (II.4)
+
+τ =i:
+         (4)                       (8)                      (8)                      (8)
+yM1 ϕY1 (i)NRC1 NR1 + yM23 ϕY1 (i)NRC2 NR3 + yM2 ϕY10 (i)NRC2 NR2 + yM3 ϕY100 (i)NRC3 NR3 + h.c...
+                                                                                                 (II.5)
+
+The structure of lepton Yukawa sector does not change at all even after breaking the B − L
+symmetry, and the DM candidate, which is denoted by XR ≡ NR1 hereafter, does not mix
+with the other two Majorana particles. Thus, the stability can never be broken.
+     Then, we write the valid Lagrangian to induce the cross section that can explain the
+sizable relic density as follows:
+
+                                           Y
+                                  Lint = − √ X̄PR Xr + µhhr hhr,                                 (II.6)
+                                            2
+                                    (4)
+where Y corresponds to yM1 Y1 (ω(i)) for τ = ω(i), and µhhr is trilinear terms on hhr
+interaction. We assume to be mh . MX where MX is DM mass. The relic density of DM is
+formulated by [98, 99]
+
+                                               1.07 × 109
+                                  Ωh2 ≈ p                         ,                              (II.7)
+                                         g∗ (xf )MP l J(xf )[GeV]
+
+where g ∗ (xf ≈ 25) ≈ 100 is the degrees of freedom for relativistic particles at freeze out
+
+5
+    For simplicity, we neglect any mixings between r and the SM Higgs. This is favored by experiment at
+    LHC.
+
+
+
+
+                                                  7
+temperature Tf = MX /xf , MP l ≈ 1.22 × 1019 GeV, and
+                                        R ∞                       √ 
+                                              s − 4MX W (s)K1 MXs x
+                                             p             h
+                                                       2
+                                        2 ds
+                             Z ∞
+                                     4MX
+                  J(xf ) =      dx                                        ,            (II.8)
+                             xf                16MX5 x[K2 (x)]2
+                                                 2
+                                                               r
+                             1       Y µhhr                         4m2h
+                  W h (s) =                        (s −  2MX
+                                                            2
+                                                              ) 1 −      .               (II.9)
+                            32π s − m2r + mr Γr                      s
+
+The decay width of r is given by
+                       "     s                        r        #
+                    1 µ2hhr      4m2h Y 2         MX2      4m2h
+                                            
+             Γr =              1− 2 +     mr 1 − 2 2    1−        .                     (II.10)
+                   4π mr          mr   8          mr        s
+
+In Fig. 1, we show the relation between MX and Ωh2 , where blue line represents µhhr = 5
+GeV, Y = 0.07, green one µhhr = 10 GeV, Y = 0.1, and red one µhhr = 50 GeV, Y = 0.3.
+One finds that there is a solution at each of the resonant points.
+
+
+
+
+                                                                         Ωh2 =0.12
+
+
+
+
+FIG. 1: Relic density in terms of DM mass, where the black line represents the observed relic
+density. Blue line represents µhhr = 5 GeV, Y = 0.07, green one µhhr = 10 GeV, Y = 0.1, and red
+one µhhr = 50 GeV, Y = 0.3.
+
+
+
+
+   1.   The exactness of fixed points
+
+
+   If τ is slightly deviated from fixed points, XR has to decay into SM Higgs and neutrino.
+Here, we simply estimate the decay rate via √Y2 ν̄PR Xh, assuming the vanishing neutrino
+mass and massive Higgs mass (to be mh ≈ 125.5 GeV):
+                                                                2
+                                        |Y |2 mX          m2
+                                                   
+                                   ΓX ≃                1 − 2h        .                  (II.11)
+                                          16π             mX
+
+
+                                               8
+The lifetime is then estimated as follows:
+                                                                                 −2
+                                                                             m2h
+                                                                        
+                                                       1         1 TeV
+                       τX = Γ−1
+                             X ≃ 3.31 × 10
+                                          −26
+                                              ×                            1− 2      sec.              (II.12)
+                                                     |Y |2        mX         mX
+
+Once mX = 1 TeV, the upper limit of Y should be less than the order 10−21 in order X to
+be quasi-stable particle, where the age of universe is about 1017 sec. If the the mass of DM
+is extremely degenerate to the mass of Higgs, the limit would be relaxed.
+
+
+   D.      Evaluations of lepton mass matrix
+
+
+   In this subsection, we will briefly discuss lepton mass matrix, depending on two fix points;
+τ = ω, i.
+   After spontaneous symmetry breakings, the charged-lepton mass matrix is given by
+                                                                   
+                                             `
+                                           y11 (ω)     0        0
+                                     vH                            
+                      τ = ω : Me = √  0             `        `
+                                                   y22 (ω) y23 (ω) ,            (II.13)
+                                                                   
+                                      2                            
+                                                     `        `
+                                               0   y32 (ω) y33  (ω)
+                                                                
+                                           `              `
+                                          y11 (i) 0 y13 (i)
+                                    vH 
+                      τ = i : Me = √ y21 (i) y22
+                                        `         `
+                                                     (i) 0  ,                   (II.14)
+                                                                 
+                                      2                         
+                                                   `      `
+                                             0 y32   (i) y33 (i)
+
+       `                 ` (6)             ` (6)             `      (6)        `      (6)                 (6)
+where y11 (ω) ≡ a` Y1 , y22 (ω) ≡ b` Y1 , y33 (ω) ≡ c` Y1 , y23 (ω) ≡ d` Y1 , y32 (ω) ≡ e` Y1 ,
+                 (4)                (4)                   (4)                 (4)                (4)
+ `
+y11                `
+    (i) ≡ a` Y1 , y22                `
+                      (i) ≡ b` Y1 , y33                `
+                                        (i) ≡ c` Y1 , y13 (i) ≡ a0` Y10 , y21
+                                                                           `
+                                                                              (i) ≡ b0` Y10 , y32
+                                                                                               `
+                                                                                                  (i) ≡
+    (4)
+c0` Y10 . Me is diagonalized by bi-unitary mixing matrix as follows: De ≡ diag(me , mµ , mτ ) =
+  †                                                         `     `     `
+VeL Me VeR . We numerically solve three diagonal elements; y11 , y22 , y33 applying the following
+three relations, where we input the experimental masses of charged-lepton masses and off-
+                      `        `              `        `        `
+diagonal parameters [y23 (ω), y32 (ω)], and [y13 (i), y21 (i), y32 (i)],
+
+          Tr[Me Me† ] = |me |2 + |mµ |2 + |mτ |2 ,    Det[Me Me† ] = |me |2 |mµ |2 |mτ |2 ,
+          (Tr[Me Me† ])2 − Tr[Me Me† )2 ] = 2(|me |2 |mν |2 + |mµ |2 |mτ |2 + |me |2 |mτ |2 ).         (II.15)
+
+
+
+
+                                                      9
+   The Dirac mass and Majorana mass terms at τ = ω are found as
+
+τ =ω:
+                                                                                                             
+                                 D
+          0    0                y13 (ω)                                      y M (ω)         0              0
+     vH                                vH             v0                  11                                v0
+mD = √ 0 y22D
+                (ω)               0   ≡ √   m̃D , MN = √                         0          0        y23 (ω) ≡
+                                                                                                       M         √  M̃N ,
+                                                                                                           
+                                                           
+      2                                  2              2                                                             2
+             D                                                                             M
+          0 y32 (ω)               0                                               0       y23 (ω)           0
+                                                                                                                          (II.16)
+
+                           (4)                           (4)                      (4)                               (4)
+       D
+where y13 (ω) ≡ a0D Y10 , y22
+                           D
+                              (ω) ≡ b0D Y10 , y32
+                                               D
+                                                  (ω) ≡ c0D Y10 , y11
+                                                                   M                   M
+                                                                      (ω) ≡ yM1 Y10 , y23 (ω) ≡
+      (4)
+yM23 Y10 . Then, the neutrino mass matrix is given by
+
+                                           v2
+                      mν ≈ −mD MN−1 mTD = √ H m̃D M̃N−1 m̃TD ≡ κm̃D M̃N−1 m̃TD .                                          (II.17)
+                                            2v 0
+
+The neutrino mass eigenvalues are obtained as follows: Dν = κD̃ν = UνT mν Uν = κUνT m̃ν Uν ,
+where Uν is a unitary matrix. The Pontecorvo-Maki-Nakagawa-Sakata (PMNS) matrix is
+given by UP M N S ≡ Ve†L Uν . One straightforwardly finds that the neutrino masses are 0, −m
+and m because Det[mν ] = Tr[mν ] = 0. The degenerate mass matrix is excluded by neutrino
+oscillation experiments. Therefore, the model at τ = ω has to be modified in order to
+reproduce neutrino oscillation data.
+   On the other hand, the Dirac mass and Majorana mass terms at τ = i are found as
+
+  τ =i:
+                                                                                                             
+                       D          D                                           M
+            0         y12 (i)    y13 (i)                                    y11 (i)        0      0 
+       vH                       vH          v0                                                           v0
+  mD = √ 0 y22D       D
+                  (i) y23 (i) ≡ √ m̃D , MN = √  0                                       M
+                                                                                         y22      M
+                                                                                             (i) y23 (i) ≡ √ M̃N ,
+                                                                                                      
+        2                       2            2                                                           2
+               D       D                                                                  M       M
+            0 y32 (i) y33 (i)                      0                                     y23 (i) y33 (i)
+                                                                                                                          (II.18)
+
+                         (8)                       (8)                      (8)                       (8)                     (8)
+       D
+where y22                D
+          (i) ≡ bD Y1 , y33                D
+                            (i) ≡ cD Y1 , y32 (i) ≡ a0D Y10 , y13
+                                                               D
+                                                                  (i) ≡ b0D Y10 , y23
+                                                                                   D
+                                                                                      (i) ≡ a00D Y100 ,
+                (8)                         (4)                       (8)                           (8)                       (8)
+ D
+y12 (i) ≡ b00D Y100 , y11
+                       M                  M
+                          (i) ≡ yM1 Y1 , y22                  M
+                                             (i) ≡ yM2 Y10 , y33                   M
+                                                                 (i) ≡ yM3 Y100 , y23 (i) ≡ yM23 Y10 .
+Here, the lightest neutrino mass is zero because of the rank two neutrino mass matrix, and
+κ is described by one experimental values and dimensionless neutrino mass eigenstates as
+follows:
+
+                                                  |∆m2atm |                           |∆m2atm |
+                               (NH) : κ2 =                  ,       (IH) : κ2 =                 ,                         (II.19)
+                                                    D̃ν23                               D̃ν22
+
+                                                               10
+where ∆m2atm is the atmospheric neutrino mass-squared difference and NH(IH) stands for
+normal(inverted) hierarchy. Then, the solar mass-squared difference is given in terms of κ
+and dimensionless neutrino mass eigenvalues:
+
+                   (NH) : ∆m2sol = κ2 D̃ν22 ,   (IH) : ∆m2sol = κ2 (D̃ν22 − D̃ν21 ),      (II.20)
+
+Due to enough free parameters, we reproduce the neutrino oscillation data where we adopt
+Nufit 5.0 [100]. We show a benchmark point to satisfy the experimental data within 3 σ for
+NH in Table IV and IH in Table V.
+
+                                                         NH
+                                                                                     
+                                0.0586                      0     0.00385 +  0.00943i
+            √
+                                                                                     
+             2
+                                                                                     
+            vH Me
+                       −0.00718 + 0.00193i         0.999                  0          
+                                                                                     
+                                                                                     
+                                 0            −0.00187 + 0.0347i       0.000253
+                                                                        
+                                 0       0.0161        0.0148 − 0.589i 
+                                                                        
+             m̃D                 0
+                                         −0.324      0.00542 +  0.00912i
+                                                                         
+                                                                        
+                                    0 0.158 − 0.0659i        0.173
+                                                                              
+                            −0.00370             0                  0         
+                                                                              
+             M̃N            
+                                  0     −0.00700 − 0.0962i 0.0808 − 0.137i   
+                                                                              
+                                   0       0.0808 − 0.137i 0.224 + 0.00388i
+              κ2
+             GeV2
+                                                  1.25 × 10−22
+
+            ∆m2atm                              2.47 × 10−3 eV2
+
+            ∆m2sol                              7.94 × 10−5 eV2
+
+            sin θ12                                     0.520
+
+            sin θ23                                     0.759
+
+            sin θ13                                     0.146
+            ` , α ]
+          [δCP   21                                  [211◦ , 128◦ ]
+             P
+               mi                                     58.6 meV
+
+            hmee i                                    3.17 meV
+
+TABLE IV: Numerical benchmark point of our input parameters and observables in NH within 3σ.
+
+
+
+
+                                                11
+                                                      IH
+                                                                               
+                              0.0594               0         −0.00258 + 0.000803i
+             √
+                       
+              2
+                                                                                
+             vH Me
+                       −0.0242 + 0.00188i       0.999                  0        
+                                                                                
+                                                                                
+                                 0         0.0265 + 0.00177i        0.000259
+                                                                          
+                               0        −0.185         0.000992 − 0.0428i 
+                                                                          
+              m̃D             0
+                                        −0.201         0.0278 + 0.00309i 
+                                                                          
+                                0 −0.000833 + 0.00434i        −0.238
+                                                                            
+                           0.00390           0                   0          
+                                                                            
+              M̃N           0
+                                      0.0592 − 0.0695i −0.0116 + 0.00427i  
+                                                                            
+                                 0    −0.0116 + 0.00427i 0.0134 − 0.0735i
+               κ2
+              GeV2
+                                              3.79 × 10−21
+
+            ∆m2atm                           2.43 × 10−3 eV2
+
+             ∆m2sol                          7.84 × 10−5 eV2
+
+             sin θ12                                0.561
+
+             sin θ23                                0.735
+
+             sin θ13                                0.153
+             ` , α ]
+           [δCP   21                             [284◦ , 352◦ ]
+              P
+                mi                                97.9 meV
+
+             hmee i                               47.5 meV
+
+TABLE V: Numerical benchmark point of our input parameters and observables in IH within 3σ.
+
+
+III.   CONCLUSION AND DISCUSSION
+
+
+   We have proposed a new type of DM stability at fixed points at τ = ω, i under a
+modular A4 symmetry, introducing three Majorana neutral fermions where the lightest one
+is assumed to be DM. We have shown that the observed relic density is simply induced at
+boson mediation via s-channel. Then, we have demonstrated a benchmark points satisfying
+the current neutrino oscillation data that can also be reproduced in case of τ = i for both
+the cases of NH and IH. As a future work, we would try to build a model that generates
+predictions for lepton sector (as well as quark sector), maintaining the stable DM candidate
+at fixed points.
+
+
+                                            12
+  Acknowledgments
+
+
+
+  This research was supported by an appointment to the JRG Program at the APCTP
+through the Science and Technology Promotion Fund and Lottery Fund of the Korean Gov-
+ernment. This was also supported by the Korean Local Governments - Gyeongsangbuk-do
+Province and Pohang City (H.O.). H. O. is sincerely grateful for the KIAS member, and log
+cabin at POSTECH to provide nice space to come up with this project. Y. O. was supported
+from European Regional Development Fund-Project Engineering Applications of Microworld
+Physics (No.CZ.02.1.01/0.0/0.0/16 019/0000766)
+
+
+  Appendix A: Modular forms
+
+                           (k)                                 (4)      (4)     (6)           (2)               (4)
+  Modular forms Yr               are given by Y1 , Y10 , Y1 , Y3                                    and Y3            where
+
+                    (2)                                  (4)
+                  Y3      ≡ (y1 , y2 , y3 )T , Y3              = (y12 − y2 y3 , y32 − y1 y2 , y22 − y1 y3 )T ,                              (A.1)
+                             (4)                                 (4)                                 (4)
+                          Y1       = y12 + 2y2 y3 , Y10 = y32 + 2y1 y2 , Y100 = y22 + 2y1 y3 ,                                              (A.2)
+
+and
+
+                          i η 0 (τ /3) η 0 ((τ + 1)/3) η 0 ((τ + 2)/3) 27η 0 (3τ )
+                                                                                      
+               y1 (τ ) =               +                +                   −            ,
+                         2π η(τ /3)      η((τ + 1)/3)      η((τ + 2)/3)         η(3τ )
+                         −i η 0 (τ /3)        0
+                                                                η 0 ((τ + 2)/3)
+                                                                               
+                                          2 η ((τ + 1)/3)
+               y2 (τ ) =               +ω                 +ω                      ,                                                         (A.3)
+                          π   η(τ /3)       η((τ + 1)/3)        η((τ + 2)/3)
+                         −i η 0 (τ /3)    η 0 ((τ + 1)/3)         0
+                                                                               
+                                                              2 η ((τ + 2)/3)
+               y3 (τ ) =               +ω                 +ω                      ,
+                          π   η(τ /3)      η((τ + 1)/3)         η((τ + 2)/3)
+                                                                      (4)
+where η(τ ) is Dedekind eta function. Y100 vanishes at all τ however it is useful to find
+identities of modular forms.
+      (k)                          (4)               (6)
+  Y1        is obtained by Y1            and Y1 :
+                                                                   i        j
+                                                      (k)       (4)        (6)
+                                                    Y1      = Y1         Y1       ,                                                         (A.4)
+
+                                                                (k)             (k)                                     (4)   (6)         (4)
+where k = 4i + 6j. In the same way, Y10 and Y100 are obtained by Y1 , Y1                                                            and Y10 ,
+                                                                                    i0            j 0
+                                                  (k0 ) (4)                   (4)              (6)
+                                                Y10 = Y10                   Y1               Y1             ,                               (A.5)
+                                                           2        i00        j 00
+                                           (k00 )       (4)        (4)          (6)
+                                         Y100       = Y10        Y1           Y1          ,                                                 (A.6)
+
+                                                                        13
+                                                                           (12)
+where k 0 = 4+4i0 +6j 0 and k 00 = 8+4i00 +6j 00 . There are three Y1             however the independent
+forms are only two. Using the following identity,
+                       3       3       3       2
+                    (4)       (4)       (4)       (6)         (4) (4) (4)
+                  Y1      + Y10     + Y100    − Y1       = 3Y1 Y10 Y100 ,                           (A.7)
+        (4)
+and Y100 = 0, we can obtain
+                                          3          2       3
+                                     (4)            (6)       (4)
+                                   Y10          = Y1      − Y1       .                              (A.8)
+
+Therefore (A.5) and (A.6) have only these forms.
+     (8)                                   (6)    (2)    (4)   (4)   (4)    (4)
+   Y3      has three different forms: Y1 Y3 , Y1 Y3 and Y10 T Y3 , where
+                                                   
+                                              0 0 1
+                                                   
+                                        T =  1 0 0 .                                              (A.9)
+                                                   
+                                                   
+                                              0 1 0
+We can find two independent forms using the following identity:
+                                                           
+                        (6) (2)      (4)      (4)      (4)      (4)
+                      Y1 Y3 = Y1 I3 + Y10 T + Y100 T 2 Y3
+                                                 
+                                     (4)      (4)     (4)
+                                = Y1 I3 + Y10 T Y3 ,                                              (A.10)
+                                                  (4)
+where I3 is 3 × 3 identity matrix and Y100 = 0.
+                                         2                          2
+    (10)                              (4)      (2)  (4) (4)  (2)   (4)      (2)    (6) (4)
+  Y3     has four different forms: Y1        Y3 , Y1 Y10 T Y3 , Y10       Y3 and Y1 Y3 .
+We can find three independent forms using the following identity:
+                    2                        2                     2              
+  (6) (4)          (4)        (4) (4)           (4)        (4) (4)        (4)        (4) (4)       (2)
+Y1 Y3 =         Y1        − Y10 Y100 I3 +    Y100      − Y1 Y10 T +     Y10      − Y1 Y100 T 2 Y3
+                   2                       2 
+                 (4)           (4) (4)     (4)           (2)
+          =    Y1       I3 − Y1 Y10 T + Y10       T 2 Y3 .                                     (A.11)
+
+   The basic modular forms have the following values at fixed points,
+                              (2)
+                                                  √        √
+                           Y3 (i) = Y0 (i) (1, 1 − 3, −2 + 3)T ,                                  (A.12)
+                            (2)                    1
+                         Y3 (ω) = Y0 (ω) (1, ω, − ω 2 )T ,                                        (A.13)
+                                                   2
+                          (2)
+                        Y3 (i∞) = Y0 (i∞)(1, 0, 0)T ,                                             (A.14)
+                                                                                                  (A.15)
+
+                                  (4)
+                                             √
+                               Y3 (i) = 3(2 − 3)Y0 (i)2 (1, 1, 1)T ,                              (A.16)
+                                (4)     3            1
+                             Y3 (ω) = Y0 (ω)2 (1, − ω 2 , ω)T ,                                   (A.17)
+                                        2            2
+                              (4)
+                            Y3 (i∞) = Y0 (i∞) (1, 0, 0)T ,
+                                              2
+                                                                                                  (A.18)
+
+                                                                                                  (A.19)
+
+                                                        14
+                                    (4)
+                                                  √ 
+                                  Y1 (i) = 3 −3 + 2 3 Y0 (i)2 ,                                           (A.20)
+                                   (4)
+                                 Y1 (ω) = 0,                                                              (A.21)
+                                 (4)
+                                Y1 (i∞) = Y0 (i∞)2 ,                                                      (A.22)
+
+                                                                                                          (A.23)
+
+                                                (6)
+                                            Y1 (i) = 0,                                                   (A.24)
+                                             (6)     3
+                                          Y1 (ω) = Y0 (ω)3 ,                                              (A.25)
+                                                     2
+                                           (6)
+                                         Y1 (i∞) = Y0 (i∞)3 ,                                             (A.26)
+
+                                                                                                          (A.27)
+
+                                    (4)
+                                                  √ 
+                                  Y10 (i) = 3 3 − 2 3 Y0 (i)2 ,                                           (A.28)
+                                       (4)
+                                  Y10 (ω) = 2Y0 (ω)2 ,                                                    (A.29)
+                                  (4)
+                                Y10 (i∞) = 0,                                                             (A.30)
+
+                                                                                                          (A.31)
+
+
+                                             Y0 (i) = 1.0225 · · · ,                                      (A.32)
+                                             Y0 (ω) = 0.9486 · · · ,                                      (A.33)
+                                         Y0 (i∞) = 1.                                                     (A.34)
+
+Modular forms and zero at fixed points are listed in Tab.VI
+
+
+
+
+[1] F. Feruglio, doi:10.1142/9789813238053 0012 [arXiv:1706.08749 [hep-ph]].
+[2] R. de Adelhart Toorop, F. Feruglio and C. Hagedorn, Nucl. Phys. B 858, 437-467 (2012)
+    doi:10.1016/j.nuclphysb.2012.01.017 [arXiv:1112.1340 [hep-ph]].
+[3] J.   C.   Criado      and     F.         Feruglio,     SciPost     Phys.       5,     no.5,     042   (2018)
+    doi:10.21468/SciPostPhys.5.5.042 [arXiv:1807.01125 [hep-ph]].
+[4] T. Kobayashi, N. Omoto, Y. Shimizu, K. Takagi, M. Tanimoto and T. H. Tatsuishi, JHEP
+    11, 196 (2018) doi:10.1007/JHEP11(2018)196 [arXiv:1808.03012 [hep-ph]].
+[5] H.    Okada     and     M.          Tanimoto,          Phys.     Lett.     B        791,      54-61   (2019)
+    doi:10.1016/j.physletb.2019.02.028 [arXiv:1812.09677 [hep-ph]].
+
+                                                      15
+                                  k r Modular form Zero point
+                                                   (2)
+                                  2 3            Y3                  −
+                                                   (4)
+                                  4 3            Y3                  −
+                                                   (4)
+                                    1            Y1                   ω
+                                                   (4)
+                                    10           Y10                 i∞
+                                                 (4)    (2)
+                                  6 31      Y1 Y3                     ω
+                                             (4)         (2)
+                                    32     Y10 T Y3                  i∞
+                                                   (6)
+                                    1            Y1                   i
+                                                 (4)    (4)
+                                  8 31      Y1 Y3                     ω
+                                             (4)         (4)
+                                    32     Y10 T Y3                  i∞
+                                               (4) 2
+                                                 
+                                    1         Y1                      ω
+                                                 (4)    (4)
+                                    10       Y1 Y10                 ω, i∞
+                                                 (4) 2
+                                                   
+                                    100        Y10                   i∞
+                                              (4) 2 (2)
+                                                
+                               10 31        Y1      Y3                ω
+                                           (4)    (4)         (2)
+                                    32 Y1 Y10 T Y3                  ω, i∞
+                                          (4) 2 (2)
+                                            
+                                    33 Y10     Y3                    i∞
+                                                 (4)    (6)
+                                    1       Y1 Y1                    ω, i
+                                                 (4)    (6)
+                                    10      Y10 Y1                  i, i∞
+
+                                  TABLE VI: Modular forms
+
+ [6] T.   Nomura     and     H.     Okada,              Phys.       Lett.   B   797,   134799   (2019)
+    doi:10.1016/j.physletb.2019.134799 [arXiv:1904.03937 [hep-ph]].
+ [7] H. Okada and M. Tanimoto, Eur. Phys. J. C 81, no.1, 52 (2021) doi:10.1140/epjc/s10052-
+    021-08845-y [arXiv:1905.13421 [hep-ph]].
+ [8] F. J. de Anda, S. F. King and E. Perdomo, Phys. Rev. D 101, no.1, 015028 (2020)
+    doi:10.1103/PhysRevD.101.015028 [arXiv:1812.05620 [hep-ph]].
+ [9] P. P. Novichkov, S. T. Petcov and M. Tanimoto, Phys. Lett. B 793, 247-258 (2019)
+    doi:10.1016/j.physletb.2019.04.043 [arXiv:1812.11289 [hep-ph]].
+[10] T.   Nomura     and     H.     Okada,              Nucl.       Phys.   B   966,   115372   (2021)
+    doi:10.1016/j.nuclphysb.2021.115372 [arXiv:1906.03927 [hep-ph]].
+
+
+                                                   16
+[11] H. Okada and Y. Orikasa, [arXiv:1907.13520 [hep-ph]].
+[12] G. J. Ding, S. F. King and X. G. Liu, JHEP 09, 074 (2019) doi:10.1007/JHEP09(2019)074
+    [arXiv:1907.11714 [hep-ph]].
+[13] T.   Nomura,    H.     Okada     and      O.    Popov,     Phys.       Lett.    B    803,    135294   (2020)
+    doi:10.1016/j.physletb.2020.135294 [arXiv:1908.07457 [hep-ph]].
+[14] T. Kobayashi, Y. Shimizu, K. Takagi, M. Tanimoto and T. H. Tatsuishi, Phys. Rev.
+    D 100, no.11, 115045 (2019) [erratum:                     Phys. Rev. D 101, no.3, 039904 (2020)]
+    doi:10.1103/PhysRevD.100.115045 [arXiv:1909.05139 [hep-ph]].
+[15] T. Asaka,      Y. Heo,      T. H. Tatsuishi and T. Yoshida,                        JHEP 01,     144 (2020)
+    doi:10.1007/JHEP01(2020)144 [arXiv:1909.06520 [hep-ph]].
+[16] D. Zhang, Nucl. Phys. B 952, 114935 (2020) doi:10.1016/j.nuclphysb.2020.114935
+    [arXiv:1910.07869 [hep-ph]].
+[17] G. J. Ding,      S. F. King,        X. G. Liu and J. N. Lu,                        JHEP 12,     030 (2019)
+    doi:10.1007/JHEP12(2019)030 [arXiv:1910.03460 [hep-ph]].
+[18] T. Kobayashi, T. Nomura and T. Shimomura, Phys. Rev. D 102, no.3, 035019 (2020)
+    doi:10.1103/PhysRevD.102.035019 [arXiv:1912.00637 [hep-ph]].
+[19] T.   Nomura,     H.    Okada       and    S.    Patra,     Nucl.    Phys.       B    967,    115395   (2021)
+    doi:10.1016/j.nuclphysb.2021.115395 [arXiv:1912.00379 [hep-ph]].
+[20] X. Wang,      Nucl. Phys. B 957,               115105 (2020) doi:10.1016/j.nuclphysb.2020.115105
+    [arXiv:1912.13284 [hep-ph]].
+[21] H.    Okada      and        Y.     Shoji,        Nucl.      Phys.        B      961,        115216    (2020)
+    doi:10.1016/j.nuclphysb.2020.115216 [arXiv:2003.13219 [hep-ph]].
+[22] H. Okada and M. Tanimoto, [arXiv:2005.00775 [hep-ph]].
+[23] M. K. Behera, S. Singirala, S. Mishra and R. Mohanta, [arXiv:2009.01806 [hep-ph]].
+[24] M. K. Behera, S. Mishra, S. Singirala and R. Mohanta, [arXiv:2007.00545 [hep-ph]].
+[25] T. Nomura and H. Okada, [arXiv:2007.04801 [hep-ph]].
+[26] T. Nomura and H. Okada, [arXiv:2007.15459 [hep-ph]].
+[27] T.   Asaka,    Y.     Heo    and     T.     Yoshida,      Phys.     Lett.      B    811,     135956   (2020)
+    doi:10.1016/j.physletb.2020.135956 [arXiv:2009.12120 [hep-ph]].
+[28] H.   Okada     and     M.    Tanimoto,          Phys.     Rev.     D     103,       no.1,    015005   (2021)
+    doi:10.1103/PhysRevD.103.015005 [arXiv:2009.14242 [hep-ph]].
+
+
+                                                      17
+[29] K. I. Nagao and H. Okada, [arXiv:2010.03348 [hep-ph]].
+[30] H. Okada and M. Tanimoto, JHEP 03, 010 (2021) doi:10.1007/JHEP03(2021)010
+     [arXiv:2012.01688 [hep-ph]].
+[31] C. Y. Yao, J. N. Lu and G. J. Ding, JHEP 05 (2021), 102 doi:10.1007/JHEP05(2021)102
+     [arXiv:2012.13390 [hep-ph]].
+[32] P. Chen, G. J. Ding and S. F. King, JHEP 04 (2021), 239 doi:10.1007/JHEP04(2021)239
+     [arXiv:2101.12724 [hep-ph]].
+[33] M. Kashav and S. Verma, [arXiv:2103.07207 [hep-ph]].
+[34] H. Okada, Y. Shimizu, M. Tanimoto and T. Yoshida, [arXiv:2105.14292 [hep-ph]].
+[35] I. de Medeiros Varzielas and J. Lourenço, [arXiv:2107.04042 [hep-ph]].
+[36] T. Nomura, H. Okada and Y. Orikasa, [arXiv:2106.12375 [hep-ph]].
+[37] P. T. P. Hutauruk, D. W. Kang, J. Kim and H. Okada, [arXiv:2012.11156 [hep-ph]].
+[38] G. J. Ding, S. F. King and J. N. Lu, [arXiv:2108.09655 [hep-ph]].
+[39] K. I. Nagao and H. Okada, [arXiv:2108.09984 [hep-ph]].
+[40] Georgianna Charalampous, Stephen F. King, George K. Leontaris, Ye-Ling Zhou
+     [arXiv:2109.11379 [hep-ph]].
+[41] H. Okada and Y. h. Qi, [arXiv:2109.13779 [hep-ph]].
+[42] T. Kobayashi, K. Tanaka and T. H. Tatsuishi, Phys. Rev. D 98, no.1, 016004 (2018)
+     doi:10.1103/PhysRevD.98.016004 [arXiv:1803.10391 [hep-ph]].
+[43] T. Kobayashi, Y. Shimizu, K. Takagi, M. Tanimoto, T. H. Tatsuishi and H. Uchida, Phys.
+     Lett. B 794, 114-121 (2019) doi:10.1016/j.physletb.2019.05.034 [arXiv:1812.11072 [hep-ph]].
+[44] T. Kobayashi, Y. Shimizu, K. Takagi, M. Tanimoto and T. H. Tatsuishi, PTEP 2020, no.5,
+     053B05 (2020) doi:10.1093/ptep/ptaa055 [arXiv:1906.10341 [hep-ph]].
+[45] H.   Okada       and    Y.   Orikasa,    Phys.    Rev.    D   100,    no.11,   115037    (2019)
+     doi:10.1103/PhysRevD.100.115037 [arXiv:1907.04716 [hep-ph]].
+[46] S. Mishra, [arXiv:2008.02095 [hep-ph]].
+[47] X. Du and F. Wang, JHEP 02, 221 (2021) doi:10.1007/JHEP02(2021)221 [arXiv:2012.01397
+     [hep-ph]].
+[48] J.   T.      Penedo    and   S.   T.    Petcov,   Nucl.   Phys.   B   939,     292-307   (2019)
+     doi:10.1016/j.nuclphysb.2018.12.016 [arXiv:1806.11040 [hep-ph]].
+[49] P. P. Novichkov, J. T. Penedo, S. T. Petcov and A. V. Titov, JHEP 04, 005 (2019)
+
+
+                                                 18
+     doi:10.1007/JHEP04(2019)005 [arXiv:1811.04933 [hep-ph]].
+[50] T. Kobayashi, Y. Shimizu, K. Takagi, M. Tanimoto and T. H. Tatsuishi, JHEP 02, 097
+     (2020) doi:10.1007/JHEP02(2020)097 [arXiv:1907.09141 [hep-ph]].
+[51] S.   F.   King   and     Y.   L.   Zhou,   Phys.      Rev.    D    101,     no.1,   015001   (2020)
+     doi:10.1103/PhysRevD.101.015001 [arXiv:1908.02770 [hep-ph]].
+[52] H. Okada and Y. Orikasa, [arXiv:1908.08409 [hep-ph]].
+[53] J.   C.   Criado,   F.    Feruglio   and    S.   J.      D.   King,     JHEP    02,   001    (2020)
+     doi:10.1007/JHEP02(2020)001 [arXiv:1908.11867 [hep-ph]].
+[54] X.   Wang    and    S.   Zhou,     JHEP    05,     017    (2020)      doi:10.1007/JHEP05(2020)017
+     [arXiv:1910.09473 [hep-ph]].
+[55] Y. Zhao and H. H. Zhang, JHEP 03 (2021), 002 doi:10.1007/JHEP03(2021)002
+     [arXiv:2101.02266 [hep-ph]].
+[56] S. F. King and Y. L. Zhou, JHEP 04 (2021), 291 doi:10.1007/JHEP04(2021)291
+     [arXiv:2103.02633 [hep-ph]].
+[57] G. J. Ding, S. F. King and C. Y. Yao, [arXiv:2103.16311 [hep-ph]].
+[58] X. Zhang and S. Zhou, [arXiv:2106.03433 [hep-ph]].
+[59] Bu-Yao Qu, Xiang-Gan Liu, Ping-Tao Chen, Gui-Jun Ding [arXiv:2106.11659 [hep-ph]].
+[60] T. Nomura and H. Okada, [arXiv:2109.04157 [hep-ph]].
+[61] P. P. Novichkov, J. T. Penedo, S. T. Petcov and A. V. Titov, JHEP 04, 174 (2019)
+     doi:10.1007/JHEP04(2019)174 [arXiv:1812.02158 [hep-ph]].
+[62] G. J. Ding, S. F. King and X. G. Liu, Phys. Rev. D 100, no.11, 115005 (2019)
+     doi:10.1103/PhysRevD.100.115005 [arXiv:1903.12588 [hep-ph]].
+[63] X. G. Liu and G. J. Ding, JHEP 08, 134 (2019) doi:10.1007/JHEP08(2019)134
+     [arXiv:1907.01488 [hep-ph]].
+[64] P. Chen, G. J. Ding, J. N. Lu and J. W. F. Valle, Phys. Rev. D 102, no.9, 095014 (2020)
+     doi:10.1103/PhysRevD.102.095014 [arXiv:2003.02734 [hep-ph]].
+[65] C. C. Li, X. G. Liu and G. J. Ding, [arXiv:2108.02181 [hep-ph]].
+[66] P. P. Novichkov, J. T. Penedo and S. T. Petcov, Nucl. Phys. B 963, 115301 (2021)
+     doi:10.1016/j.nuclphysb.2020.115301 [arXiv:2006.03058 [hep-ph]].
+[67] X. G. Liu, C. Y. Yao and G. J. Ding, Phys. Rev. D 103, no.5, 056013 (2021)
+     doi:10.1103/PhysRevD.103.056013 [arXiv:2006.10722 [hep-ph]].
+
+
+                                                19
+[68] X.   Wang,        B.    Yu     and       S.     Zhou,     Phys.         Rev.    D   103,       no.7,       076005   (2021)
+    doi:10.1103/PhysRevD.103.076005 [arXiv:2010.10159 [hep-ph]].
+[69] C. Y. Yao, X. G. Liu and G. J. Ding, Phys. Rev. D 103, no.9, 095013 (2021)
+    doi:10.1103/PhysRevD.103.095013 [arXiv:2011.03501 [hep-ph]].
+[70] X. Wang and S. Zhou, [arXiv:2102.04358 [hep-ph]].
+[71] M. K. Behera and R. Mohanta, [arXiv:2108.01059 [hep-ph]].
+[72] I. de Medeiros Varzielas, S. F. King and Y. L. Zhou, Phys. Rev. D 101, no.5, 055033 (2020)
+    doi:10.1103/PhysRevD.101.055033 [arXiv:1906.02208 [hep-ph]].
+[73] T.   Kobayashi          and        S.    Tamba,         Phys.          Rev.    D    99,       no.4,     046001      (2019)
+    doi:10.1103/PhysRevD.99.046001 [arXiv:1811.11384 [hep-th]].
+[74] S. Kikuchi, T. Kobayashi, H. Otsuka, S. Takada and H. Uchida, JHEP 11, 101 (2020)
+    doi:10.1007/JHEP11(2020)101 [arXiv:2007.06188 [hep-th]].
+[75] Y. Almumin, M. C. Chen, V. Knapp-Pérez, S. Ramos-Sánchez, M. Ratz and S. Shukla, JHEP
+    05 (2021), 078 doi:10.1007/JHEP05(2021)078 [arXiv:2102.11286 [hep-th]].
+[76] G.   J.   Ding,        F.     Feruglio        and    X.      G.        Liu,    SciPost    Phys.       10    (2021),    133
+    doi:10.21468/SciPostPhys.10.6.133 [arXiv:2102.06716 [hep-ph]].
+[77] F. Feruglio,       V. Gherardi,            A. Romanino and A. Titov,                          JHEP 05 (2021),          242
+    doi:10.1007/JHEP05(2021)242 [arXiv:2101.08718 [hep-ph]].
+[78] S. Kikuchi, T. Kobayashi and H. Uchida, [arXiv:2101.00826 [hep-th]].
+[79] P.   P.   Novichkov,          J.    T.     Penedo       and       S.     T.    Petcov,    JHEP         04    (2021),   206
+    doi:10.1007/JHEP04(2021)206 [arXiv:2102.07488 [hep-ph]].
+[80] G.    Altarelli        and     F.        Feruglio,      Rev.           Mod.     Phys.     82,         2701-2729     (2010)
+    doi:10.1103/RevModPhys.82.2701 [arXiv:1002.0211 [hep-ph]].
+[81] H. Ishimori, T. Kobayashi, H. Ohki, Y. Shimizu, H. Okada and M. Tanimoto, Prog. Theor.
+    Phys. Suppl. 183, 1-163 (2010) doi:10.1143/PTPS.183.1 [arXiv:1003.3552 [hep-th]].
+[82] H. Ishimori, T. Kobayashi, H. Ohki, H. Okada, Y. Shimizu and M. Tanimoto, Lect. Notes
+    Phys. 858, 1-227 (2012) doi:10.1007/978-3-642-30805-5
+[83] D.   Hernandez          and        A.      Y.    Smirnov,          Phys.        Rev.      D     86,     053014      (2012)
+    doi:10.1103/PhysRevD.86.053014 [arXiv:1204.0445 [hep-ph]].
+[84] S. F. King and C. Luhn, Rept. Prog. Phys. 76, 056201 (2013) doi:10.1088/0034-
+    4885/76/5/056201 [arXiv:1301.1340 [hep-ph]].
+
+
+                                                             20
+ [85] S. F. King, A. Merle, S. Morisi, Y. Shimizu and M. Tanimoto, New J. Phys. 16, 045018
+     (2014) doi:10.1088/1367-2630/16/4/045018 [arXiv:1402.4271 [hep-ph]].
+ [86] S. F. King, Prog. Part. Nucl. Phys. 94, 217-256 (2017) doi:10.1016/j.ppnp.2017.01.003
+     [arXiv:1701.04413 [hep-ph]].
+ [87] S. T. Petcov, Eur. Phys. J. C 78, no.9, 709 (2018) doi:10.1140/epjc/s10052-018-6158-5
+     [arXiv:1711.10806 [hep-ph]].
+ [88] A. Baur, H. P. Nilles, A. Trautner and P. K. S. Vaudrevange, Nucl. Phys. B 947, 114737
+     (2019) doi:10.1016/j.nuclphysb.2019.114737 [arXiv:1908.00805 [hep-th]].
+ [89] T. Kobayashi, Y. Shimizu, K. Takagi, M. Tanimoto, T. H. Tatsuishi and H. Uchida, Phys.
+     Rev. D 101, no.5, 055046 (2020) doi:10.1103/PhysRevD.101.055046 [arXiv:1910.11553 [hep-
+     ph]].
+ [90] P. P. Novichkov, J. T. Penedo, S. T. Petcov and A. V. Titov, JHEP 07, 165 (2019)
+     doi:10.1007/JHEP07(2019)165 [arXiv:1905.11970 [hep-ph]].
+ [91] A. Baur, H. P. Nilles, A. Trautner and P. K. S. Vaudrevange, Phys. Lett. B 795, 7-14 (2019)
+     doi:10.1016/j.physletb.2019.03.066 [arXiv:1901.03251 [hep-th]].
+ [92] T.     Kobayashi   and   H.   Otsuka,    Phys.      Rev.   D    101,   no.10,    106017   (2020)
+     doi:10.1103/PhysRevD.101.106017 [arXiv:2001.07972 [hep-th]].
+ [93] M. Tanimoto and K. Yamamoto, [arXiv:2106.10919 [hep-ph]].
+ [94] M. C. Chen, S. Ramos-Sánchez and M. Ratz, Phys. Lett. B 801, 135153 (2020)
+     doi:10.1016/j.physletb.2019.135153 [arXiv:1909.06910 [hep-ph]].
+ [95] I. de Medeiros Varzielas,      M. Levy and Y. L. Zhou,                 JHEP 11,     085 (2020)
+     doi:10.1007/JHEP11(2020)085 [arXiv:2008.05329 [hep-ph]].
+ [96] K.     Ishiguro,   T.    Kobayashi      and    H.     Otsuka,     JHEP     03,     161    (2021)
+     doi:10.1007/JHEP03(2021)161 [arXiv:2011.09154 [hep-ph]].
+ [97] H. Abe, T. Kobayashi, S. Uemura and J. Yamamoto, Phys. Rev. D 102, no.4, 045005 (2020)
+     doi:10.1103/PhysRevD.102.045005 [arXiv:2003.03512 [hep-th]].
+ [98] J. Edsjo and P. Gondolo, Phys. Rev. D 56, 1879-1894 (1997) doi:10.1103/PhysRevD.56.1879
+     [arXiv:hep-ph/9704361 [hep-ph]].
+ [99] K. Nishiwaki, H. Okada and Y. Orikasa, Phys. Rev. D 92, no.9, 093013 (2015)
+     doi:10.1103/PhysRevD.92.093013 [arXiv:1507.02412 [hep-ph]].
+[100] I. Esteban, M. C. Gonzalez-Garcia, A. Hernandez-Cabezudo, M. Maltoni and T. Schwetz,
+
+
+                                                21
+JHEP 01, 106 (2019) doi:10.1007/JHEP01(2019)106 [arXiv:1811.05487 [hep-ph]].
+
+
+
+
+                                     22
+

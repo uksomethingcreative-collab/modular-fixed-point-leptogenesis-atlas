@@ -1,0 +1,84 @@
+{
+ "key": "2401.17810_A_NO",
+ "paper": "2401.17810",
+ "case": "case A, NO (Table 3, as printed)",
+ "model_notes": "two modular A4 (tau_l, tau_nu=tau_S1); M_R = M0(A + g B + g' C) (Eq. 37), M_D = y_D v_u P23, M_nu = -M_D M_R^-1 M_D^T; U_l = 1 / P^2 / P for cases A / B / C; phases of g, g' read in radians (degrees also tried: fails); overall scale fixed by the printed m_lightest",
+ "admission": "Not reproducible",
+ "passing_elements": [],
+ "closest_element": {
+  "label": "Y|Ul|P=etm|noconj",
+  "obs": {
+   "th12": {
+    "paper": 35.72,
+    "model": 35.53952523050771,
+    "diff": -0.18047476949229235,
+    "tol": 0.5,
+    "a": 0.005964195015323526,
+    "ok": true,
+    "dropped": false
+   },
+   "th23": {
+    "paper": 49.28,
+    "model": 48.329780401011995,
+    "diff": -0.9502195989880065,
+    "tol": 0.5,
+    "a": 0.021423026615906338,
+    "ok": false,
+    "dropped": false
+   },
+   "th13": {
+    "paper": 8.58,
+    "model": 6.652948648667841,
+    "diff": -1.9270513513321594,
+    "tol": 0.5,
+    "a": 0.07148281105838272,
+    "ok": false,
+    "dropped": false
+   },
+   "delta": {
+    "paper": 134,
+    "model": 134.4729910421502,
+    "diff": 0.4729910421501984,
+    "tol": 1.0164585475396564,
+    "a": 0.5164585475396564,
+    "ok": true,
+    "dropped": false
+   },
+   "alpha": {
+    "paper": 0.0295,
+    "model": 0.4364871438955815,
+    "diff": 0.40698714389558155,
+    "tol": 0.006088683375587383,
+    "a": 0.006038683375587384,
+    "ok": false,
+    "dropped": false
+   },
+   "mee": {
+    "paper": 0.0139,
+    "model": 0.01732333413956339,
+    "diff": 0.003423334139563392,
+    "tol": 0.00015839786265242137,
+    "a": 0.00010839786265242138,
+    "ok": false,
+    "dropped": false
+   }
+  }
+ },
+ "convention_independent_check": {
+  "light_mass_ratios_from_printed_g": [
+   2.2157935587232656,
+   3.1555170873699647
+  ],
+  "heavy_ratios_from_printed_g": [
+   1.4241024733315697,
+   3.1555170873699634
+  ],
+  "heavy_ratios_printed": [
+   3.386,
+   4.101
+  ],
+  "note": "the printed g, g' fix the (convention-independent) mass spectrum; it contradicts the printed alpha and M2/M1, M3/M1, which are mutually consistent with each other. No element of the convention set can repair this."
+ },
+ "tree_CP": "not assessed (not reproducible); structurally zero at tree level for any g, g' (Y proportional to P23 W*, so Y^dagger Y is proportional to 1)",
+ "leptogenesis": "not run"
+}

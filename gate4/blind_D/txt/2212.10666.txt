@@ -1,0 +1,894 @@
+                                          Prepared for submission to JHEP
+
+
+
+
+                                          Modular A4 Symmetry With Three-Moduli and
+                                          Flavor Problem
+arXiv:2212.10666v3 [hep-ph] 12 Feb 2024
+
+
+
+
+                                          Mohammed Abbas1,2 , Shaaban Khalil3
+                                           1
+                                               Physics Department, Faculty of Science and Arts-Tabarjal, Jouf University, Al-Jouf, KSA.
+                                           2
+                                             Physics Department, Faculty of Sciences, Ain Shams University, Abbassiyah 11566, Cairo,
+                                           Egypt.
+                                           3
+                                            Center for Fundamental Physics, Zewail City of Science and Technology, 6th of October City,
+                                           Giza 12578, Egypt.
+
+                                           E-mail: maabbas@ju.edu.sa, skhalil@zewailcity.edu.eg
+
+                                          Abstract: The modular A4 symmetry with three moduli is investigated. We assign
+                                          different moduli to charged leptons, neutrinos, and quarks. We analyze these moduli at
+                                          their fixed points where a residual symmetry exists. We consider two possibilities for right-
+                                          handed neutrinos. First, they are assumed to be singlets under the modular symmetry.
+                                          In this case, we show that the lepton masses and mixing can be obtained consistently
+                                          with experimental observations. Second, they are assigned non-trivially under modular
+                                          symmetry. We emphasize that a small deviation from their fixed point is required in this
+                                          case. Finally, the quark masses and mixing are generated correctly around the fixed point
+                                          of their modulus. In our analysis, we only consider the simple case of weight 2.
+Contents
+
+1 Introduction                                                                            1
+
+2 Modular Symmetry with Three Moduli                                                      2
+
+3 A4 modular invariance and residual symmetries                                           5
+
+4 Modular forms near fixed points                                                         6
+  4.1 Modular forms close to τ = i                                                        6
+  4.2 Modular forms close to τ = ω                                                        7
+
+5 Lepton masses and mixing                                                                7
+  5.1 Charged Lepton sector                                                               8
+  5.2 Neutrino sector                                                                     8
+
+6 Quark masses and mixing                                                                13
+
+7 Conclusion                                                                             14
+
+
+
+
+1   Introduction
+
+The origin of the quark and lepton masses, as well as their mixing, is one of the most
+important unsolved problems in particle physics. The experimental results of the fermion
+masses and mixings cannot be interpreted by the Standard Model (SM). Thus, they are
+providing the most reliable cue for new physics beyond the SM. The charged fermion masses
+and mixing angles in the SM are derived from arbitrary Yukawa couplings. Therefore, it
+is impossible to explain the enormous mass ratios between generations: mu ≪ mc ≪ mt ;
+md ≪ ms ≪ mb ; me ≪ mµ ≪ mτ , as well as the large mass splitting within the third
+generation: mτ ∼ mb ≪ mt .
+     Furthermore, the measured neutrino masses demonstrated the requirement for a method
+other than the conventional Yukawa couplings to explain their tiny values. Type I [1] and
+Inverse seesaw [2] are two intriguing examples for this mechanism. In addition, the quark
+mixing matrix is almost diagonal while the mixing of leptons (neutrinos) are quite large ex-
+cept the 13 element. The SM is unable to address all of this existing experimental data, and
+discrete symmetries are sought to be taken into consideration. However, they frequently
+involve large number of arbitrary parameters and complicated scalar sectors, which lessens
+their predictability.
+     Recently, finite modular groups ΓN , inspired by string theory and extra dimensions
+compactified on orbifolds, have been proposed to explain the aforementioned flavor features
+
+
+
+
+                                           –1–
+[3, 4]. In this framework, no flavons are required to be introduced, and the only source
+of modular (flavour) symmetry breaking is the Vacumme Expectation value (VEV) of the
+moduli fields. String theory has a rich moduli structure in general, and three moduli are
+naturally obtained in orbifold compactification [5]. It is worth noting that in string theory,
+moduli refer to the set of scalar fields that describe the shape and size of extra-dimensions.
+For the sake of simplicity, one modulus with equal contributions from all moduli may be
+assumed. This was employed in the analysis of fermion masses and mixing from modular
+symmetries. It turns out that with only one modulus τ , it is not possible to account for
+fermion masses and mixing unless severe fine-tuning assumptions are made. For example,
+in the case of modular group Γ2 ∼ S3 , five observables must be determined in terms of only
+two parameters: τ and the ratio of two free parameters in the Lagrangian, which is a very
+difficult task.
+     The modular groups ΓN are isomorphic to some finite permutation groups. Most of the
+literatures assumed modular invariant models with only one modulus. For instance, Γ2 ∼    = S3
+           ∼                 ∼                      ∼
+[6–9], Γ3 = A4 [10–25], Γ4 = S4 [26–33] and Γ5 = A5 [34–36]. Some attempts to consider
+two moduli with different VEVs of fixed point values for charged lepton and neutrino sectors
+have been studied using the concept of modular residual symmetries [37, 38]. Other attempt
+used multiple modular groups that have been broken effectively into a single modular group
+with multi moduli has been discussed in [39].
+     In this paper, we adopt the scenario of three moduli with modular group Γ3 ∼ A4 . This
+would allow us to assign different moduli to quark and lepton sectors. More specifically, we
+conduct our analysis at the fixed points of these moduli. At these points the modular group
+A4 is broken down to subgroups Z2 or Z3 . Although, these subgroups are necessary for
+obtaining mixing matrices that are close to the observed ones, they should be approximated
+in order to get consistent results. We may choose to break the residual symmetries by very
+small deviation from the moduli fixed points. It is worth mentioning that, thus far, fixing
+the SM fermions in extra-dimensions at specific fixed points with given Yukawa couplings in
+terms of moduli fields is just an assumption. All extra-dimensional theories are still in their
+early stages of development. However, it is critical to investigate the concepts proposed by
+these theories and examine their phenomenological implications.
+     This paper is organized as follows. Section II provides a brief overview of modular
+symmetry, with an emphasis on the three moduli scenario. Section III is devoted to intro-
+ducing A4 modular invariance. In section IV, we study the modular forms near the fixed
+points and how small is the deviation from the fixed points. In section V, detailed results of
+charged lepton and neutrino masses and mixing are calculated. In Section VI we investigate
+quark masses and mixing. Finally, our conclusions are given in Section VII.
+
+
+2   Modular Symmetry with Three Moduli
+
+Toroidal compactification is one of the simple compactifications of extra dimensions. The
+two-dimensional tours T 2 is constructed by R2 /Λ, where Λ is two-dimension lattice spanned
+
+
+
+
+                                            –2–
+by the two lattice vectors: α1 = 2πR and α2 = 2πRτ [40], with R is a real parameter and τ
+is a complex modulus parameter. The same lattice can be spanned by another basis given
+by                                     !        !    !
+                                   α1′      a b   α1
+                                         =              ,                            (2.1)
+                                   α2′      c d   α2
+where a, b, c, d are integers that satisfy the relation ad − bc = 1. This is known as SL(2, Z)
+transformation. The modulus τ = α2 /α1 transforms as
+
+                                                     aτ + b
+                                    τ → γ(τ ) =             .                             (2.2)
+                                                     cτ + d
+The group SL(2, Z) is called modular group. It is generated by two elements S and T ,
+which are given by
+                                    !                   !
+                                0 1                 11
+                         S=           ,      T =          .                     (2.3)
+                               −1 0                 01
+
+The matrices S and T satisfy the relations S 2 = (ST )3 = I, and their lead to the transfor-
+mation
+                                   1
+                             S:τ →− ,               T : τ → τ + 1.                        (2.4)
+                                   τ
+     The modular group SL(2, Z) is generalized to group Γ(N ), N = 1, 2, 3, ..., defined as
+follow:
+                            !                     !        !
+                    n a b                     a b       10             o
+            Γ(N ) =           ∈ SL(2, Z),           =        (mod N ) ,                (2.5)
+                        c d                   c d       01
+
+where Γ = Γ(1) = SL(2, Z). The group Γ(N ) acts on τ , varying in the upper-half complex
+plane H = Im(τ ) > 0. For N = 1, 2, the projective principal congruence subgroups are
+defined as Γ̄(N ) = Γ(N )/{I, −I}, and for N > 2 as Γ̄(N ) = Γ(N ) because the element −I
+does not belong to Γ(N ) for N > 2.
+     The quotient groups ΓN = Γ̄(1)/Γ̄(N ) are usually called finite modular groups, which
+can be obtained from Γ̄(1) by imposing the condition: T N = 1 [4]. The groups ΓN with
+N = 2, 3, 4, 5 are isomorphic to the permutation groups S3 , A4 , S4 and A5 respectively [41].
+It is worth noting that in string theory, the compactification of six extra dimensions on
+a toroidal orbifold T 6 /Γ, where Γ is a finite isometry group, such as Γ = ZN , which acts
+with fixed point, implies the existence of three moduli τi , i = 1, 2, 3 [42], rather than just
+one modulus, as is commonly assumed in the literature. The existence of discrete modular
+symmetry on the toroidal background such as T 6 /(Z2 Z2 ) was generalized to Calabi-Yau
+space including multiple moduli fields in [43]. In this case, the modular transformation is
+defined by
+                                               ai τi + bi
+                                       τi′ =              ,                               (2.6)
+                                               ci τi + di
+
+
+
+
+                                               –3–
+with
+                                      1
+                            S : τi → − ,           T : τi → τi + 1.                       (2.7)
+                                      τi
+
+The chiral superfield ϕα , as a function of τi transforms as
+
+                              Φα (τi ) → (ci τi + di )−kα ρ(γ)Φα ,                        (2.8)
+
+where kα ∈ Z is the modular weight and ρ is arbitrary representation of Γ. For an N = 1
+supersymmetric model, the superpotential is given by
+
+                                    1
+                                 W = Yαβγ (τi )Φα Φβ Φγ .                                 (2.9)
+                                    6
+Because W is required to be invariant under all modular transformation, the Yukawa cou-
+plings should be modular forms of weight
+
+                                     kY = kα + kβ + kγ ,                                (2.10)
+
+i.e.,
+
+                          Yαβγ (γτi ) = (ci τi + di )kY ρ(γ)Yαβγ (τi ).                 (2.11)
+
+     In our analysis, we use the freedom of having three moduli with different VEVs and
+try to assign one modulus to each sector. In particular, τℓ , τν , and τq , for charged lepton,
+neutrino, and quark sectors, respectively.
+     It is important to emphasize that in our study, we treat the charged leptons, neutrinos,
+as well as up- and down-type quarks as unified left-handed doublets (L and Q, respectively).
+This approach stems from the observation that the compactification scale, where fixed
+points in the extra dimensions are identified, is much higher than the electroweak symmetry
+breaking scale. Another noteworthy aspect to consider is that in this scenario, the Yukawa
+couplings are generated through the overlap of the profiles of the relevant fields in their
+interaction at specific fixed points, each corresponding to a certain value of a moduli VEV.
+Consequently, we can have a Yukawa term denoted as Y (τl ) for the interaction involving the
+fields E,Hd , and L, while a separate interaction involving the fields N ,Hu , and L occurs at
+a distinct fixed point represented by τν , resulting in the corresponding Yukawa term Y (τν ).
+     In fact, finding a mechanism that stabilizes the moduli fields at specific VEVs, at or
+near fixed points, in order to obtain a consistent physical theory, is an open question in
+string theory. The details of moduli stabilisation are beyond the scope of this paper. For
+more details about the moduli stabilization near the fixed points see [44, 45]. As stated
+in the introduction, accounting for fermion masses and mixing simultaneously requires the
+free parameters in the Lagrangian to be fine-tuned. However, it was difficult to account for
+both lepton and quark mixing at the same time, so an attempt was made to focus solely
+on the lepton sector.
+
+
+
+
+                                              –4–
+3   A4 modular invariance and residual symmetries
+
+The group A4 has one triplet representation 3 and three singlets 1, 1′ and 1′′ and is
+generated by two elements S and T satisfying the conditions
+
+                                    S 2 = T 3 = (ST )3 = 1.                                (3.1)
+
+The modular form of level 3 has the form
+
+                         fi (γ(τ )) = (cτ + d)2k ρij (γ)fj (τ ), γ ∈ Γ(3).
+                                                                                           (2)
+The modular form of weight 2 and level 3 transforms as a triplet and is given by Y3 =
+(y1 , y2 , y3 ), [4] where :
+
+                            i η ′ (τ /3) η ′ ((τ + 1)/3) η ′ ((τ + 2)/3) 27η ′ (3τ )
+                                                                                       
+                 y1 (τ ) =               +                +                  −            ,
+                           2π η(τ /3)      η((τ + 1)/3)      η((τ + 2)/3)        η(3τ )
+                           −i η ′ (τ /3)        ′                η ′ ((τ + 2)/3)
+                                                                                
+                                            2 η ((τ + 1)/3)
+                 y2 (τ ) =               +ω                  +ω                    ,
+                            π η(τ /3)         η((τ + 1)/3)       η((τ + 2)/3)
+                               ′
+                                            η ′ ((τ + 1)/3)      η ′ ((τ + 2)/3)
+                                                                                 
+                           −i η (τ /3)
+                 y3 (τ ) =               +ω                 + ω2                    .       (3.2)
+                            π η(τ /3)        η((τ + 1)/3)        η((τ + 2)/3)
+
+where ω = e2iπ/3 and the Dedekind eta-function η(z) is defined as
+                                           ∞
+                                           Y
+                          η(τ ) = q 1/24       (1 − q n ),   q = e2πiτ .                   (3.3)
+                                           n=1
+
+The q-expansion of yi (τ ) are:
+
+                            y1 (τ ) = 1 + 12q + 36q 2 + 12q 3 + ...
+                            y2 (τ ) = −6q 1/3 (1 + 7q + 8q 2 + ...)
+                            y3 (τ ) = −18q 2/3 (1 + 2q + 5q 2 + ...) .                     (3.4)
+
+We will use the basis where the generators of A4 in triplet representation are
+                                                             
+                               −1 2 2                   1 0 0
+                           1
+                      S =  2 −1 2  , T =  0 ω 0  .                                     (3.5)
+                                                              
+                           3
+                                2 2 −1                  0 0 ω2
+
+There are independent fixed points,
+                                                           √
+                                             i2π     −1     3
+                                    τ1 = e    3    =    +i    ,
+                                                      2    2
+                                    τ2 = i,
+                                    τ3 = i∞.                                               (3.6)
+
+Because these fixed points are invariant under modular transformations, any other √    fixed
+point is equivalent to the above fixed points. For example, the fixed point τ1′ = 2 + i 23 is
+                                                                                  1
+
+
+
+
+                                                   –5–
+a result of the action of T on τ1 , τ2′ = −0.5 + 0.5i is equivalent to τ2 when transformed by
+ST . The T ST transformation of τ2 can also be used to obtain the point τ2′′ = 0.5 + 0.5i.
+Any of the moduli τℓ , τν , and τq , could have one of the above fixed point values.
+     It is worth noting that the modular symmetry is broken down to a residual symmetry at
+the fixed points, which may be important if specific fermion mixing is required. Specifically,
+the point τ1 is invariant under ST transformation, thus at ⟨τ ⟩ = τ1 , the modular group A4
+is broken to its subgroup Z3 = {I, ST, (ST )2 }. In this case, the fermion mass matrices are
+invariant under ST transformation. Whereas τ2 is invariant under S transformation, so the
+modular group A4 is broken to its subgroup Z2 = {I, S} and the fermion mass matrices are
+invariant under S transformation. The point τ2′ = −0.5 + 0.5i is invariant under ST 2 ST
+transformation and A4 is broken to its subgroup Z2 = {I, ST 2 ST }. The infinite point τ3
+is invariant under T transformation, thus at ⟨τ ⟩ = τ3 , the modular group A4 is broken to
+its subgroup Z3 = {I, T, T 2 }. It was proven in [46] that a fixed point with the residual Z3
+symmetry in the SL(2; Z) fundamental region is statistically favored in the string landscape
+from the viewpoint of modular flavor symmetries.
+     We consider that the modular flavor symmetry is broken differently in charged lep-
+ton, neutrino and quark sectors into different residual symmetries via the assignment with
+different moduli.
+
+
+4     Modular forms near fixed points
+
+In order to determine whether a value of a modulus is close to fixed point or not, we perform
+a Taylor expansion of the modular forms around the fixed points by small parameter ϵ and
+find the value of ϵ that allowing us to safely ignore higher orders.
+
+4.1     Modular forms close to τ = i
+
+We parameterize τ as
+
+                                         τ = i + ϵ,                                      (4.1)
+
+where ϵ ≪ 1. If τ is close to i, we can perform linear fit of ϵ as
+
+                y2 (τ )                √        y3 (τ )                 √
+                        = (1 + ϵ1 )(1 − 3),             = (1 + ϵ2 )(−2 + 3),             (4.2)
+                y1 (τ )                         y1 (τ )
+
+where
+
+                                            ϵ2
+                                     ϵ1 =      = 2.06 iϵ.                                (4.3)
+                                            2
+
+For | ϵ |≤ 0.06, the approximations of the modular form ratios in Eq. 4.2 are in agreement
+with the exact ratios within 1%.
+
+
+
+
+                                              –6–
+4.2     Modular forms close to τ = ω
+
+We parameterize τ as
+
+                                           τ = ω + ϵ,                                (4.4)
+
+where ϵ ≪ 1. If τ is close to ω, we can perform linear fit of ϵ as
+
+                       y2 (τ )                    y3 (τ )    ω2
+                               = ω(1 + ϵ1 ),              = − (1 + ϵ2 ),             (4.5)
+                       y1 (τ )                    y1 (τ )    2
+
+where
+
+                                            ϵ2
+                                     ϵ1 =      = 2.17 iϵ.                            (4.6)
+                                            2
+
+For | ϵ |≤ 0.06, the approximations of the modular form ratios in Eq. 4.5 are in agreement
+with the exact ratios within 0.05%.
+
+
+5     Lepton masses and mixing
+
+In this section, we apply the above-mentioned formalism to SM extensions involving right-
+handed neutrinos and the type I seesaw mechanism. In contrast to most flavour symmetric
+models, our model does not include flavons or extra discrete symmetries. According to the
+modular invariance condition Eq.(2.10), we fix the modular weights so that the following
+relations are satisfied:
+
+                                     kL + kHd + kE = 2,
+                                     kL + kHu + kN = 2.                              (5.1)
+
+    The assignments under A4 and modular weights for the lepton and Higgs fields are
+shown in Table (1). As we mention above, we assume that the model contains multiple
+moduli, each for a different sector. Due to the symmetric nature of the neutrino mass
+matrix, the residual symmetry in neutrino sector can be Z2 symmetry, while it can be Z3
+in charged lepton sector [47]. Thus we set τℓ = τ1 or τ3 , while τν can acquire any of the
+values τ2 = i, τ2′ = −0.5 + 0.5i or τ2′′ = 0.5 + 0.5i.
+
+                       fields   L    E1c       E2c    E3c   Nc   Hd   Hu
+                         A4      3    1         1′′    1′    3   1    1
+                         kI     kL   kE1       kE2    kE3   kN   0    0
+
+              Table 1. Assignment of flavors under A4 and the modular weight kI
+
+
+
+
+                                                –7–
+5.1   Charged Lepton sector
+We start with charged lepton sector. The modular A4 invariant superpotential of this sector
+is given by
+                                                                                
+                        (2)                      (2)                         (2)
+   Wℓ = λ1 E1c Hd L ⊗ Y3 (τℓ ) + λ2 E2c Hd L ⊗ Y3 (τℓ ) ′ + λ3 E3c Hd L ⊗ Y3 (τℓ ) (5.2)
+                                                                                       ′′
+                                                                                          .
+                                  1                             1                             1
+
+From this equation, one can write the charged lepton mass matrix as
+                                                          
+                                    λ1 0 0          y1 y3 y2
+                         mℓ = vd  0 λ2 0  ×  y2 y1 y3  .                                  (5.3)
+                                                          
+
+                                     0 0 λ3         y3 y2 y1
+
+It is convenient to use the Hermitian matrix Mℓ = m†ℓ mℓ which can be diagonalized by a
+single unitary matrix:
+                                    Mℓdiag = Uℓ† Mℓ Uℓ .
+If τℓ = τ1 , then the charged lepton Hermitian mass matrix, Mℓ , is invariant under ST
+transformation,
+                                   (ST )† Mℓ ST = Mℓ .
+Both ST and Mℓ are diagonalized by the Unitary matrix:
+                                                 
+                                      2ω −ω −2ω
+                                 1
+                            Uℓ =  2ω 2 2ω 2 ω 2  .                                          (5.4)
+                                                  
+                                 3
+                                      −1 2 −2
+
+We set the coupling ratios to be equal the experimental mass ratios, λλji = m             mβ where
+                                                                                           α
+
+
+i, j = 1, 2, 3; α, β = e, µ, τ . The couplings may be permuted to obtain the experimental
+mixings, while the masses are invariant under the permutations. For instants, if λλ21 = m     me
+                                                                                                τ
+                                                                                                  =
+                  m
+0.0003, λ1 = mτ = 0.06, the experimental charged lepton mass ratios are achieved.
+           λ3       µ
+
+
+     If τℓ = τ3 , from Eq. 3.4, y1 (τ3 ) = 1, y2 (τ3 ) = 0, y3 (τ3 ) = 0. consequently, the charged
+lepton mass matrix reads
+                                                             
+                                                   λ1 0 0
+                                      mℓ = vd  0 λ2 0                                        (5.5)
+                                                             
+
+                                                   0 0 λ3
+
+In this case the mixing is totally from neutrino sector.
+
+5.2   Neutrino sector
+Now we turn to neutrino sector. As stated in the introduction, there could be more than
+one scenario for the assignments of right-handed neutrinos. We will start with singlet right-
+handed neutrinos under the modular symmetry (kN = 0). Then we look at the case when
+the right-handed neutrinos are transformed non-trivially under modular symmetry.
+
+
+
+
+                                               –8–
+     Model with kN = 0
+
+   Here we consider type-I seesaw mechanism, in which right-handed neutrinos are singlet
+under modular symmetry, hence we have
+
+                             kL = 2, kE1 = kE2 = kE3 = 0, kN = 0.                                      (5.6)
+
+The neutrino modular A4 invariant superpotential is
+                                    (2)                                (2)
+        Wν = g1′ ((N c Hu L)3S Y3 (τν ))1 + g2′ ((N c Hu L)3A Y3 (τν ))1 + Λ N c ⊗ N c ,               (5.7)
+
+The neutrino mass matrices are
+                                                                         
+                100                  2g1 y1     (−g1 + g2 )y3 (−g1 − g2 )y2
+     MR = Λ  0 0 1  , mD = vu  (−g1 − g2 )y3    2g1 y2     (−g1 + g2 )y1  .. (5.8)
+                                                                         
+
+                010               (−g1 + g2 )y2 (−g1 − g2 )y1    2g1 y3
+
+In the type-I seesaw, the neutrino mass matrix in the basis (νL , N c ) is given by
+                                                   !
+                                           0 mD
+                                   M=                .                                                 (5.9)
+                                         mTD MR
+
+By diagonalization of this matrix, the light neutrino can be obtained as
+
+                                          mν = −mD MR −1 mTD .                                        (5.10)
+
+The overall parameter vu2 g12 /Λ, where vu = ⟨Hu ⟩, determines the scale of light neutrino
+masses and can be easily chosen to achieve the desired scale. For instant, we can set
+vu ∼ O (102 GeV), with g1 ∼ O(10−1 ) and Λ ∼ O(1013 ) GeV or g1 ∼ O(10−6 ) GeV and
+Λ ∼ O(105 ) TeV, to get the neutrino masses of order O(10−1 ) eV.
+     The neutrino mass matrix mν is complex and symmetric, so it is convenient to diago-
+nalize the Hermitian matrix Mν = m†ν mν ,
+
+                                           Mνdiag = Uν† Mν Uν .                                       (5.11)
+
+The lepton mixing UP M N S matrix is given by
+
+                                            UP M N S = Uℓ† Uν .                                       (5.12)
+
+The mixing angles can be calculated from the relations
+
+                                                    |(UP M N S )12 |2                      |(UP M N S )23 |2
+Sin2 (θ13 ) = |(UP M N S )13 |2 , Sin2 (θ12 ) =                         , Sin2
+                                                                               (θ 23 ) =                   (5.13)
+                                                                                                               .
+                                                  1 − |(UP M N S )13 |2                  1 − |(UP M N S )13 |2
+
+The parameter g2 /g1 is complex in general, so we can write it as
+                                               g2
+                                                  = geiϕ ,                                            (5.14)
+                                               g1
+
+
+
+
+                                                    –9–
+                                                 ∆m212                |∆m223 |                     ∆m2
+                                              (10−5 eV2 )           (10−3 eV2 )
+                                                                                           r = |∆m12
+                                                                                                  2 |                  θ12 /◦    θ23 /◦       θ13 /◦
+                                                                                                         23
+ Inverted Hierarchy            best fit          7.39              -2.51                      0.0294                33.82         49.8         8.65
+                              3σ range        6.79-8.01       -2.412-(-2.611)              0.026-0.033           31.61-36.27    40.6-52.5   8.27-9.
+ Normal Hierarchy              best fit          7.39              2.525                      0.0294                33.82         49.6         8.61
+                              3σ range        6.79-8.01         2.427-2.625                0.026-0.033           31.61-36.27    40.3-52.4   8.22-8.
+
+Table 2. 3σ range for neutrino mixings and mass difference squares from [48] for inverted hierarchy.
+
+
+where ϕ is the relative phase of g1 and g2 . The best fit values and 3σ ranges for the
+experimental results are summarized in Table (2), in which the neutrino mass squared
+differences are defined as
+
+                         ∆m212 = m22 − m21 ,           |∆m223 | = |m23 − (m22 + m21 )/2|.
+
+    If we consider τν = τ2 = i, the Hermitian Neutrino mass matrix Mν is invariant under
+S transformation,
+                                     S † Mν S = Mν .
+This leads to the scenario of strong hierarchy where one of the neutrino masses nearly van-
+ishes while the other two masses are not degenerate contrary to the case of five dimensional
+non-renormalizamble operator studied in [37].
+     We have four free parameters,g, ϕ, λλ13 and λλ23 which can be tuned to obtain the observed
+lepton masses and mixings.
+                0.2
+
+                0.0                                                 3.0
+
+               -0.2                                                 2.5
+             ϕ -0.4                                             ϕ
+                                                                    2.0
+               -0.6
+                                                                    1.5
+               -0.8
+
+               -1.0                                                 1.0
+                      2.35 2.40 2.45 2.50 2.55 2.60 2.65              1.00   1.05   1.10   1.15   1.20   1.25   1.30
+                                       g                                                    g
+
+
+Figure 1. The allowed values of g and ϕ that yield to the normal hierarchy neutrino masses
+and observed mixing angles if (left) τℓ = e2πi/3 , τν = i or τℓ = i∞, τν = 0.5 + 0.5i, (right)
+τℓ = e2πi/3 , τν = 0.5 + 0.5i or τℓ = i∞, τν = i.
+
+    Note that because CP violation does not impose a severe constraint, and CP phases
+(Majorana and in mixing matrices) can be easily obtained in a modular symmetry scenario
+from the complex fixed points that represent the complex VEV of the flavon fields, this
+leads to a CP violation mechanism known as spontaneous CP violation. In this work, we
+chose to consider the real values of the PMNS mixing matrix entries while keeping the
+spontaneous CP for further analysis.
+
+
+
+
+                                                           – 10 –
+                                  0.5
+
+
+
+                                ϕ 0.0
+
+
+
+                                 -0.5
+
+
+
+                                        0.3   0.4   0.5   0.6   0.7
+                                                    g
+
+
+Figure 2. The allowed values of g and ϕ that yield to the inverted hierarchy neutrino masses and
+observed mixing angles if τℓ = e2πi/3 , τν = i or τℓ = i∞, τν = 0.5 + 0.5i.
+
+
+    For the normal hierarchy case, as shown in Fig. 1, we can tune g and ϕ together to get
+lepton masses and mixing within their experimental limits shown in Table 2. For instance,
+we have the following benchmarks:
+
+   • When τℓ = τ1 , τν = τ2 , or τ2′ , λλ21 = 0.0003, λλ32 = 0.06, the observed data of mass
+     ratios and mixing angles are achieved at g = [2.35, 2.68], ϕ = [−0.07π, 0.07π], . The
+     same results can be obtained when τℓ = τ3 , τν = τ2′′ with a permutation of λi namely
+     λ2             λ1
+     λ3 = 0.0003, λ3 = 0.06.
+
+
+   • If τℓ = τ1 , τν = τ2′′ , λλ12 = 0.0003, λλ32 = 0.06, the experimental values of the observed
+     data occur at g = [1.17, 1.3], ϕ = [0.93π, 1.07π]. One can get the same results when
+     τℓ = τ3 , τν = τ2 or τ2′ with the permutations of λi as λλ23 = 0.0003, λλ13 = 0.06.
+
+    For the inverted hierarchy case, m2 ≳ m1 ≫ m3 , if τℓ = τ1 , τν = τ2 or τν = τ2′ , with
+             λ3 = 0.0003 or if τℓ = τ3 , τν = τ2 or τν = τ2 with λ2 = 0.06, λ2 = 0.0003,
+λ1           λ2                                                  λ1          λ3
+λ3 = 0.06,
+                                                ′          ′′
+
+the allowed values of g and ϕ that yield to observed fermion masses and mixing angles can
+be shown in Fig. 2. As shown from the figure, the average values of ϕ are ±π/4.
+     The same results for normal and inverted hierarchies can be obtained via inverse seesaw
+mechanism when no modular forms coupled to both MR and µs matrices, where MR and
+µs are the mass matrices arisen by the mixing between νR and the singlet fermion S and S
+itself respectively.
+In this model, the observed masses and mixings are arisen at exact fixed points τℓ =
+τ1 , τ3 τν = τ2 , τ2′ , τ2′′ , so the observed lepton masses and mixing are consequences of
+breaking the modular symmetry to Z3 and Z2 residual symmetries in charged leptons and
+neutrino respectively.
+
+    Model with kN = 1
+
+
+
+
+                                              – 11 –
+    Now consider the type-I seesaw case, in which the right-handed neutrinos have non-
+vanishing weight. Here is an example of how leptons and neutrinos are weighted:
+
+                             kL = kE1 = kE2 = kE3 = kN = 1.                             (5.15)
+
+In this regard, the neutrino modular A4 invariant superpotential is given by
+                                                                              
+                         (2)                         (2)                      (2)
+Wν = g1 (N c Hu L)3S Y3 (τν ) + g2 (N c Hu L)3A Y3 (τν ) + Λ N c ⊗ N c )3 ⊗ Y3 (τν(5.16)
+                                                                                  ) ,
+                                 1                              1                                 1
+
+where g1 is the coupling constant of the term of the symmetric triplet arising from the
+product of the two triplets L and Y , while g2 is the coupling of the antisymmetric triplet
+term. After spontaneous symmetry breaking, the scalar field Hu acquire VEV vu , the Dirac
+neutrino mass matrix will be given by the same form in Eq.(5.8), and the right handed
+neutrino mass matrix is given by
+                                                       
+                                          2y1 −y3 −y2
+                              MR = Λ  −y3 2y2 −y1  .                              (5.17)
+                                                       
+
+                                         −y2 −y1 2y3
+
+    If τν = − 12 + i 12 , the Hermitian Neutrino mass matrix Mν is invariant under ST 2 ST
+transformation,
+                                (ST 2 ST )† Mν ST 2 ST = Mν ,
+
+where
+                                                    
+                                          −1 2ω 2 2ω
+                                       1
+                              ST 2 ST =  2ω −1 2ω 2  .                                (5.18)
+                                                     
+                                       3
+                                          2ω 2 2ω −1
+
+     In this case, two eigenvalues of the neutrino mass matrix vanish, so we consider small
+deviation from the fixed points to get the experimental masses and mixings.
+     Our deviation from fixed points is controlled by small parameters ϵi of order few percent,
+allowing us to safely ignore higher orders. As previously stated, the exact values of ϵi are
+determined by the specific potential used to stabilize the moduli. They can also be generated
+through the running from the high energy scale to the fermion masses scale. Here, we
+will assume that they are small free parameters. The fixed points above are shifted as
+τℓ = τ1 + ϵ1 and τν = τ2′ + ϵ2 . The parameters are scanned to get the allowed values for
+which the observed data can be achieved. For ϕ = [−π/2, π/2], ϵ1 = 0.04 + 0.03i, λλ21 =
+0.0003, λλ31 = 0.06, the allowed values of g and ϵ2 are shown in Fig.3.
+     In this model, the observed masses and mixing angels are arisen by small deviations
+from the fixed points τ1 , τ2′ , so the observed lepton masses and mixing are consequences
+of breaking Z3 and Z2 residual symmetries that arisen at τ1 in charged leptons and τ2′ in
+neutrino sector respectively.
+
+
+
+
+                                            – 12 –
+Figure 3. The allowed values of g and δ2 for the inverted hierarchy neutrino masses where τℓ =
+−0.54 + 0.896i, ϕ = [−π/2, π/2]
+
+                           fields       Q   uc1   uc2   uc3   dc1   dc2   dc3
+                             A4         3   1     1′′   1′    1     1′′   1′
+                             kI         1   1     1     1     1     1     1
+
+             Table 3. Assignment of quarks under A4 and the modular weight kI
+
+
+6   Quark masses and mixing
+
+The mixing in quark sector is so small relative to the mixing in lepton sector, and the mixing
+matrix has not special form. The quark mixing matrix can be regarded as a deviation from
+unit matrix. In this section we assume that the quark mixing is a result of small deviations
+from the fixed points. We assume the value of quark moduli to be as that in the neutrino
+sector with small deviations,
+                                             τqα = i + δα ,
+
+where α refers to up and down sectors. It is crucial to clarify that in our assumptions,
+we consider that quarks are associated with a single modulus, denoted as τ = i, with
+slight deviations from the fixed point. These deviations can be achieved through radiative
+corrections of the stabilizing potential. Therefore, our model continues to rely on three
+moduli, as highlighted earlier.
+    With the assignments of the quark fermions given in Table 3, the quark invariant
+superpotential can be written as
+                                                                                 
+                      (2)                        (2)                          (2)
+Wq = hu1 uc1 Hu Q ⊗ Y3 (τup ) + hu2 Qc2 Hu Q ⊗ Y3 (τup ) ′ + hu3 Qc3 Hu Q ⊗ Y3 (τup ) ′′
+                               1                          1                             1
+                                                                                     
+                     (2)                          (2)                             (2)
+   + h1 d1 Hd Q ⊗ Y3 (τdown ) + h2 d2 Hd Q ⊗ Y3 (τdown ) ′ + h3 d3 Hd Q ⊗ Y3 (τdown )(6.1)
+       d c                          d c                            d c
+                                                                                            ′′
+                                                                                               .
+                                    1                                      1                     1
+
+
+
+
+                                                  – 13 –
+The down and up quark mass matrices are
+                                                    
+                                 hα1 0 0      y1 y3 y2
+                      mα = vd  0 hα2 0  ×  y2 y1 y3  ,                               (6.2)
+                                                    
+
+                                  0 0 hα3     y3 y2 y1
+
+where α = u, d. If τq = ⟨τ2 ⟩ = i, the Hermitian matrix Mα = m†α mα is invariant under S
+transformation,
+                                      S T Mα S = Mα .
+
+For the leading order of approximation, when τdown = τup = ⟨τ2 ⟩ = i, the quark mixing
+matrix UV CM = Vu† Vd is the diagonal unit matrix. The correct mixing can be achieved by
+different small deviations of τdown and τup from the value ⟨τ2 ⟩ = i. Although both up and
+down quarks shared the same moduli fixed point, their fluctuations around this fixed point
+may differ, as these fluctuations depend on the details of each sector. If
+
+                τdown = 0.03 + 1.05i, τup = 1.06i,
+                   hd1          hd2           hu1            hu2
+                       = 0.027,     = 0.0057,     = 0.00007,     = 0.0085,               (6.3)
+                   hd3          hd3           hu3            hu3
+
+the quark mass ratios and the mixing are
+               md           ms             mu              mc
+                  = 0.0011,     = 0.023,       = 0.000011,     = 0.0076,
+               mb           mb             mt              mt
+                                                                  
+                                                 0.974 0.217 0.006
+                        |VCKM | = |Vu† Vd | =  0.217 0.973 0.034  ,                    (6.4)
+                                                                  
+
+                                                0.0023 0.034 0.999
+
+7   Conclusion
+
+In this paper we have investigated A4 modular invariance with three moduli. For each
+fermion sector, a different modulus has been assigned. We conducted our analysis around
+the fixed points of these moduli, which allow for residual symmetries. To approximate
+breaking those residual symmetries and obtain the correct fermion mixing matrices, a small
+deviation from the moduli fixed points is required in some cases. We presented specific
+benchmark points that provide the best fit of the masses and mixing of quarks, charged
+leptons, and neutrinos.
+
+
+References
+
+ [1] R. N. Mohapatra and G. Senjanovic, Phys. Rev. Lett. 44, 912 (1980); T. Yanagida, Prog.
+     Theor. Phys. 64, 1103 (1980).
+ [2] D. Wyler and L. Wolfenstein, Nucl. Phys. B 218, 205 (1983); R. N. Mohapatra and J. W. F.
+     Valle, Phys. Rev. D 34, 1642 (1986); E. Ma, Phys. Lett. B 191, 287 (1987).
+
+
+
+
+                                           – 14 –
+ [3] R. de Adelhart Toorop, F. Feruglio and C. Hagedorn, Nucl. Phys. B 858, 437 (2012)
+     doi:10.1016/j.nuclphysb.2012.01.017 [arXiv:1112.1340 [hep-ph]].
+ [4] F. Feruglio, doi:10.1142/97898132380530 012 arXiv:1706.08749 [hep-ph].
+ [5] D. Bailin and A. Love, Phys. Rept. 315 (1999), 285-408 doi:10.1016/S0370-1573(98)00126-4
+ [6] T. Kobayashi, K. Tanaka and T. H. Tatsuishi, Phys. Rev. D 98 no.1, 016004 (2018)
+     doi:10.1103/PhysRevD.98.016004 [arXiv:1803.10391 [hep-ph]].
+ [7] H. Okada and Y. Orikasa, arXiv:1907.04716 [hep-ph].
+ [8] X. Du and F. Wang, [arXiv:2012.01397 [hep-ph]].
+ [9] Z. Z. Xing and D. Zhang, JHEP 03, 184 (2019) doi:10.1007/JHEP03(2019)184
+     [arXiv:1901.07912 [hep-ph]].
+[10] T. Kobayashi, N. Omoto, Y. Shimizu, K. Takagi, M. Tanimoto and T. H. Tatsuishi, JHEP
+     1811, 196(2018), doi:10.1007/JHEP11196 (2018) [arXiv:1808.03012 [hep-ph]].
+[11] H. Okada and M. Tanimoto, Phys. Lett. B 791 54(2019), doi:10.1016/j.physletb.2019.02.028
+     [arXiv:1812.09677 [hep-ph]].
+[12] G. J. Ding, S. F. King and X. G. Liu, JHEP 09, 074(2019), doi:10.1007/JHEP09(2019)074
+     [arXiv:1907.11714 [hep-ph]].
+[13] G. J. Ding, S. F. King, X. G. Liu and J. N. Lu, JHEP 12, 030(2019),
+     doi:10.1007/JHEP12(2019)030 [arXiv:1910.03460 [hep-ph]].
+[14] T. Nomura and H. Okada, arXiv:1906.03927 [hep-ph].
+[15] T. Nomura, H. Okada and S. Patra, arXiv:1912.00379 [hep-ph].
+[16] T. Asaka, Y. Heo, T. H. Tatsuishi and T. Yoshida, JHEP 01, 144 (2020)
+     doi:10.1007/JHEP01(2020)144 [arXiv:1909.06520 [hep-ph]].
+[17] M. Abbas, Phys. Rev. D 103, no.5, 056016 (2021) doi:10.1103/PhysRevD.103.056016
+     [arXiv:2002.01929 [hep-ph]].
+[18] H. Okada, Y. Shimizu, M. Tanimoto and T. Yoshida, JHEP 07, 184 (2021)
+     doi:10.1007/JHEP07(2021)184 [arXiv:2105.14292 [hep-ph]].
+[19] Y. Gunji, K. Ishiwata and T. Yoshida, JHEP 11, 002 (2022) doi:10.1007/JHEP11(2022)002
+     [arXiv:2208.10086 [hep-ph]].
+[20] X. K. Du and F. Wang, [arXiv:2209.08796 [hep-ph]].
+[21] H. Okada and M. Tanimoto, Phys. Rev. D 103, no.1, 015005 (2021)
+     doi:10.1103/PhysRevD.103.015005 [arXiv:2009.14242 [hep-ph]].
+[22] F. Feruglio, V. Gherardi, A. Romanino and A. Titov, JHEP 05, 242 (2021)
+     doi:10.1007/JHEP05(2021)242 [arXiv:2101.08718 [hep-ph]].
+[23] P. P. Novichkov, J. T. Penedo and S. T. Petcov, JHEP 04, 206 (2021)
+     doi:10.1007/JHEP04(2021)206 [arXiv:2102.07488 [hep-ph]].
+[24] S. Kikuchi, T. Kobayashi, M. Tanimoto and H. Uchida, Eur. Phys. J. C 83, no.7, 591 (2023)
+     doi:10.1140/epjc/s10052-023-11718-1 [arXiv:2207.04609 [hep-ph]].
+[25] K. Hoshiya, S. Kikuchi, T. Kobayashi and H. Uchida, [arXiv:2209.07249 [hep-ph]].
+
+
+
+
+                                            – 15 –
+[26] J. T. Penedo and S. T. Petcov, Nucl. Phys. B 939 292 (2019)
+     doi:10.1016/j.nuclphysb.2018.12.016 [arXiv:1806.11040 [hep-ph]].
+[27] T. Kobayashi, Y. Shimizu, K. Takagi, M. Tanimoto and T. H. Tatsuishi, arXiv:1907.09141
+     [hep-ph].
+[28] B. Y. Qu, X. G. Liu, P. T. Chen and G. J. Ding, Phys. Rev. D 104, no.7, 076001 (2021)
+     doi:10.1103/PhysRevD.104.076001 [arXiv:2106.11659 [hep-ph]].
+[29] S. F. King and Y. L. Zhou, JHEP 04, 291 (2021) doi:10.1007/JHEP04(2021)291
+     [arXiv:2103.02633 [hep-ph]].
+[30] X. G. Liu, C. Y. Yao and G. J. Ding, Phys. Rev. D 103, no.5, 056013 (2021)
+     doi:10.1103/PhysRevD.103.056013 [arXiv:2006.10722 [hep-ph]].
+[31] H. Okada and Y. Orikasa, [arXiv:1908.08409 [hep-ph]].
+[32] T. Kobayashi, Y. Shimizu, K. Takagi, M. Tanimoto and T. H. Tatsuishi, Phys. Rev. D 100,
+     no.11, 115045 (2019) [erratum: Phys. Rev. D 101, no.3, 039904 (2020)]
+     doi:10.1103/PhysRevD.100.115045 [arXiv:1909.05139 [hep-ph]].
+[33] X. Wang and S. Zhou, JHEP 05, 017 (2020) doi:10.1007/JHEP05(2020)017
+     [arXiv:1910.09473 [hep-ph]].
+[34] P. P. Novichkov, J. T. Penedo, S. T. Petcov and A. V. Titov, JHEP 1904 174 (2019)
+     doi:10.1007/JHEP04(2019)174 [arXiv:1812.02158 [hep-ph]].
+[35] G. J. Ding, S. F. King and X. G. Liu, arXiv:1903.12588 [hep-ph].
+[36] J. C. Criado, F. Feruglio and S. J. D. King, JHEP 02, 001 (2020)
+     doi:10.1007/JHEP02(2020)001 [arXiv:1908.11867 [hep-ph]].
+[37] P. P. Novichkov, S. T. Petcov and M. Tanimoto, Phys. Lett. B 793, 247-258 (2019)
+     doi:10.1016/j.physletb.2019.04.043 [arXiv:1812.11289 [hep-ph]].
+[38] JHEP 1904 005(2019) doi:10.1007/JHEP04(2019)005 [arXiv:1811.04933 [hep-ph]].
+[39] I. de Medeiros Varzielas, S. F. King and Y. L. Zhou, Phys. Rev. D 101, no.5, 055033 (2020)
+     doi:10.1103/PhysRevD.101.055033 [arXiv:1906.02208 [hep-ph]].
+[40] T. Kobayashi and S. Nagamoto, Phys. Rev. D 96, no.9, 096011 (2017)
+     doi:10.1103/PhysRevD.96.096011 [arXiv:1709.09784 [hep-th]].
+[41] R. de Adelhart Toorop, F. Feruglio and C. Hagedorn, Nucl. Phys. B 858, 437-467 (2012)
+     doi:10.1016/j.nuclphysb.2012.01.017 [arXiv:1112.1340 [hep-ph]].
+[42] A. Baur, H. P. Nilles, A. Trautner and P. K. S. Vaudrevange, Phys. Lett. B 795, 7-14 (2019)
+     doi:10.1016/j.physletb.2019.03.066 [arXiv:1901.03251 [hep-th]].
+[43] K. Ishiguro, T. Kobayashi and H. Otsuka, JHEP 01, 020 (2022)
+     doi:10.1007/JHEP01(2022)020 [arXiv:2107.00487 [hep-th]].
+[44] T. Kobayashi and H. Otsuka, Phys. Rev. D 102, no.2, 026004 (2020)
+     doi:10.1103/PhysRevD.102.026004 [arXiv:2004.04518 [hep-th]].
+[45] H. Abe, T. Kobayashi, S. Uemura and J. Yamamoto, Phys. Rev. D 102, no.4, 045005 (2020)
+     doi:10.1103/PhysRevD.102.045005 [arXiv:2003.03512 [hep-th]].
+
+
+
+
+                                             – 16 –
+[46] K. Ishiguro, T. Kobayashi and H. Otsuka, JHEP 03, 161 (2021)
+     doi:10.1007/JHEP03(2021)161 [arXiv:2011.09154 [hep-ph]].
+[47] C. S. Lam, Phys. Rev. D 83, 113002 (2011) doi:10.1103/PhysRevD.83.113002
+     [arXiv:1104.0055 [hep-ph]].
+[48] I. Esteban, M. C. Gonzalez-Garcia, A. Hernandez-Cabezudo, M. Maltoni and T. Schwetz,
+     JHEP 1901, 106 (2019) doi:10.1007/JHEP01(2019)106 [arXiv:1811.05487 [hep-ph]].
+
+
+
+
+                                          – 17 –
+

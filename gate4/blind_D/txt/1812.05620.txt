@@ -1,0 +1,1237 @@
+                                       PHYSICAL REVIEW D 101, 015028 (2020)
+
+
+
+                              SU(5) grand unified theory with A4 modular symmetry
+                               Francisco J. de Anda ,2,* Stephen F. King,1,† and Elena Perdomo1,‡
+               1
+                   School of Physics and Astronomy, University of Southampton, SO17 1BJ Southampton, United Kingdom
+                                2
+                                  Tepatitlán’s Institute for Theoretical Studies, C.P. 47600, Jalisco, México
+
+                                            (Received 1 April 2019; published 30 January 2020)
+
+                  We present the first example of a grand unified theory (GUT) with a modular symmetry interpreted as a
+               family symmetry. The theory is based on supersymmetric SUð5Þ in 6d, where the two extra dimensions are
+               compactified on a T 2 =Z2 orbifold. We have shown that, if there is a finite modular symmetry, then it can
+               only be A4 with an (infinite) discrete choice of moduli, where we focus on τ ¼ ω ¼ ei2π=3 , the unique
+               solution with jτj ¼ 1. The fields on the branes respect a generalized CP and flavor symmetry A4 ⋉ Z2
+               which is isomorphic to S4 which leads to an effective μ − τ reflection symmetry at low energies, implying
+               maximal atmospheric mixing and maximal leptonic CP violation. We construct an explicit model along
+               these lines with two triplet flavons in the bulk, whose vacuum alignments are determined by orbifold
+               boundary conditions, analogous to those used for SUð5Þ breaking with doublet-triplet splitting. There are
+               two right-handed neutrinos on the branes whose Yukawa couplings are determined by modular weights.
+               The charged lepton and down-type quarks have diagonal and hierarchical Yukawa matrices, with quark
+               mixing due to a hierarchical up-quark Yukawa matrix.
+
+               DOI: 10.1103/PhysRevD.101.015028
+
+
+
+                       I. INTRODUCTION                                of the discrete non-Abelian group symmetry such as A4 and
+                                                                      S4 which may be identified as a remnant symmetry of the
+   The flavor puzzle, the question of the origin of the three
+                                                                      extended Poincaré group after orbifolding.
+families of quarks and leptons together with their curious
+                                                                         Some time ago it was suggested that modular symmetry,
+pattern of masses and mixings, remains one of the most
+                                                                      when interpreted as a family symmetry, might help us to
+important unresolved problems of the Standard Model
+                                                                      provide a possible explanation for the neutrino mass
+(SM). Following the discovery of neutrino mass and mixing,
+                                                                      matrices [13,14]. Recently it has been suggested that
+whose origin is fundamentally unknown, there are now
+                                                                      neutrino masses might be modular forms [15], with con-
+almost 30 undetermined parameters in the SM, far too many
+                                                                      straints on the Yukawa couplings. This has led to a revival
+for any complete theory. The lepton sector in particular
+                                                                      of the idea that modular symmetries are symmetries of the
+involves large mixing angles that suggest an explanation in
+                                                                      extra-dimensional spacetime with Yukawa couplings deter-
+terms of discrete non-Abelian family symmetry [1,2].
+                                                                      mined by their modular weights [16]. However to date, no
+Furthermore, such discrete non-Abelian family symmetries
+                                                                      attempt has been made to combine this idea with orbifold
+have been combined with grand unified theories (GUTs) in
+                                                                      GUTs in order to provide a unified framework for quark
+order to provide a complete description of all quark and
+                                                                      and lepton masses and mixings.
+lepton (including neutrino) masses and mixings [3].
+                                                                         In this paper we present the first example in the literature
+   It is well known that orbifold GUTs in extra dimensions
+                                                                      of a GUT with a modular symmetry interpreted as a family
+(ED) can provide an elegant explanation of GUT breaking
+                                                                      symmetry. The theory is based on supersymmetric SUð5Þ
+and Higgs doublet-triplet spitting [4]. Similarly, theories
+                                                                      in 6d, where the two extra dimensions are compactified on
+involving GUTs and flavor symmetries have been formulated
+                                                                      a T 2 =Z2 orbifold, with a twist angle of ω ¼ ei2π=3 . Such
+in ED [5–12]. These EDs can help us to understand the origin
+                                                                      constructions suggest an underlying modular A4 symmetry
+                                                                      with a discrete choice of moduli. This is one of the main
+  *
+      fran@tepaits.mx
+                                                                      differences of the present paper as compared to recent
+  †                                                                   works with modular symmetries which regard the modulus
+      king@soton.ac.uk
+  ‡
+      e.perdomo-mendez@soton.ac.uk                                    τ as a free phenomenological parameter [15,16]. We
+                                                                      construct a detailed model along these lines where the
+Published by the American Physical Society under the terms of         fields on the branes are assumed to respect a flavor and
+the Creative Commons Attribution 4.0 International license.
+Further distribution of this work must maintain attribution to        generalized CP symmetry A4 ⋉ Z2 which leads to an
+the author(s) and the published article’s title, journal citation,    effective μ − τ reflection symmetry at low energies, imply-
+and DOI. Funded by SCOAP3.                                            ing maximal atmospheric mixing and maximal leptonic CP
+
+
+
+2470-0010=2020=101(1)=015028(17)                               015028-1                     Published by the American Physical Society
+DE ANDA, KING, and PERDOMO                                                                      PHYS. REV. D 101, 015028 (2020)
+                                                                                                                               
+violation. The model introduces two triplet flavons in the                    ω1                ω01                a   b         ω1
+bulk, whose vacuum alignments are determined by orbifold                               →                   ¼                           ;
+                                                                              ω2                ω02             c d     ω2
+boundary conditions, analogous to those used for SUð5Þ                                                          
+breaking with doublet-triplet splitting. There are also two                                                a   b
+                                                                                        where                      ∈ SLð2; ZÞ                  ð2Þ
+right-handed neutrinos on the branes whose Yukawa                                                          c   d
+couplings are determined by modular weights. The charged
+lepton and down-type quarks have diagonal and hierarchi-         or equivalently if a; b; c; d ∈ Z and ad − bc ¼ 1. These are
+cal Yukawa matrices, with quark mixing due to a hierar-          called modular transformations and form the modular
+chical up-quark Yukawa matrix.                                   group Γ [15]. Without loss of generality, the lattice vectors
+   The remainder of the paper is organized as follows. In        may be rescaled as
+Sec. II we discuss the orbifold T 2 =Z2 and its symmetries, as                                                                  
+follows. In Sec. II A, we give a review of modular trans-                              ω1              1                     1
+formations while in Sec. II B we describe how the orbifold                                       →                 ¼                  ;        ð3Þ
+                                                                                       ω2                  τ               ω2 =ω1
+T 2 =Z2 is only consistent with modular A4 symmetry and a
+choice of modulus. In Sec. II C, we explicitly show the          such that the torus is equivalent to one whose periods
+orbifold T 2 =Z2 with twist angle ω ¼ ei2π=3 and modular A4      are 1 and τ ¼ ω2 =ω1 and we can restrict τ to the upper half-
+symmetry. In Sec. II D we study the remnant symmetry after       plane H ¼ Imτ > 0. The modular transformations on the
+compactification on the T 2 =Z2 orbifold, while Sec. II E        rescaled basis vectors which leave the lattice invariant are
+connects this remnant symmetry and the modular symmetry.         given by1
+In Sec. II F we discuss the enhanced A4 ⋉ Z2 on the branes.
+                                                                                    
+In Sec. III, we present the field content of the SUð5Þ GUT                 1          1                                      ω02 aτ þ b
+with A4 modular symmetry and a Uð1Þ shaping symmetry,                              →     ;                where τ0 ¼            ¼       :      ð4Þ
+                                                                           τ          τ0                                     ω01 cτ þ d
+including the Yukawa sector and the specific structure for the
+effective alignments that the modular symmetry can gen-
+                                                                 A SLð2; ZÞ transformation on the modulus parameter τ and
+erate, resulting in the low energy form of the SM fermion
+                                                                 its negative are equivalent, as can be seen from Eqs. (2) and
+mass matrices which we show can lead to a very good fit to
+                                                                 (4). Therefore, we can use the infinite discrete group
+the observables. Finally in Sec. IV we present our con-
+                                                                 PSLð2; ZÞ ¼ SLð2; ZÞ=Z2 , generated by
+clusions. In order to make the paper self-contained, some
+necessary background information is included in the
+Appendixes. In Appendix A we show the explicit proof                           S∶ τ → −1=τ                 and T∶ τ → τ þ 1;                   ð5Þ
+that only the A4 modular symmetry is consistent with the
+branes, with specific choices of modulus. We supplement          to describe the transformations that relate equivalent
+the general A4 group theory in Appendix B, the consistency       tori. This is also called the modular group Γ̄ satisfying
+conditions for generalized CP symmetry consistent with A4        Γ̄ ¼ Γ=f1g.2 The generators of the infinite-dimensional
+in Appendix C and the general theory for modular forms in        modular group can also be written as
+Appendix D. Finally we show sample fits of the observed                                                                                
+data in Appendix E.                                                                         0         1                          1    0
+                                                                               S¼                          ;           T¼                  :   ð6Þ
+                                                                                           −1         0                          1    1
+      II. ORBIFOLDING AND SYMMETRIES
+                                                                 They satisfy the presentation
+        A. Review of modular transformations
+   In this subsection we present the general theory of modu-                   Γ̄ ≃ fS; TjS2 ¼ ðSTÞ3 ¼ Ig=f1g;                                ð7Þ
+lar transformations. The structure of the extra-dimensional
+torus is defined by the structure of the lattice by              where S; T ∈ SLð2; ZÞ.
+                                                                   We will be considering the finite-dimensional discrete
+              z ¼ z þ ω1 ;        z ¼ z þ ω2 ;            ð1Þ    subgroups by imposing an additional constraint on T M ,
+                                                                 where M is a positive integer,
+where ω1;2 are the lattice basis vectors. The variable z
+refers to the complex coordinate z ¼ x5 þ ix6 , where x5                  Γ̄M ≃ fS; TjS2 ¼ ðSTÞ3 ¼ T M ¼ Ig=f1g;                              ð8Þ
+and x6 are the two extra-dimension coordinates. The
+torus is then characterized by the complex plane C modulo
+a two-dimensional lattice Λðω1 ;ω2 Þ , where Λðω1 ;ω2 Þ ¼           Where we have relabeled the integers a → d, b → c, c → b,
+                                                                      1
+
+fmω1 þ nω2 ; m; n ∈ Zg, i.e., T 2 ¼ C=Λðω1 ;ω2 Þ . The lattice   d → a to be consistent with conventional notation.
+                                                                   2
+                                                                    The modular group Γ refers to SLð2; ZÞ, while Γ̄ is used for
+is left invariant under a change in lattice basis vectors        PSLð2; ZÞ and takes into account the equivalence of an SLð2; ZÞ
+described by the general transformations                         matrix and its negative.
+
+
+
+                                                           015028-2
+SUð5Þ GRAND UNIFIED THEORY WITH A4 MODULAR …                                           PHYS. REV. D 101, 015028 (2020)
+
+where S; T ∈ SLð2; ZM Þ. These groups, with M ≤ 5, are              This paper’s approach is to focus on the orbifold first and
+isomorphic to the known discrete groups as Γ̄2 ≃S3 , Γ̄3 ≃A4 ,   then derive the modular symmetries, instead of going
+Γ̄4 ≃ S4 , Γ̄5 ≃ A5 .                                            directly into the modular symmetries. We will restrict
+   We now introduce a convenient (if nonunique) repre-           ourselves to the case where jω1 j ¼ jω2 j, which happens
+sentation for the modular transformations consistent with        when p ¼ −1, q ¼ −1. This way we focus on studying the
+the presentation in Eq. (8),                                     effects only of the angle between both vectors. We can,
+                             −2iπ=M                          without loss of generality, choose ω1 ¼ 1. Furthermore, the
+         0 1                    e            0                   modular symmetries require τ to lie in the upper complex
+S¼                ;   T ðMÞ ¼                       ;     ð9Þ
+       −1 0                        1      e2iπ=M                 plane; in this case the only solutions to Eqs. (12) and (13)
+                                                                 are ω2 ¼ ω ¼ ei2π=3 . This uniquely fixes the modulus
+which satisfies the presentation of the Γ̄M group, for any       coming from the orbifold T 2 =Z2 . We emphasize that this
+integer M > 2. This representation will be useful in the         is one of the main differences of the present paper as
+following discussion.                                            compared to recent works with modular symmetries which
+                                                                 regard the modulus τ as a free phenomenological parameter
+   B. Why the orbifold T 2 =Z2 suggests modular A4               [15,16]. In our work, we assume a specific orbifold T 2 =Z2 ,
+           symmetry with modulus τ = ω                           for which we have shown that one consistent choice for a
+   In this subsection we present an argument which shows         surviving modular symmetry is A4 with fixed modulus τ,
+that a particular T 2 =Z2 orbifold (as assumed in this paper)    although we shall not address the problem of moduli
+suggests an underlying modular A4 symmetry with specific         stabilization [17].
+modulus parameters.
+   We begin by defining the orbifold T 2 =Z2 in terms of two              C. The orbifold T 2 =Z2 with ω = ei2π=3
+arbitrary lattice vectors ω1 and ω2 ,                                         and modular A4 symmetry
+                                                                    Following the argument of the previous subsection, we
+          z ¼ z þ ω1 ;    z ¼ z þ ω2 ;     z ¼ −z:       ð10Þ    henceforth focus on the orbifold T 2 =Z2 with particular
+                                                                 twist angle denoted as ω ¼ ei2π=3 , identified as the modulus
+The action of the orbifold in Eq. (10) leaves four invariant
+                                                                 τ associated with a particular finite modular symmetry A4,
+4d branes given by3
+                                                                 where A4 is the only choice consistent with this orbifold.
+                                         
+                        ω ω ω þ ω2                                  This orbifold then corresponds to the identification
+               z̄ ¼ 0; 1 ; 2 ; 1           :           ð11Þ
+                         2 2        2                                       z ¼ z þ 1;         z ¼ z þ ω;   z ¼ −z;       ð14Þ
+After compactification, the symmetries of the branes             where the first two equations are the periodic conditions
+remain unbroken; therefore it is relevant to study any           from the torus T 2 and the third one is the action generated
+possible symmetry among the branes which will affect the         by the orbifolding symmetry Z2. The twist corresponds to
+fields localized on them. Therefore, we want to check if the     ω ¼ ei2π=3 . The orbifold symmetry transformations leave
+modular transformations in Eq. (9) leave an invariant set of     four invariant 4d branes as shown in Fig. 1:
+branes for some value of M. At this stage the modulus
+                                                                                                        
+τ ¼ ω2 =ω1 can apparently take any value. However we                                        1 ω 1þω
+present a proof in Appendix A that only the A4 symmetry is                         z̄ ¼ 0; ; ;             :             ð15Þ
+                                                                                            2 2     2
+consistent, meaning that M ¼ 3, when the basis vectors are
+related by                                                       The transformations
+
+                         ei2π=3 þ 2p þ 2                                   S∶ z → z þ 1=2         or   z → z þ ω=2;
+                ω2 ¼ −                   ω1 :            ð12Þ
+                              2q þ 1                                       T∶ z → ω2 z;
+The p and q are integers satisfying that                                  U∶ z → z       or    z → −z ;                 ð16Þ
+                    ð2p þ 1Þðp þ 1Þ þ q þ 1                      permute the branes and leave invariant the set of four branes
+               r¼                                        ð13Þ
+                            2q þ 1                               in Eq. (15). These transformations satisfy
+is an integer, which has infinitely many discrete solutions.                S2 ¼ T 3 ¼ ðSTÞ3 ¼ 1;
+Furthermore, since the modular forms restrict τ to be in the
+                                                                           U2 ¼ ðSUÞ2 ¼ ðTUÞ2 ¼ ðSTUÞ4 ¼ 1;               ð17Þ
+upper complex plane, then q < 0.
+                                                                 where the first line is the presentation of the group A4 and
+  3
+   The notation for the lattice vectors ω1;2 should not be       both lines complete the presentation of S4 [1]. In Fig. 1 we
+confused with the twist angle ω ¼ ei2π=3 .                       show how these transformations act on the extra-
+
+
+                                                           015028-3
+DE ANDA, KING, and PERDOMO                                                                 PHYS. REV. D 101, 015028 (2020)
+
+
+
+
+           (a)
+                                                                     (b)
+
+
+
+
+           (c)
+                                                                     (d)
+
+
+
+
+                                FIG. 1.   Visualization on the remnant A4 symmetry after orbifolding.
+
+
+dimensional space and how the “remnant A4 symmetry” is               where S; T ð3Þ ∈ SLð2; Z3 Þ, so that the branes are indeed
+realized.                                                            invariant under the discrete modular group Γ̄3 ≃ A4 . As we
+   Fixing M ¼ 3, the set of branes is invariant under the            will see in Sec. II F, this symmetry will be enlarged.
+modular transformations
+                                    2                                          D. Remnant brane symmetry
+               0 1                     ω 0
+          S¼           ;     T ð3Þ ¼            ;   ð18Þ                             for T 2 =Z2 with ω = ei2π=3
+               −1 0                     1 ω
+                                                                        So far we have shown that the choice of orbifold
+on the lattice vectors ð1; ωÞ . These transform the basis
+                                T                                    T 2 =Z2 is consistent with the finite modular symmetry
+vectors as                                                           A4 with a discrete choice of moduli, where we focus on
+                                                           τ ¼ ω ¼ ei2π=3 . Now we will take a step back, forget about
+   1         ω              1        ω2         −1 − ω               modular symmetries for a while, and just consider the
+S       ¼        ; T ð3Þ       ¼            ¼            ;
+   ω         −1            ω       1 þ ω2         −ω                 symmetries of the branes with a twist angle ω ¼ ei2π=3 . We
+                                                                     will discover an S4 symmetry that has apparently nothing to
+                                                             ð19Þ    do with modular symmetry, which we refer to as “remnant
+                                                                     S4 symmetry.” In the next subsection we shall show how
+(noting that 1 þ ω þ ω2 ¼ 0) leaving the lattice invariant as
+                                                                     the subgroup remnant A4 symmetry is related to the
+can be seen from Fig. 2.
+                                                                     previous A4 finite modular symmetry.
+   The matrices S; T ð3Þ fulfill the presentation of the group
+                                                                        In this section, we will find that the branes are invariant
+they generate to be
+                                                                     under an S4 and its subgroup A4 symmetry which can be
+                                                                     identified as a remnant symmetry of the spacetime sym-
+fS; T ð3Þ jS2 ¼ T 3ð3Þ ¼ ðST ð3Þ Þ3 ¼ Ig=f1g ¼ Γ̄3 ≃ A4 ;   ð20Þ
+                                                                     metry after it is broken down to the 4d Poincaré symmetry
+
+
+                                                               015028-4
+SUð5Þ GRAND UNIFIED THEORY WITH A4 MODULAR …                                             PHYS. REV. D 101, 015028 (2020)
+
+
+
+
+       (a)                                                                             (c)
+                                             (b)
+
+
+
+
+                            FIG. 2. Visualization of the lattice invariant transformations, S and T.
+
+
+through orbifold compactification. Here, we assume that           transformation. This way we may identify the remnant
+the spacetime symmetry before compactification is a 6d            A4 symmetry of the branes as a modular symmetry since the
+Poincaré symmetry. The compactification breaks part of           effect on the branes of each type of transformation is
+this symmetry. However, due to the geometry of our                identical; it is just a choice of “picture” (active or passive)
+orbifold with twist angle ω ¼ ei2π=3 , a discrete subgroup        which we choose.
+is left unbroken. This group may be generated by the                 The action of the modular symmetry on the branes
+spacetime transformations (which belong to the extra-             behaves as a “normal” symmetry (i.e., modular forms are
+dimensional part of the 6d Poincaré).                            not relevant) since fields located on the brane do not depend
+   The orbifolding leaves four invariant branes, and this         on the extra-dimensional coordinate. The modular sym-
+specific orbifold structure leaves them related by the group      metry can therefore be imposed as any usual symmetry. In
+S4 . This symmetry, together with 4d Poincaré transforma-        the orbifold T 2 =Z2 , the branes are only consistent with the
+tions, is a subgroup of the extra-dimensional Poincaré           modular group Γ̄3 , as shown in Appendix A. Any theory
+symmetry that survives compactification. This is the              with this orbifold and fields allocated on the branes will
+standard “remnant symmetry” [6,18].                               only be consistent with the modular symmetry Γ̄3. In such a
+   Any field located in the branes will transform under the       setup, the branes see the finite modular symmetry as simply
+4d Poincaré group as usual. Since the branes transform into      equivalent to a remnant symmetry, a subgroup of the extra-
+each other by the remnant symmetries, the fields on the           dimensional Poincaré group.
+brane should also transform under them. The four branes              We can see in Eq. (18) that the S, T transformations (and
+transform under the remnant S4 symmetry and we choose             therefore the Γ̄3 modular transformations) correspond to
+the embedding of the representation 4 → 3 þ 1 so that the         specific passive reflections, rotations and translations. In
+fields in the branes can only transform under those               this way the Γ̄3 must be a subgroup of the 6d Poincaré group.
+irreducible representations [7,11]. The fields in the branes      All modular groups are. However not all modular groups are
+do not depend on z but are permuted into each other by the        consistent with the invariant branes, as we have shown.
+S, T, U transformations.                                             On the other hand, fields in the bulk, which feel the
+                                                                  extra dimensions, will also transform under some repre-
+  E. The connection between remnant A4 symmetry                   sentation of the 6d Poincaré; however in this case they will
+          and finite modular A4 symmetry                          transform under a nonlinear realization of this Γ̄3 sym-
+                                                                  metry, and this is precisely what are referred to as the
+   We have shown that the set of branes is invariant under a      modular forms [15].
+remnant S4 (and its subgroup A4 ) subgroup of the extra-             We conclude that the modular symmetry Γ̄3 acts either as
+dimensional Poincaré symmetry. We shall return to the S4         a linear or nonlinear realization of the remnant symmetry
+symmetry in the next subsection and we now show that the          A4 , depending on whether we are concerned with brane
+remnant A4 symmetry can be identified with the finite             fields or bulk fields.
+modular A4 symmetry discussed earlier. Essentially, if we
+impose a modular symmetry A4 on the whole space, its
+action on the branes is the same action as the remnant                F. Enhanced A4 ⋉ Z2 symmetry of the branes
+spacetime symmetry; i.e., it permutes the branes but leaves          We now recall that, in our setup, the brane fields enjoy a
+invariant the whole set. The modular symmetry acts on             larger S4 symmetry than the remnant A4 symmetry, as
+the basis vectors of the torus while the remnant symmetry is      shown in Sec. II D. However this larger S4 symmetry is not
+a spacetime symmetry and acts on the fixed points;                related to a finite modular symmetry, since the branes can
+therefore from the point of view of the branes, the “remnant      only be invariant under the modular transformations
+A4 symmetry” is an active transformation while the                corresponding to Γ̄3 ≃ A4 , and is not enjoyed by the fields
+finite modular A4 symmetry is an equivalent passive               in the bulk.
+
+
+                                                           015028-5
+DE ANDA, KING, and PERDOMO                                                                    PHYS. REV. D 101, 015028 (2020)
+
+   We note here that S4 ≃ A4 ⋉ Z2 . The symmetry gen-                 The A4 modular symmetry will require the Yukawa
+erated by U from Eq. (16) is a remnant symmetry of the             couplings to be specific modular forms, while the Z2
+orbifolding process, but it cannot be interpreted as a             symmetry will further restrict the possible mass matrix
+modular transformation. We conclude that the remnant               structure so that the theory has strong predictions for
+symmetry of the branes is Γ̄3 ⋉ Z2 ≃ A4 ⋉ Z2 . The Z2              leptons [20]. As we shall see later, the up quarks will lie
+symmetry is generated by C · U where U is the usual matrix         in different A4 singlets with modular weight zero, so that
+representation of the generator from S4 and C stands for           only the subgroup Z3 is a remnant while the Z2 behaves
+complex conjugation of the complex coordinate, which is            trivially. This forces stringent relations for the lepton mass
+equivalent to a change of sign in x6 , i.e., the parity            matrices but not for the quarks.
+transformation of the sixth dimension P6 . The Z2 is not              All the fields in the bulk ψ will transform under the
+a modular symmetry while the A4 is. The product of both            modular transformations
+symmetries is not direct since the generator U does not
+                                                                                       aτ þ b
+commute with all A4 generators and is the corresponding S4                       τ→           ;          ψ → ðcτ þ dÞ−k ρψ;         ð22Þ
+generator.                                                                             cτ þ d
+   After compactification, the remnant Z2 (which is not a
+subset of A4 ) acts on the brane fields generalized CP             where ρ is the usual matrix representation of the corre-
+                                                                   sponding A4 transformation. Each field has a weight −k,
+transformation where the transformations P1 ; …; P5 are
+                                                                   with no constraint in k since the fields are not modular
+trivial while P̃6 ¼ P6 U, where P6 is the trivial parity
+                                                                   forms. The superfields that are located on the brane do not
+transformation, while the U is a family transformation
+                                                                   depend on the extra dimensions and therefore they must
+[19]; thus a field transforms as
+                                                                   have weight zero [15]. We arbitrarily choose a weight for
+                                                                   each of the bulk fields.
+Pi ϕðx1 ; …; xi ; …; x6 Þ ¼ ϕðx1 ; …; −xi ; …; x6 Þ;                  The whole field content is listed in Tables I and II. The
+                          for i ¼ 1; …5;                           fields that do not have weight or parity under the boundary
+                                                                   conditions are located on the branes and feel the symmetry
+P6 ϕðx1 ; …; xi ; …; x6 Þ ¼ Uϕðx1 ; …; xi ; …; −x6 Þ:      ð21Þ    A4 ⋉ Z2 ; see Table I. The transformations of the fields
+
+Under CP the fields transform as shown in Appendix C. As           TABLE I. Fields on the branes, including matter and right-
+stated before, this effective symmetry transformation only         handed neutrino superfields. A working set of charges is
+affects nontrivially the brane fields and the fields in the bulk   fq1 ; q2 ; q3 g ¼ f2; 0; 1g. Note that the 3 representations on the
+are unaffected, transforming under canonical CP and not            brane transform under A4 ⋉ Z2 as shown in Table VI and
+forced to preserve it. Thus in our approach the generalized        Eq. (C4).
+CP is a remnant symmetry in a particular sector of the
+                                                                                                          Representation
+theory, corresponding to the fields on the branes.
+   We have shown that the remnant Z2 symmetry on the               Field               A4 ⋉ Z2               SUð5Þ                 Uð1Þ
+branes behaves as an effective generalized CP transforma-          F                      3                     5̄              q1 þ 2q3
+tion. In Appendix C we check its compatibility with the A4         N cs                   1                     1                  q1
+flavor symmetry and find that it is consistent, as indeed it       N ca                   1                     1                  4q1
+must be.                                                           ξ                      1                     1                −2q1
+
+
+                III. SU(5) GUT WITH A4
+                MODULAR SYMMETRY                                   TABLE II. Fields on the bulk used in constructing the model,
+                                                                   including matter, Higgs and flavon superfields. A working set of
+                        A. The model                               charges is fq1 ; q2 ; q3 g ¼ f2; 0; 1g.
+   In this section we construct a supersymmetric SUð5Þ
+                                                                                         Representation                    Localization
+GUT model on a 6d orbifold T 2 =Z2 with twist ω ¼ ei2π=3 ,
+with an A4 modular symmetry as a flavor symmetry,                  Field A4 SUð5Þ                 Uð1Þ        Weight P0       P1=2 Pω=2
+extended by the Z2 symmetry on the branes. Furthermore             T
+                                                                    1      100    10          q3 þ 4q1           −γ    þ1     1     1
+we impose a global Uð1Þ as a shaping symmetry. We impose           T
+                                                                    2      10     10          q3 þ 2q1           −γ    þ1     1     1
+different boundary conditions at each invariant brane, which       T
+                                                                    3      1      10             q3              −γ    þ1     1     1
+break the original symmetry into the minimal supersym-             H5      1      5               −2q3          −α     þ1     þ1     þ1
+metric standard model (MSSM). The Uð1Þ as a shaping                H5̄     10     5̄               q2          αþγ     þ1     þ1     þ1
+symmetry forbids any higher order terms, while a discrete
+                                                                   ϕ1      3      1       −q2 − q1 − 3q3        −α     þ1     þ1     þ1
+ZN would allow them, the smaller the N, the corrections
+                                                                   ϕ2      3      1           −3q1             α−β     þ1     −1     þ1
+would appear at lower order.
+
+
+                                                             015028-6
+SUð5Þ GRAND UNIFIED THEORY WITH A4 MODULAR …                                           PHYS. REV. D 101, 015028 (2020)
+
+under this symmetry are discussed in Appendix B. The 3                        P0 ¼ I3 × I5 ;
+representations on the brane transform under A4 ⋉ Z2 are
+                                                                            P1=2 ¼ T 1 × diagð−1; −1; −1; 1; 1Þ;
+as shown in Table VI and Eq. (C4).
+   The field F contains the MSSM fields L and dR and is a                   Pω=2 ¼ T 2 × diagð−1; −1; −1; 1; 1Þ;          ð27Þ
+flavor triplet. It is located on the brane. The fields T  i
+contain the MSSM uR , eR , Q; they are three flavor singlets.   where I3 ; T 1;2 ∈ SUð3Þ, while I5 ; diagð−1; −1; −1; 1; 1Þ ∈
+There are two copies of each T with different parities under    SUð5Þ, and explicitly
+the boundary conditions; as we shall see in the next section,         0              1           0           1
+this allows different masses for down quarks and charged                1 0 0                         1 0 0
+leptons. There are only two right-handed neutrinos N ca;s .           B              C           B           C
+                                                                T 1 ¼ @ 0 −1 0 A;          T 2 ¼ @ 0 0 1 A ¼ U; ð28Þ
+The MSSM Higgs fields hu;d are inside the H5;5̄ respec-                 0     0   −1                 0 1 0
+tively. We have two flavons ϕ1;2 that help to give structure
+to the fermion masses. Finally, the field ξ generates the       and the last boundary condition is fixed and defined by the
+hierarchy between the masses à la Froggat-Nielsen [21].        other boundary conditions as Pð1þωÞ=2 ¼ P0 P1=2 P0 Pω=2 P0 ¼
+                                                                T 1 T 2 ×I5 .
+     B. GUT and flavor breaking by orbifolding                     The boundary condition P0 breaks the effective
+                                                                extended N ¼ 2 → N ¼ 1 SUSY. The boundary condi-
+   Since the orbifold has the symmetry transformations of
+                                                                tions P1=2;ω=2 leave their corresponding Z2 symmetry
+Eq. (14), the fields must also comply with them. However
+since we are in a gauge theory, the equations need not be       invariant and together break A4 completely and SUð5Þ →
+fulfilled exactly but only up to a gauge transformation, so     SUð3Þ × SUð2Þ × Uð1Þ.
+any field complies with                                            The fields F; N ca;s ; ξ lie on the brane and are unaffected
+                                                                by the boundary conditions. The fields T  are A4 singlets
+               ϕðx; zÞ ¼ G ϕðx; −zÞ;                            and do not feel the A4 breaking conditions. They have
+                                                                different parities and feel the SUð5Þ breaking condition.
+               ϕðx; zÞ ¼ G5 ϕðx; z þ 1Þ;                        The fields T þ contain the light MSSM uR , eR fields, while
+               ϕðx; zÞ ¼ G6 ϕðx; z þ ωÞ;                ð23Þ    T − contains the light field Q. This allows for independent
+                                                                masses for charged leptons and down quarks since they
+where the G’s are gauge transformations that must fulfill       come from different fields. The Higgs fields feel the SUð5Þ
+                                                                breaking condition leaving only the light doublets, solving
+G2 ¼ 1;       G5 G6 ¼ G6 G5 ;        GG5;6 G ¼ G−1
+                                                5;6 ;   ð24Þ    the doublet triplet splitting problem [7] (for a recent
+                                                                discussion see e.g., [11]).
+where the first equation comes from the fact that it belongs       The flavons ϕ1;2 feel the A4 breaking conditions. They
+to the parity operator, the second is due to the fact of the    have different parities under the conditions and this fixes
+commutativity of the translations and the third one denotes     their alignments to be
+the relation between parity and translations.
+                                                                                       0 1                      0 1
+   Since the branes z̄i are invariant under the orbifold                                  1                       0
+symmetry transformations of Eq. (14), they act as bounda-                              B C                      B C
+                                                                            hϕ1 i ¼ v1 @ 0 A;        hϕ2 i ¼ v2 @ 1 A:     ð29Þ
+ries which, due to the G’s gauge transformations, impose
+the boundary conditions                                                                 0                       1
+
+             ϕðx; z þ z̄i Þ ¼ Pz̄i ϕðx; −z þ z̄i Þ;     ð25Þ    We may remark that these flavon vacuum expectation value
+                                                                (VEV) alignments do not break the Z2 symmetry generated
+which correspond to a reflection at each of the branes.         by U, even though they are in the bulk.
+These boundary conditions are related to the gauge trans-          We see that the orbifolding breaks the symmetry
+formations as                                                   SUð5Þ × A4 ⋉ Z2 → SUð3Þ × SUð2Þ × Uð1Þ × Z2 while
+                                                                solving the doublet triplet splitting, separating charged
+            P0 ¼ G;         P1=2 ¼ G5 G;                        lepton and down-quark masses and completely aligning
+          Pω=2 ¼ G6 G;         Pð1þωÞ=2 ¼ G5 G6 G:      ð26Þ    flavon VEVs.
+                                                                   We do not show an explicit driving mechanism for
+For simplicity, we choose all G’s to commute, meaning that      the VEVs v1;2;ξ . We assume that they are driven radia-
+G5;6 ¼ G−15;6 , and therefore all boundary conditions become
+                                                                tively [22].
+matrices of order 2. The boundary conditions imply an
+invariance at each brane under some A4 × SUð5Þ trans-                               C. Yukawa structure
+formation, and they are chosen to break the symmetry in a         In 6d, the superpotential has dimension 5 while each
+particular way as follows:                                      superfield has dimension 2. A 6d interacting superpotential
+
+
+                                                          015028-7
+DE ANDA, KING, and PERDOMO                                                                     PHYS. REV. D 101, 015028 (2020)
+
+is inherently nonrenormalizable. We work with the effec-                 are modular forms with a positive even weight [24]. They
+tive 4d superpotential, which happens after compactifica-                involve the Dedekind η function and its exact form can be
+tion. We assume the compactification scale is close to the               found in Appendix D.
+original cutoff scale. We use Λ to denote both the                          The modular forms are functions of the lattice basis
+compactification scale and the GUT scale, which is taken                 vector parameter τ from Eq. (3). Usually this parameter is
+to be the cutoff of the effective theory. Assuming this makes            chosen to give a good fit to the flavor parameters. In our
+the Kaluza-Klein modes to be at the GUT scale so that they               case, the specific orbifold of our model is set to fix
+do not spoil standard gauge coupling unification or any of
+the current precision tests.                                                                    τ ¼ ω ¼ e2iπ=3 ;                    ð32Þ
+   With the fields in Tables I and II, we can write the
+effective 4d Yukawa terms                                                and the modular form structure is fixed up to a real constant
+                                                                         due to the extra condition coming from the generalized CP
+                            ξ3 c c                                       symmetry.
+W Y ¼ yNs ξN cs N cs þ yNa ξ    NaNa                                        The modular form yνs must be a triplet under A4 to
+                            Λ3
+               ξ                 ϕξ                                      construct an invariant singlet with the triplet field F.
+        þ yνs FH5 N cs þ yνa 22 FH5 N ca                                 Furthermore, it has weight α to compensate the overall
+               Λ                  Λ
+                                                           2             weight of the corresponding term. We show the effective
+               ϕ                e ϕ1 ξ              e ϕ1 ξ
+        þ ye3 1 FH5̄ T þ 3  þ y 2      FH   T
+                                          5̄ 2
+                                              þ
+                                                þ y 1        FH 5̄ T þ
+                                                                     1
+                                                                         triplet alignments it can have in Table III for different
+               Λ                   Λ2                  Λ3                weights α. The possibilities are very limited since many
+                                                          2
+               ϕ                  ϕξ                  ϕξ                 modular forms vanish when τ ¼ ω, as shown in
+        þ yd3 1 FH 5̄ T −3 þ yd2 12 FH5̄ T −2 þ yd1 1 3 FH5̄ T −1
+               Λ                   Λ                   Λ                 Appendix D. Larger weight modular forms repeat the same
+                         ξ 6−i−j                                         structure so that this table is exhaustive, as discussed in
+        þ yuij H5 T þ  −
+                    i Tj          ;                            ð30Þ      Appendix D.
+                         Λ6−i−j
+                                                                            The modular form yνa must have weight β. It multiplies
+where i, j ¼ 1, 2, 3. Due to the stringent Uð1Þ shaping                  the flavon ϕ2 , so that they must be contracted into
+symmetry, there are no higher order terms. The field ξ has a             a triplet ðyνa hϕ2 iÞ3 which will generate the effective align-
+VEV and generates hierarchies between families à la                     ment. In the case of yνa being a singlet under A4, the
+Froggat-Nielsen [21].                                                    effective alignment is simply given the flavon VEV hϕ2 i in
+   The first line in Eq. (30) gives the two right-handed (RH)            Eq. (29), which was fixed by the orbifold boundary
+neutrino Majorana masses without any mixing. The fields                  conditions. When yνa is a triplet under A4, it must be
+in both terms have zero weight so the modular symmetry                   contracted with ϕ2 as shown in Appendix B, 3 × 3 →
+does not add anything new. The second line generates Dirac               1 þ 10 þ 100 þ 3a þ 3s . This gives different possible prod-
+neutrino masses. They have nontrivial weights and their                  ucts for the effective triplet. The actual effective alignment
+structure will be discussed in Sec. III D. The third line gives          is an arbitrary linear combination of all possibilities and can
+masses to charged leptons. They are all weight zero                      be found in Table IV. For β ¼ 0 the only modular form is a
+automatically and the mass matrix is diagonal. The fourth                singlet, so the only triplet that can be built is hϕ2 i. For
+                                                                                                                        ð2Þ
+line generates a diagonal down-quark mass matrix. Since it               β ¼ 2, the only modular form is the triplet Y 3 shown in the
+involves a different field (T − instead of T þ ) the coupling            Appendix D. The effective triplet is the linear combination
+constants are independent. Finally the fifth line gives
+masses to the up quarks. It is a general nonsymmetric
+                                                                         TABLE III. The effective alignments of the modular form yνs as
+mass matrix with complex entries. Since the fields in these
+                                                                         a triplet, depending on its weight α. The parameter y is an
+terms have a nontrivial weight but the T  are singlets, the             arbitrary real constant to comply with the extended symmetry
+modular symmetry does not change the matrix structure.                   A4 ⋉ Z2 .
+We remark that the top-quark mass term is renormalizable.
+   At the GUT level, the μ term is forbidden, so it should be            α                                                     ðyνs Þ3
+generated by another mechanism at a much smaller                         0                                                      0
+                                                                                                                                   !
+scale [23].                                                              2                                                      2
+                                                                                                                            y 2ω
+                                                                                                                               −ω2
+      D. Effective alignments from modular forms                                                                                   !
+                                                                         4                                                      2
+  In Eq. (30) we have a few terms involving nontrivial                                                                       y −ω
+weights under the modular symmetry. This implies that the                                                                      2ω2
+                                                                                                                                   !
+couplings                                                                6                                                     −1
+                                                                                                                            y 2ω
+                          yνs ;   yνa ;   yuij                  ð31Þ                                                           2ω2
+
+
+
+
+                                                                   015028-8
+SUð5Þ GRAND UNIFIED THEORY WITH A4 MODULAR …                                                  PHYS. REV. D 101, 015028 (2020)
+
+TABLE IV. The effective alignments of the modular form yνa               is easy to check that the transformation in Eq. (33) leaves
+contracted with hϕ2 i into a triplet, depending on its weight β. The     the VEV invariant when real and therefore the charged
+parameters yi are dimensionless constants constrained by the             lepton and down-quark mass terms when the parameters ydi
+A4 ⋉ Z2 symmetry.                                                        and yei involved are real.
+β                              ðyνa hϕ2 iÞ3 =v2                             Finally, the modular form yuij must have weight α þ 2γ to
+                                     0 1                                 build an invariant. All the fields in the corresponding terms
+0                                       0
+                                     B C                                 are singlets, so these modular forms must be singlets also
+                                 y1 @ 1 A                                and will not change the structure. Depending on i, j, the
+                                        1                                modular form yuij must be a different type of singlet. The
+                           2        !                     !
+2                         ω − 2ω               −ω2 − 2ω                  weight α þ 2γ has to be large enough so that the space
+                     y1 −2ω2 − 2 þ y2             −2                     contains the three types of singlets. This modular form does
+                          4ω − 2                   2                     not add anything to the structure of the up-quark matrix but
+                        !                    !                !
+4                     1        −2ω2 þ ω               2ω2 þ ω            allows us to build the A4 invariants for all T i T j combina-
+                y1 ω 0 þ y2 4ω − 2   2         þ y3      −2
+                      1
+                                                                         tions. The smallest weight that allows modular forms of all
+                                −2ω − 2                   2
+                        !                !                   !           three types of singlets is 20, as discussed in Appendix D.
+6                    0             2                2ω2 − 2ω
+                                  2
+                 y1 1 þ y2 4ω þ 1 þ y3                  1                These modular forms yuij are in general complex.
+                     1         4ω þ 1                  −1                   The case β ¼ 0 does not have enough freedom to fit the
+                                                                         neutrino data. We conclude that the smallest phenomeno-
+                                                                         logically viable choice for weights is
+of the symmetric and antisymmetric product of the modular
+                                      ð2Þ                                                  α ¼ β ¼ 6;                γ ¼ 7:                 ð34Þ
+form with the flavon VEV, hϕ2 i × Y 3 → 3a þ 3s . For
+                                                            ð4Þ    ð6Þ
+β ¼ 4, 6 the modular form can be the singlet Y 10 ; Y 1
+                                                      ð4Þ    ð6Þ                         E. Mass matrix structure
+respectively and the corresponding triplets Y 3 ; Y 3;2 , so
+                                                                            We are now able to express the mass matrices following
+that the actual alignment comes from the linear combina-
+                                                                         Eq. (30) and the effective alignments given in Sec. III D.
+tion of hϕ2 i × Y 1;10 → 3 and hϕ2 i × Y 3 → 3a þ 3s .
+                                                                         First, we define the dimensionless parameters
+   By choosing the weights α, β, the structure of the
+neutrino mass matrix is completely defined. In principle,
+                                                                                       hξi=Λ ¼ ξ̃       and vi =Λ ¼ ṽi ;                   ð35Þ
+the y in Table III and y1 , y2 , y3 in Table IV correspond to
+general complex numbers; however as we will see below
+                                                                         where Λ is the original cutoff scale. The down-quark and
+they are constrained to comply with the nontrivial CP
+                                                                         charged lepton mass matrices are diagonal:
+symmetry of the model.
+   We have obtained all the possible A4 invariant modular                                   0 d 2                            1
+                                                                                              y1 ξ̃           0        0
+forms. However we have to comply with the extended                                          B                            C
+symmetry A4 ⋉ Z2. The U generator only transforms                                    M ¼ vd @ 0
+                                                                                      d
+                                                                                                            yd2 ξ̃     0 Aṽ1 ;
+nontrivially the triplet field F which is contracted to a                                      0              0        yd3
+triplet modular form. A U transformation of the field F can                                 0 e 2                            1
+be reabsorbed by transforming the modular form by                                             y1 ξ̃          0         0
+                                                                                            B                            C
+                         0             1                                             M ¼ vd @ 0
+                                                                                      e
+                                                                                                            ye2 ξ̃     0 Aṽ1 ;             ð36Þ
+                            1 0 0
+                         B             C                                                            0        0         ye3
+                        C@ 0 0 1 A                       ð33Þ
+                            0 1 0                                        while the up-quark mass matrix can be written as
+                                                                                            0 u 4                                       1
+where the C stands for complex conjugation. Invariant                                         y11 ξ̃        yu12 ξ̃3         yu13 ξ̃2
+terms under the full symmetry must involve modular forms                                    B u 3                                   C
+                                                                                    Mu ¼ vu @ y21 ξ̃        yu22 ξ̃2         y23 ξ̃ A;      ð37Þ
+that are also invariant under the Z2 transformation. From
+Table III, the only invariant case is when α ¼ 6 with a real                                     yu31 ξ̃2    yu32 ξ̃          yu33
+y. From Table IV, the only invariant cases happen when
+β ¼ 0 with real y1 or β ¼ 6 with y1;2 real and y3 imaginary.             where the parameters ydi and yei are real due to the enhanced
+   The triplet field F is not only taking part in the Dirac              symmetry on the branes A4 ⋉ Z2 while yuij are in general
+neutrino mass terms but also in the down-quark and                       complex.
+charged lepton mass terms; therefore they also must be                      The down-quark and charged lepton mass matrices in
+invariant under the enhanced symmetry A4 ⋉ Z2. In this                   Eq. (36) are diagonal so the fit to the observed masses is
+case, the field F is contracted with the flavon field ϕ1 and it          straightforward. The hierarchy between the masses of the
+
+
+                                                                   015028-9
+DE ANDA, KING, and PERDOMO                                                                   PHYS. REV. D 101, 015028 (2020)
+
+different families is understood through the powers of ξ̃ and       The neutrino mass matrix looks like
+can be achieved assuming the dimensionless couplings to                       2 2                2 2
+be of order Oð1Þ. All the contributions to quark mixing                        vu ξ̃               vu ṽ2
+                                                                       mν ¼            α ðα
+                                                                                        6 6 Þ T þ            β ðβ ÞT ;           ð43Þ
+come from the up sector. The complex parameters in the                         hξi yNs             hξi ξ̃yNa 6 6
+up-type mass matrix [see Eq. (37)] fix the up, charm and
+top quark masses as well as the observed Cabibbo-                   where α6 and β6 are the alignments defined in Eq. (39). The
+Kobayashi-Maskawa (CKM) mixing angles. We can obtain                effective parameters at low energy are fy; y1 ; y2 ; y3 g,
+a perfect fit for weight γ ¼ 7. Different values of ṽ1 , ṽ2 and   previously defined in Tables III and IV. The Z2 symmetry
+                                                                    fixes the parameters fy; y1 ; y2 g to be real while y3 is purely
+ξ̃ can fit the observed masses using different dimensionless
+                                                                    imaginary.
+couplings still of order Oð1Þ. We show an example in
+                                                                       Finally we remark that this structure, with the expected
+Appendix E.
+                                                                    hierarchy between the RH neutrinos, can give the correct
+    The form of the Dirac neutrino mass matrix depends on
+                                                                    baryon asymmetry of the Universe (BAU) through lepto-
+the weights α and β. All the possible alignments are given
+                                                                    genesis naturally. Leptogenesis is achieved through the CP
+in Tables III and IV. The Z2 symmetry restricts ourselves to
+                                                                    violation in the neutrino Dirac mass matrix. The correct
+the case α ¼ 6 and β ¼ 0 or β ¼ 6. In the case of β ¼ 0, we
+                                                                    order of the BAU happens when the RH neutrino masses
+only have two free parameters fy; y1 g and we cannot find a
+                                                                    are M 1 ∼ 1010 GeV and M2 ∼ 1013 GeV [26]. In this
+good fit with the solar and the reactor angle being too small.
+                                                                    model, these are the natural expected masses as we can
+Therefore, the only phenomenologically viable case is for
+                                                                    see from Eq. (41) and the sample fit in Appendix E. The
+α ¼ β ¼ 6 and we restrict ourselves to this case in the
+                                                                    contributions from the entries of the neutrino Dirac mass
+following.
+                                                                    matrix and the expected BAU will fix the precise value of
+    As shown in Appendix B, we have to take into account
+                                                                    M1 . We conclude that the CP violation in the neutrino
+the Clebsch-Gordan coefficients when contracting the
+                                                                    sector and the RH neutrino mass hierarchy of the model
+modular form ðyνs FÞ1 and ðyνa hϕ2 iFÞ1 into singlets, i.e.,
+                                                                    assures us that the BAU can be generated naturally [11].
+3 × 3 → 1, given by
+
+                ðφψÞ1 ¼ φ1 ψ 1 þ φ2 ψ 3 þ φ3 ψ 2 ;          ð38Þ                    F. μ − τ reflection symmetry
+                                                                       The neutrino mass matrix in Eq. (43) is μ − τ reflection
+after which the effective alignments for α ¼ 6 and β ¼ 6            symmetric (μτ-R symmetric). This corresponds to the
+look like                                                           interchange symmetry between the muon neutrino νμ and
+       0        1          0                            1           the tau neutrino ντ combined with CP symmetry, namely
+           −1                   2y2 þ y3 ð2ω2 − 2ωÞ
+      B     C              B                       C                            νe → νe ;      νμ → ντ ;      ντ → νμ ;       ð44Þ
+α6 ¼ y@ 2ω2 A;        β6 ¼ @ y1 þ y2 ð4ω þ 1Þ − y3 A;       ð39Þ
+           2ω                  y1 þ y2 ð4ω2 þ 1Þ þ y3               where the star superscript denotes the charge conjugation of
+                                                                    the neutrino field. This can easily be seen from the align-
+respectively. The Dirac neutrino mass matrix is then                ments in Eq. (39) which construct the neutrino mass matrix
+given by                                                            in Eq. (43). Since the parameters fy; y1 ; y2 g are real while y3
+                                                                    is purely imaginary, the transformation in Eq. (44) leaves the
+           0                                           1
+                ð2y2 þ y3 ð2ω2 − 2ωÞÞṽ2         −y                 alignments invariant and accordingly the neutrino mass
+         B                                          C               matrix. For a review of μτ symmetry see e.g., [27] and
+MνD ¼ vu @ ðy1 þ y2 ð4ω þ 1Þ − y3 Þṽ2        2ω2 y Aξ̃:    ð40Þ
+                                                                    references therein; also see the recent discussion [28].
+                           2
+               ðy1 þ y2 ð4ω þ 1Þ þ y3 Þṽ2       2ωy                   It is known that having a neutrino mass matrix μτ-R
+                                                                    symmetric in the flavor basis (which is our case) is equivalent
+The RH neutrino Majorana mass matrix is diagonal:                   to μ − τ universal (μτ-U) mixing in the Pontecorvo-Maki-
+                             N 3                                  Nakagawa-Sakata (PMNS) matrix; see Ref. [29]. The
+                             ya ξ̃       0                          consequence of having μ − τ symmetry is that it leads to
+                    MR ¼ hξi                 ;              ð41Þ
+                               0        ysN                         having a nonzero reactor angle, θ13 , together with a maximal
+                                                                    atmospheric mixing angle and maximal Dirac CP phase:
+with hierarchical RH neutrino masses given by the different
+powers of the field ξ. Furthermore, we have very heavy RH                     θ13 ≠ 0;        θ23 ¼ 45°;       δl ¼ 90°:        ð45Þ
+neutrino Majorana masses such that the left-handed neu-             We remark that this is a prediction of the model, due to
+trinos get a very small Majorana mass through type I                having A4 ⋉ Z2 symmetry on the branes.
+seesaw [25]:                                                           The parameters fy; y1 ; y2 ; y3 g in the neutrino mass matrix
+                                                                    (43) will fit the rest of the PMNS observables, namely
+                     mνL ¼ MD   −1
+                            ν M R ðM ν Þ :
+                                     D T
+                                                            ð42Þ    fθl12 ; θl13 ; Δm221 ; Δm231 g, together with the prediction of the
+
+
+                                                              015028-10
+SUð5Þ GRAND UNIFIED THEORY WITH A4 MODULAR …                                              PHYS. REV. D 101, 015028 (2020)
+
+TABLE V. Two examples with the four input parameters                 to χ 2 ∼ 6800. Therefore, the model predicts normal mass
+y; y1 ; y2 and y3 that enter into the neutrino mass matrix in        ordering together with maximal atmospheric mixing and
+Eq. (43), giving the correct PMNS observables.                       CP violation and a massless neutrino m1 ¼ 0 since we are
+                              Fit 1                                  only adding two RH neutrinos.
+Parameter                                                  Value
+                                                                                       IV. CONCLUSIONS
+y                                                          −1.28
+y1                                                          0.66        In this paper we have presented the first example in the
+y2                                                         −1.05     literature of a GUTwith a modular symmetry interpreted as a
+y3                                                         i 1.07    family symmetry. The theory is based on supersymmetric
+yNs                                                           1      SUð5Þ in 6d, where the two extra dimensions are compacti-
+yNa                                                           1      fied on a T 2 =Z2 orbifold. We have shown that, if there
+jξ̃j                                                         0.1     is a finite modular symmetry, then it can only be A4 .
+jṽ2 j                                                      0.01     Furthermore, if we restrict ourselves to the case in which
+                                                                     jω1 j ¼ jω2 j, the only possible value of the modulus param-
+                              Fit 2                                  eter is τ ¼ ω ¼ ei2π=3 . We emphasize that this is one of the
+Parameter                                                  Value     essential distinctions of the present model in contrast to
+                                                                     recent works with modular symmetries, which regard the
+y                                                          −1.00
+                                                                     modulus τ as a free phenomenological parameter [15,16]. In
+y1                                                         −1.00
+y2                                                         −0.08
+                                                                     the present paper, we assume a specific orbifold structure
+y3                                                         i 0.08    which fixes the modulus to a discrete choice of moduli,
+                                                                     where we focus on the case τ ¼ ω ¼ ei2π=3 , although we do
+yNs                                                           1
+                                                                     not address the problem of moduli stabilization.
+yNa                                                           1
+                                                                        We have shown that it is possible to construct a
+jξ̃j                                                         0.2
+jṽ2 j                                                      0.04     consistent model along these lines, which successfully
+                                                                     combines an SUð5Þ GUT group with the A4 modular
+                                                                     symmetry and a Uð1Þ shaping symmetry. In this model the
+μ − τ symmetry, θ23 ¼ 45° and δl ¼ −90°. The contribution            F fields on the branes are assumed to respect an enhanced
+to a χ 2 test function comes only from these predictions and         symmetry A4 ⋉ Z2 which leads to an effective μ − τ
+we use the recent global fit values of neutrino data from            reflection symmetry at low energies, which predicts the
+NuFit4.0 [30]. The best fit points together with the 1σ ranges       maximal atmospheric angle and maximal CP phase. In
+are θ23 =∘ ¼ 49.6þ1.0         l ∘        þ40
+                    −1.2 and δ = ¼ 215−29 for normal mass
+                                                                     addition there are two right-handed neutrinos on the branes
+ordering and without the Super-Kamiokande atmospheric                whose Yukawa couplings are determined by modular
+neutrino data analysis. However, the distributions of these          weights, leading to specific alignments which fix the
+two observables are far from Gaussian and the predictions of         Dirac mass matrix. The model also introduces two triplet
+having maximal atmospheric mixing angle θ23 ¼ 45° and                flavons in the bulk, whose vacuum alignments are deter-
+maximal CP violation δl ¼ −90° still lie inside the 3σð4σÞ           mined by orbifold boundary conditions, analogous to those
+region with a χ 2 ¼ 5.48 (6.81) without (with) Super-                responsible for Higgs doublet-triplet splitting. The charged
+Kamiokande. Appendix E explains how a numerical fit                  lepton and down-type quarks have diagonal and hierarchi-
+can be performed and Table V shows two numerical fits,               cal Yukawa matrices, with quark mixing due to a hierar-
+although this is only an example as we can find a good fit for       chical up-quark Yukawa matrix.
+a large range of parameters y; y1 ; y2 and y3 .4 This is because        The resulting model, summarized in Tables I and II,
+the predictions of the model θ23 ¼ 45° and δl ¼ −90° are             provides an economical and successful description of quark
+due to the μτ-R symmetry and the four free parameters are            and lepton (including neutrino) masses and mixing angles
+used to fit the rest of the observables in the PMNS matrix.          and CP phases. Indeed the quarks can be fit perfectly,
+   The best fit from NuFit4.0 is for normal mass                     consistently with SUð5Þ, using only Oð1Þ parameters. In
+ordering with inverted ordering being disfavored with a              addition we obtain a very good fit for the lepton observ-
+Δχ 2 ¼ 4.7 ð9.3Þ without (with) the Super-Kamiokande                 ables with χ 2 ≈ 5 ð7Þ without (with) Super-Kamiokande
+atmospheric neutrino data analysis. We tried a fit to                data, using four Oð1Þ parameters which determine the
+inverted mass ordering and the χ 2 test function goes up             entire lepton mixing matrix U PMNS and the light neutrino
+                                                                     masses (eight observables), which implies that the theory is
+                                                                     quite predictive. The main predictions of the model are a
+    Although the model only allows the weights α ¼ 0 and β ¼ 0,
+     4
+                                                                     normal neutrino mass hierarchy with a massless neutrino,
+6, we tried a numerical fit with all possible combinations of
+weights with the alignments in Tables III and IV, and the only one   and the μ − τ reflection symmetry predictions θl23 ¼ 45°
+that worked is the μτ-R symmetric for α ¼ β ¼ 6.                     and CP phase δl ¼ −90°, which will be tested soon.
+
+
+                                                               015028-11
+DE ANDA, KING, and PERDOMO                                                              PHYS. REV. D 101, 015028 (2020)
+
+                  ACKNOWLEDGMENTS                              where p, q are general integer numbers and represent the
+                                                               general orbifold transformations. This relates the basis
+   We thank Patrick Vaudrevange for useful discussions.
+                                                               vectors ω1 and ω2 as
+S. F. K.  acknowledges      the    STFC      Consolidated
+Grant No. ST/L000296/1 and the European Union’s
+                                                                                           e−i2π=M − 2p − 1
+Horizon 2020 Research and InvisiblesPlus RISE Grant                                 ω2 ¼                    ω1 ;      ðA5Þ
+No. 690575. E. P. acknowledges the European Union’s                                             2q þ 1
+Horizon 2020 Research. S. F. K. and E. P. acknowledge the
+                                                               and we may rewrite the transformed branes from Eq. (A3)
+Innovation program under Marie Skłodowska-Curie grant
+                                                               in terms of ω1 :
+agreement Elusives ITN Grant No. 674896.
+                                                                               −i2π=M
+                                                                                   e      1 1 − ð2p þ 1Þe2iπ=M
+                                                                     z̄0T ¼     0;       ; þ                   ;
+                                                                                     2    2       4q þ 2
+    APPENDIX A: UNIQUENESS OF A4 AS A                                                                      
+   MODULAR SYMMETRY FOR THE BRANES                                            e−i2π=M 1 1 − ð2p þ 1Þe2iπ=M
+                                                                                     þ þ                     ω1 :     ðA6Þ
+   In this Appendix, we show that the set of branes in                           2     2       4q þ 2
+Eq. (11) is invariant under the modular transformations Γ̄3
+                                                               We now make the Ansatz that the third brane corresponds to
+for an infinite set of discrete values of the modulus
+                                                               the third original brane ω2 =2 (and automatically the fourth
+parameter τ.
+                                                               corresponds to the original second one), so that it must
+   First, we apply the finite modular transformations in
+                                                               satisfy
+Eq. (9) on the lattice vectors
+                                                                 1 − ð2p þ 1Þe2iπ=M                 e−i2π=M − 2p − 1
+                   ω1   ω2                                     1þ                       ¼ 2r þ ð2s þ 1Þ                  ;
+                S     ¼        ;                                           2q þ 1                            2q þ 1
+                   ω2   −ω1
+                                                                                                                  ðA7Þ
+                   ω1     e−2iπ=M ω1
+            T ðMÞ     ¼                 :             ðA1Þ
+                   ω2   ω1 þ e2iπ=M ω2                         where r, s are general integer numbers which represent the
+                                                               general orbifold transformations. After some simple manip-
+  Therefore, the S-transformed branes become                   ulations this can be written as
+
+                                                             ð2s þ 1Þe−2iπ=M þ ð2p þ 1Þe2iπ=M
+                0     ω2 −ω1 ω2 − ω1
+              z̄S ¼ 0; ;    ;          :              ðA2Þ           ¼ ð1 − 2rÞð2q þ 1Þ þ ð2p þ 1Þð2s þ 1Þ þ 1:       ðA8Þ
+                      2   2     2
+
+Using the orbifold transformations from Eq. (10), we can       The left-hand part is complex while the right-hand side is
+add ω1 to the second and fourth branes, and obtain the         real. To cancel the imaginary part we must have
+original set in Eq. (11). Therefore the brane set is always
+invariant under the S transformation, for any value of ω1                                      s ¼ p;                 ðA9Þ
+and ω2 .
+   On the other hand, the T-transformed branes are             so that
+
+                                                              2ð2p þ 1Þ cosð2π=MÞ
+                       e−2iπ=M ω1 ω1 þ e2iπ=M ω2
+         z̄0T ¼       0;          ;               ;                  ¼ ð1 − 2rÞð2q þ 1Þ þ ð2p þ 1Þð2p þ 1Þ þ 1;      ðA10Þ
+                            2           2
+                                              
+                  e−2iπ=M ω1 þ ω1 þ e2iπ=M ω2                  where, since the right-hand side is an integer, the left-hand
+                                                :     ðA3Þ
+                                2                              side must also be which forces
+
+   If the set is to be invariant, up to permutations of the                                  M ¼ 3; 6;               ðA11Þ
+branes, the second term in Eq. (A3) must correspond to one
+of the original branes.                                        and the equation becomes
+   Let us make the Ansatz that the second brane from
+Eq. (A3) corresponds to the fourth original brane              mð2p þ 1Þ ¼ ð1 − 2rÞð2q þ 1Þ þ ð2p þ 1Þð2p þ 1Þ þ 1;
+ðω1 þ ω2 Þ=2 up to orbifold transformations, so that it must                     where m ¼ ð−1ÞM ;                   ðA12Þ
+satisfy
+                                                               which is a Diophantine equation to be solved for r. We have
+         e−i2π=M ω1 ¼ ð2p þ 1Þω1 þ ð2q þ 1Þω2 ;       ðA4Þ     made two Ansätze to obtain this equation. This is the only
+
+
+                                                         015028-12
+SUð5Þ GRAND UNIFIED THEORY WITH A4 MODULAR …                                               PHYS. REV. D 101, 015028 (2020)
+
+solution since making any other Ansatz would obtain an             TABLE VII.     Decomposition of the product of two triplets φ; ψ.
+equation without solutions (the equation would be an odd
+number equal to zero). These are straightforward calcu-                                                   Component decomposition
+lations, which are done in the same way as this one and            ðφψÞ1                                     φ1 ψ 1 þ φ2 ψ 3 þ φ3 ψ 2
+seem repetitive to show.                                           ðφψÞ10                                    φ3 ψ 3 þ φ1 ψ 2 þ φ2 ψ 1
+   The invariance condition on the branes fixes them to be:        ðφψÞ100                                   φ2 ψ 2 þ φ3 ψ 1 þ φ1 ψ 3
+                                                                                                                                        !
+                                                                   ðφψÞ3s                                     2φ1 ψ 1 − φ2 ψ 3 − φ3 ψ 2
+                                                                                                         pﬃﬃ
+                                                                                                         1
+                                                                                                              2φ3 ψ 3 − φ1 ψ 2 − φ2 ψ 1
+               −ei2π=3 − 2p − 1 þ ðm − 1Þ=2                                                               3
+      ω2 ¼                                  ω1 ;          ðA13Þ                                               2φ2 ψ 2 − φ3 ψ 1 − φ1 ψ 3
+                          2q þ 1                                                                                                   !
+                                                                   ðφψÞ3a                                         φ 2 ψ 3 − φ3 ψ 2
+                                                                                                                  φ 1 ψ 2 − φ2 ψ 1
+where the choice M ¼ 3, 6 only changes with m. Since                                                              φ 3 ψ 1 − φ1 ψ 3
+only ω2 is physical (and not the specific integers p, q),
+we can reabsorb the m dependence into p. As we stated
+before we will be studying discrete modular symmetries
+with M ≤ 5 so that the only solution is M ¼ 3 which fixes          The component decompositions of the products are shown
+the relation of the branes to be                                   in Table VII.
+                                                                      The 12 elements of A4 are obtained as 1; S; T; ST;
+                            ei2π=3 þ 2p þ 2                        TS; T 2 ; ST 2 ; STS; TST; T 2 S; TST 2 and T 2 ST. The A4 ele-
+                  ω2 ¼ −                    ω1 ;          ðA14Þ    ments belong to four conjugacy classes:
+                                 2q þ 1
+
+where the p, q are integers that satisfy that                                        1C1 ∶1
+                                                                                     4C3 ∶T; ST; TS; STS
+                      ð2p þ 1Þðp þ 1Þ þ q þ 1
+                 r¼                                       ðA15Þ                      4C23 ∶T 2 ; ST 2 ; T 2 S; ST 2 S
+                              2q þ 1
+                                                                                     3C2 ∶S; T 2 ST; TST 2 ;                       ðB2Þ
+is an integer, which has infinitely many discrete solutions.
+                                                                   where mCkn refers to the Schoenflies notation where m is
+           APPENDIX B: GROUP THEORY                                the number of elements of rotations by an angle 2πk=n.
+   A4 is the even permutation group of four objects, which
+is isomorphic to the symmetry group of a regular tetrahe-
+dron. It has 12 elements that can be generated by two                         APPENDIX C: GENERALIZED CP
+                                                                             CONSISTENCY CONDITIONS FOR A4
+generators, S and T, with the presentation
+                                                                      Here, we check the compatibility of the Z2 symmetry on
+                    S2 ¼ T 3 ¼ ðSTÞ3 ¼ 1:                  ðB1Þ    the branes with the A4 flavor symmetry. The remnant Z2
+                                                                   symmetry behaves as an effective generalized CP trans-
+A4 has four inequivalent irreducible representations: three        formation and the fields on the branes will transform under
+singlet 1; 10 ; 100 and one triplet 3 representations. We choose   Z2 as
+to work with the same complex basis as [15] and the
+representation matrices of the generators are shown in                                    ψðxÞ → Xr ψ  ðx0 Þ;                     ðC1Þ
+Table VI.
+   The product of two triplets, φ ¼ ðφ1 ; φ2 ; φ3 Þ and ψ ¼        where x0 ¼ ðt; x1 ; x2 ; x3 ; x5 ; −x6 Þ and X r is the representa-
+ðψ 1 ; ψ 2 ; ψ 3 Þ, decomposes as 3×3 ¼ 1þ10 þ100 þ3s þ3a ,        tion matrix in the irreducible representation r. To combine
+where 3s;a denote the symmetric or antisymmetric product.          the flavor symmetry A4 with the Z2 symmetry, the trans-
+                                                                   formations have to satisfy certain consistency conditions
+TABLE VI. Generators S and T in the irreducible representa-        [31], which were specifically applied to A4 flavor sym-
+tions of A4 , where ω ¼ e2πi=3 .                                   metry in [20]. These conditions assure that if we perform a
+                                                                   Z2 transformation, then apply a family symmetry trans-
+A4         1           10         100                 3            formation, and finally an inverse Z2 transformation is
+                                                               !   followed, the resulting net transformation should be equiv-
+S          1           1           1               −1 2    2
+                                             1
+                                             3     2 −1 2          alent to a family symmetry transformation. It is sufficient to
+                                                   2   2 −1        only impose the consistency conditions on the group
+                                                           !
+T          1           ω          ω2                1 0 0          generators:
+                                                    0 ω 0
+                                                    0 0 ω2         Xr ρr ðSÞX−1       0
+                                                                              r ¼ ρr ðS Þ;          Xr ρr ðTÞX−1       0
+                                                                                                               r ¼ ρr ðT Þ;        ðC2Þ
+
+
+
+                                                             015028-13
+DE ANDA, KING, and PERDOMO                                                                        PHYS. REV. D 101, 015028 (2020)
+
+where ρr denotes the representation matrix for the gen-                                         Y → ðcτ þ dÞ2 ρY:                        ðD3Þ
+erators S and T; see Table VI. As shown in [20], S0 and T 0
+can only belong to certain conjugacy classes of A4 ,
+                                                                     The only modular forms of weight 2 behave as a triplet Y
+              S0 ∈ 3C2 ;        T 0 ∈ 4C3 ∪ 4C23 ;          ðC3Þ     and can be written as
+
+[see Eq. (B2) to find out the elements in each conjugacy                                                                      
+                                                                                i η0 ð3τ Þ η0 ðτþ1
+                                                                                                 3 Þ     η0 ðτþ2
+                                                                                                              3 Þ     27η0 ð3τÞ
+class]. The transformations under the generalized CP                 Y 1 ðτÞ ¼             þ          þ τþ2 −                   ;
+symmetry Z2 are then                                                           2π ηð3τ Þ ηðτþ1   3 Þ     ηð 3 Þ         ηð3τÞ
+                                                                                                                        
+                                         0       1                             −i η0 ð3τ Þ    2
+                                                                                                η0 ðτþ1
+                                                                                                     3 Þ        η0 ðτþ2
+                                                                                                                     3 Þ
+                                           1 0 0                     Y 2 ðτÞ ¼             þω            þ ω τþ2 ;
+                                                                               π ηð3τ Þ         ηðτþ13 Þ        ηð 3 Þ
+                                         B       C
+   ψ 10 → ψ 100 ; ψ 100 → ψ 10 ; ψ 3 → @ 0 0 1 Aψ 3 ; ðC4Þ                     0 τ          0 τþ1                    
+                                                                               −i η ð3Þ       ηð 3 Þ          2
+                                                                                                                η0 ðτþ2
+                                                                                                                     3 Þ
+                                           0 1 0                     Y 3 ðτÞ ¼             þ ω τþ1 þ ω                    ;       ðD4Þ
+                                                                               π ηð3τ Þ        ηð 3 Þ           ηðτþ23 Þ
+which are consistent with Eqs. (C2) and (C3) for S0 ¼ S and
+T 0 ¼ T. However in the model under consideration, we do             where the ηðτÞ denotes the Dedekind function
+not have any field on the branes transforming under the 10
+and 100 representation. Thus the Z2 transformation only
+affects the 3 representations.                                                                     Y
+                                                                                                   ∞
+                                                                                   ηðτÞ ¼ q1=24          ð1 − qn Þ;        q ≡ ei2πτ :   ðD5Þ
+    We conclude that the 3 representations on the brane
+                                                                                                   n¼1
+transform under A4 ⋉ Z2 as shown in Table VI and
+Eq. (C4).
+                                                                     There are no weight 2 singlets. In our model, the modulus
+                                                                     field is fixed by the orbifold to be τ ¼ ω. In this case, up to
+          APPENDIX D: MODULAR FORMS                                  an overall coefficient, we have
+   In this section, we show the construction of modular
+forms for Γ̄3 ≃ A4 following [15].                                   Y 1 ðωÞ ¼ 2;           Y 2 ðωÞ ¼ 2ω;             Y 3 ðωÞ ¼ −ω2 ;    ðD6Þ
+   In model building, the difference between the usual cited
+discrete symmetries, which arise as remnant symmetries of
+the branes, and the modular symmetries of the spacetime              and the triplet for weight 2 is
+lattice is that, in the latter case, the fields transform, under a
+transformation of τ, as                                                                          ð2Þ
+                                                                                               Y 3 ¼ ð2; 2ω; −ω2 Þ:                      ðD7Þ
+                                     −k
+                     ψ → ðcτ þ dÞ ρψ;                       ðD1Þ
+                                                                     Higher weight modular forms can be written in terms of the
+where ρ is the usual matrix representation of the trans-             weight 2 forms by taking products of them. The weight 4
+formation and k is called the weight and is an arbitrary             modular forms are written as
+number. The invariance of the action forces the usual
+dimensionless coupling in the superpotential y to behave
+                                                                             ð4Þ
+as [32]                                                                    Y 3 ¼ ðY 21 − Y 2 Y 3 ; Y 23 − Y 1 Y 2 ; Y 22 − Y 1 Y 3 Þ;
+                                                                             ð4Þ
+                      y → ðcτ þ dÞky ρy y;                  ðD2Þ           Y 1 ¼ Y 21 þ 2Y 2 Y 3 ;
+                                                                             ð4Þ
+                                                                           Y 10 ¼ Y 23 þ 2Y 1 Y 2 ;
+where ky is the weight and must be an even integer [24] and
+                                                                             ð4Þ
+ρy the usual matrix representation of the transformation. To               Y 100 ¼ Y 22 þ 2Y 1 Y 3 ;                                     ðD8Þ
+build the invariant in global supersymmetry, we need to
+satisfy two conditions: first the weight ky has to cancel the
+                                                                     where the subscript corresponds to the representation under
+overall weights of the fields and second the product of ρy
+                                                                     A4 . In our model, the modulus field is fixed by the orbifold
+times the representation matrices of the fields has to contain
+                                                                     to be τ ¼ ω. In this case, the only nonzero weight 4
+an invariant singlet. When k ¼ 0 for every constant, we
+                                                                     modular forms are
+have the usual discrete symmetry.
+   The weight 0 form is just a constant, singlet under A4.
+   The first nontrivial modular form is of weight 2 that                             ð4Þ                                    ð4Þ
+                                                                                   Y 3 jτ¼ω ¼ ð2; −ω; 2ω2 Þ;              Y 10 ¼ ω:      ðD9Þ
+following Eq. (4) transforms as
+
+
+                                                               015028-14
+SUð5Þ GRAND UNIFIED THEORY WITH A4 MODULAR …                                                                  PHYS. REV. D 101, 015028 (2020)
+
+   The weight 6 modular forms are written as                                                       APPENDIX E: NUMERICAL FIT
+                                                                                        We perform a χ 2 test function when fitting the effective
+  ð6Þ                                                                                 neutrino mass matrix in Eq. (43) with input parameters
+Y 1 ¼ Y 31 þ Y 32 þ Y 33 − 3Y 1 Y 2 Y 3 ;
+                                                                                      x ¼ y; y1 ; y2 ; y3 , from which we obtain a set of observables
+  ð6Þ
+Y 3;1 ¼ ðY 31 þ 2Y 1 Y 2 Y 3 ; Y 21 Y 2 þ 2Y 22 Y 3 ; Y 21 Y 3 þ 2Y 23 Y 2 Þ;         Pn ðxÞ. We minimize the function defined as
+  ð6Þ
+Y 3;2 ¼ ðY 33 þ 2Y 1 Y 2 Y 3 ; Y 23 Y 1 þ 2Y 21 Y 2 ; Y 23 Y 2 þ 2Y 22 Y 1 Þ;                                 XPn ðxÞ − Pobs 2
+  ð6Þ
+Y 3;3 ¼ ðY 32 þ 2Y 1 Y 2 Y 3 ; Y 22 Y 3 þ 2Y 23 Y 1 ; Y 22 Y 1 þ 2Y 21 Y 3 Þ:                          χ2 ¼               n
+                                                                                                                                 ;                ðE1Þ
+                                                                                                              n
+                                                                                                                     σn
+                                                                       ðD10Þ
+                                                                                      where the observables are given by Pobsn ∈ fθ12 ; θ13 ; θ 23 ; δ ;
+                                                                                                                                       l  l     l     l
+                                                                                           2      2
+   Due to relations of the Dedekind functions, the modular                            Δm21 ; Δm31 g with statistical errors σ n . We use the recent
+forms satisfy                                                                         global fit values of neutrino data from NuFit4.0 [30] and we
+                                                                                      ignore any renormalization group running corrections as
+                                                                                      well as threshold corrections associated with the two extra
+                              Y 22 þ 2Y 1 Y 3 ¼ 0;                     ðD11Þ          dimensions. Most of the observables follow an almost
+                                                                                      Gaussian distribution and we take a conservative approach
+which reduce the number of possible modular forms. In our                             using the smaller of the given uncertainties in our compu-
+case                                                                                  tations except for θl23 and δl . The best fit from NuFit4.0 is
+                                                                                      for normal mass ordering with inverted ordering being
+                        ðY 21 þ 2Y 2 Y 3 Þjτ¼ω ¼ 0;                    ðD12Þ          disfavored with a Δχ 2 ¼ 4.7 ð9.3Þ without (with) the
+                                                                                      Super-Kamiokande atmospheric neutrino data analysis.
+                                                                                      We tried a fit to inverted mass ordering and we found a
+which reduces even further the possible modular forms.                                χ 2 ∼ 6800; therefore in the following results we only focus
+The only triplet that is different from zero in Eq. (D10) is                          on the case of normal mass ordering.
+                                                                                          The model predictions are shown in Table VIII. The
+                        ð6Þ
+                       Y 3;2 jτ¼ω ¼ ð−1; 2ω; 2ω2 Þ:                    ðD13Þ          neutrino mass matrix in Eq. (43) predicts the maximal
+                                                                                      atmospheric mixing angle, θl23 ¼ 45°, and maximal CP
+   All modular forms are built from products of the weight                            violation, δl ¼ −90°, within the 3σ region from the latest
+2 triplet. We can build the modular forms for weight 8.                               neutrino oscillation data. This is a consequence of the μτ-R
+Following [15], this is a 15-dimensional space that must be                           symmetric form of the neutrino mass matrix when y; y1 ; y2
+decomposed as 2 × 1 þ 2 × 10 þ 2 × 100 þ 3 × 3. For sim-
+plicity we can work out only the specific case where τ ¼ ω.                           TABLE VIII. Model predictions in the neutrino sector for
+This case is greatly restricted and can be checked by doing                           weights α ¼ β ¼ 6. The neutrino masses mi as well as the
+all possible multiplications of 3 × 3 × 3 × 3 that the only                           Majorana phases are pure predictions of our model. We also
+nonzero modular forms are                                                             predict the maximal atmospheric mixing angle θl23 ¼ 45° and
+                                                                                                                                P
+                                                                                      maximal CP phase δl ¼ 270°. The bound on mi is taken from
+                 ð8Þ                                 ð8Þ
+                                                                                      [34]. The bound on mee is taken from [35]. There is only one
+               Y 3 ¼ ð2; 2ω; −ω2 Þ;                Y 100 ¼ ω2 ;        ðD14Þ          physical Majorana phase since m1 ¼ 0.
+
+                                                                                                                        Data
+where we can see that the triplet has the same structure as                                                                                   Model
+the weight 2 one. From this we conclude that any higher                               Observable           Central value       1σ range      α¼β¼6
+weight triplet would only repeat the previous structures                              θl12 ð° Þ                33.82       33.06 → 34.60       33.82
+without having any new one.                                                           θl13 ð° Þ                 8.610      8.480 → 8.740        8.610
+   For weight 10 we would have the same triplet as in                                 θl23 ð° Þ                49.60       48.40 → 50.60       45.03
+weight 4 but two singlets since we can have the nontrivial                            δl ð ° Þ                215.0        186.0 → 255.0      270.00
+products                                                                              Δm221 =ð10−5 eV2 Þ        7.390      7.190 → 7.600        7.390
+                                                                                      Δm231 =ð10−3 eV2 Þ        2.525      2.493 → 2.558        2.525
+               ð6Þ      ð4Þ                  ð6Þ       ð4Þ                            m1 (meV)                                                  0
+            Y 1 × Y 10 → 10 ;              Y 3 × Y 3 → 100 ;           ðD15Þ          m2 (meV)                                                  8.597
+                                                                                      m
+                                                                                      P3 (meV)                                                 50.25
+                                                                                          mi (meV)                      ≲230                   58.85
+so that this is the first space that has two singlets. The next
+                                                                                      α23 ð° Þ                                                180.00
+space that has the three singlets is built from powers of
+                                                                                      mee (meV)                       ≲60–200                   2.587
+these singlets, so the modular form must have weight 20.
+
+
+                                                                                015028-15
+DE ANDA, KING, and PERDOMO                                                                   PHYS. REV. D 101, 015028 (2020)
+
+are real while y3 is imaginary. Furthermore, since we only           TABLE IX. Input parameters that enter in the charged fermion
+have 2RH neutrinos, m1 ¼ 0 and there is only one physical            mass matrices in Eqs. (36) and (37), giving the correct charged
+Majorana phase α23 [33]. The predicted effective Majorana            fermion masses and CKM parameters for a choice of ξ̃ correspond-
+mass mee [33] is also given in Table VIII.                           ing to fit 1. The Yukawa parameters yuij are in general complex;
+   The fit has been performed using the Mixing Parameter             however most of the phases can be reabsorbed and we are left with
+Tools (MPT) package [36]. The values of y; y1 ; y2 and y3            only four physical phases ϕ21 , ϕ23 , ϕ31 and ϕ32 where the subscript
+are shown in Table V. Fit 1 shows a good fit where all of the        refers to the entry in the mass matrix where we are adding the phase.
+dimensionless real parameters y are of Oð1Þ. However a                                              Fit 1
+large range of parameters can give an equally good fit; see
+                                                                     Parameter                                                     Value
+for example fit 2. The VEV ratios jξ̃; ṽi j are parameters that
+do not enter the fit directly and they are chosen to reproduce       yu11                                                           1.09
+the hierarchy between the fermion Yukawa couplings,                  yu12                                                           0.62
+making the dimensionless couplings more natural numbers,             yu13                                                         −0.44
+i.e., Oð1Þ. In the case of the neutrino mass matrix, even for        yu21                                                         −0.42
+                                                                     yu22                                                         −0.23
+fixed jξ̃j and jṽ2 j, there is a large range of parameters          yu23                                                           0.21
+y; y1 ; y2 and y3 that can give a good fit to the observables,       yu31                                                         −1.24
+meaning that the modular forms for weight α ¼ 6 and β ¼              yu32                                                         −0.56
+6 give a constrained form of the neutrino mass matrix                yu33                                                           0.54
+which is phenomenologically suitable. For comparison, we             ϕ21 =°                                                       354.47
+also give the value of the χ 2 test function in the case of          ϕ23 =°                                                       354.67
+β ¼ 0, in which we only have two free parameters y and y1 ,          ϕ31 =°                                                       328.83
+and it goes up to χ 2 ∼ 1500, while for β ¼ 6 with four free         ϕ32 =°                                                       329.49
+parameters we have found a perfect fit for a variety of
+                                                                     jξ̃j                                                            0.1
+values of y; y1 ; y2 and y3 .                                        jṽ1 j                                                          0.01
+   These VEV ratios jξ̃; ṽi j also appear in the quark and
+charged-lepton mass matrices in Eqs. (36) and (37). For                                             Fit 1
+different values of jξ̃j, as in fits 1 and 2 in Table V, different
+                                                                     Parameter                                                     Value
+dimensionless Oð1Þ parameters ydi ; yei and yuij can be used
+to give the correct mass of the down- and up-type quarks             yd1                                                            0.25
+and charged leptons and we show an example in Table IX               yd2                                                            0.49
+for fit 1. In this case we take into account the running of the      yd3                                                            2.74
+MSSM Yukawa couplings to the GUT scale and we follow                 ye1                                                            0.10
+the parametrization done by [37]. The matching conditions            ye2                                                            2.12
+at the SUSY scale are parametrized in terms of four                  ye3                                                            3.60
+parameters η̄q;b;l which we set to zero and the usual                jξ̃j                                                           0.1
+tan β for which we choose tan β ¼ 5.                                 jṽ1 j                                                         0.01
+
+
+
+
+ [1] S. F. King and C. Luhn, Rep. Prog. Phys. 76, 056201                   (2011); S. F. King, C. Luhn, and A. J. Stuart, Nucl. Phys.
+     (2013).                                                               B867, 203 (2013); M. Dimou, S. F. King, and C. Luhn,
+ [2] S. F. King, Prog. Part. Nucl. Phys. 94, 217 (2017); S. F.             J. High Energy Phys. 02 (2016) 118; Phys. Rev. D 93,
+     King, A. Merle, S. Morisi, Y. Shimizu, and M. Tanimoto,               075026 (2016); S. Antusch, I. de Medeiros Varzielas, V.
+     New J. Phys. 16, 045018 (2014).                                       Maurer, C. Sluka, and M. Spinrath, J. High Energy Phys. 09
+ [3] G. Altarelli, F. Feruglio, and C. Hagedorn, J. High Energy            (2014) 141; F. Björkeroth, F. J. de Anda, I. de Medeiros
+     Phys. 03 (2008) 052; C. Hagedorn, S. F. King, and C. Luhn,            Varzielas, and S. F. King, J. High Energy Phys. 06 (2015)
+     J. High Energy Phys. 06 (2010) 048; Phys. Lett. B 717, 207            141; Phys. Rev. D 94, 016006 (2016); F. Björkeroth, F. J. de
+     (2012); D. Meloni, J. High Energy Phys. 10 (2011) 010;                Anda, S. F. King, and E. Perdomo, J. High Energy Phys. 10
+     B. D. Callen and R. R. Volkas, Phys. Rev. D 86, 056007                (2017) 148; 12 (2017) 075.
+     (2012); I. K. Cooper, S. F. King, and C. Luhn, J. High            [4] Y. Kawamura, Prog. Theor. Phys. 103, 613 (2000); G.
+     Energy Phys. 06 (2012) 130; A. Meroni, S. T. Petcov, and              Altarelli and F. Feruglio, Phys. Lett. B 511, 257 (2001);
+     M. Spinrath, Phys. Rev. D 86, 113003 (2012); S. Antusch,              L. J. Hall and Y. Nomura, Phys. Rev. D 64, 055003 (2001);
+     S. F. King, and M. Spinrath, Phys. Rev. D 83, 013005                  A. Hebecker and J. March-Russell, Nucl. Phys. B613, 3
+
+
+
+                                                               015028-16
+SUð5Þ GRAND UNIFIED THEORY WITH A4 MODULAR …                                                 PHYS. REV. D 101, 015028 (2020)
+
+     (2001); L. J. Hall, J. March-Russell, T. Okui, and D. Tucker-         Lett. B 648, 201 (2007); S. F. King and M. Malinsky, Phys.
+     Smith, J. High Energy Phys. 09 (2004) 026; N. Haba and Y.             Lett. B 645, 351 (2007); I. de Medeiros Varzielas and G. G.
+     Shimizu, Phys. Rev. D 67, 095001 (2003); 69, 059902(E)                Ross, arXiv:hep-ph/0612220; I. de Medeiros Varzielas,
+     (2004); F. Feruglio, Eur. Phys. J. C 33, S114 (2004); R.              arXiv:0801.2775; R. Howl and S. F. King, Phys. Lett. B
+     Dermisek and A. Mafi, Phys. Rev. D 65, 055002 (2002);                 687, 355 (2010).
+     H. D. Kim and S. Raby, J. High Energy Phys. 01 (2003)            [23] S. P. Martin, Adv. Ser. Dir. High Energy Phys. 21, 1 (2010);
+     056; N. Haba, T. Kondo, and Y. Shimizu, Phys. Lett. B 535,            18, 1 (1998); J. E. Kim and H. P. Nilles, Phys. Lett. 138B,
+     271 (2002); L. J. Hall and Y. Nomura, Phys. Rev. D 66,                150 (1984); G. F. Giudice and A. Masiero, Phys. Lett. B
+     075004 (2002); T. Asaka, W. Buchmuller, and L. Covi,                  206, 480 (1988).
+     Phys. Lett. B 523, 199 (2001); L. J. Hall and Y. Nomura,         [24] R. C. Gunning, Lectures on Modular Forms (Princeton
+     Nucl. Phys. B703, 217 (2004); N. Haba and Y. Shimizu, J.              University Press, Princeton, New Jersey, USA, 1962).
+     High Energy Phys. 07 (2018) 057; T. Kobayashi, S. Raby,          [25] P. Minkowski, Phys. Lett. 67B, 421 (1977); T. Yanagida, in
+     and R. J. Zhang, Phys. Lett. B 593, 262 (2004).                       Proceedings of the Workshop on Unified Theory and
+ [5] S. F. King and M. Malinsky, J. High Energy Phys. 11 (2006)            Baryon Number of the Universe, edited by O. Sawada
+     071.                                                                  and A. Sugamoto (KEK, 1979) p. 95; M. Gell-Mann,
+ [6] G. Altarelli, F. Feruglio, and Y. Lin, Nucl. Phys. B775, 31           P. Ramond, and R. Slansky, in Supergravity, edited by P.
+     (2007).                                                               van Niewwenhuizen and D. Freedman (North Holland,
+ [7] A. Adulpravitchai and M. A. Schmidt, J. High Energy Phys.             Amsterdam, 1979), Conf. Proc. C790927, p. 315; P.
+     01 (2011) 106.                                                        Ramond, Proceedings of the Conference C79-02-25
+ [8] A. Adulpravitchai, A. Blum, and M. Lindner, J. High                   (1979), pp. 265–280, Report No. CALT-68-709, arXiv:
+     Energy Phys. 07 (2009) 053.                                           hep-ph/9809459; R. N. Mohapatra and G. Senjanovic, Phys.
+ [9] T. J. Burrows and S. F. King, Nucl. Phys. B835, 174 (2010).           Rev. Lett. 44, 912 (1980); J. Schechter and J. W. F. Valle,
+[10] T. J. Burrows and S. F. King, Nucl. Phys. B842, 107 (2011).           Phys. Rev. D 22, 2227 (1980).
+[11] F. J. de Anda and S. F. King, J. High Energy Phys. 07 (2018)     [26] F. Björkeroth, F. J. de Anda, I. de Medeiros Varzielas, and
+     057.                                                                  S. F. King, J. High Energy Phys. 10 (2015) 104; F.
+[12] F. J. de Anda and S. F. King, J. High Energy Phys. 10 (2018)          Björkeroth, F. J. de Anda, I. de Medeiros Varzielas, and
+     128.                                                                  S. F. King, J. High Energy Phys. 01 (2017) 077.
+[13] G. Altarelli and F. Feruglio, Nucl. Phys. B741, 215 (2006).      [27] Z. z. Xing and Z. h. Zhao, Rep. Prog. Phys. 79, 076201
+[14] R. de Adelhart Toorop, F. Feruglio, and C. Hagedorn, Nucl.            (2016).
+     Phys. B858, 437 (2012).                                          [28] S. F. King and C. C. Nishi, Phys. Lett. B 785, 391 (2018).
+[15] F. Feruglio, arXiv:1706.08749.                                   [29] P. F. Harrison and W. G. Scott, Phys. Lett. B 547, 219
+[16] J. C. Criado and F. Feruglio, SciPost Phys. 5, 042 (2018);            (2002).
+     P. P. Novichkov, J. T. Penedo, S. T. Petcov, and A. V. Titov,    [30] I. Esteban, M. C. Gonzalez-Garcia, A. Hernandez-
+     J. High Energy Phys. 04 (2019) 005; T. Kobayashi, N.                  Cabezudo, M. Maltoni, and T. Schwetz, J. High Energy
+     Omoto, Y. Shimizu, K. Takagi, M. Tanimoto, and T. H.                  Phys. 01 (2019) 106; I. Esteban, M. C. Gonzalez-Garcia, A.
+     Tatsuishi, J. High Energy Phys. 11 (2018) 196; J. T.                  Hernandez-Cabezudo, M. Maltoni, and T. Schwetz, http://
+     Penedo and S. T. Petcov, Nucl. Phys. B939, 292 (2019);                www.nu-fit.org.
+     T. Kobayashi, K. Tanaka, and T. H. Tatsuishi, Phys. Rev. D       [31] F. Feruglio, C. Hagedorn, and R. Ziegler, J. High Energy
+     98, 016004 (2018); P. P. Novichkov, J. T. Penedo, S. T.               Phys. 07 (2013) 027; W. Grimus and M. N. Rebelo, Phys.
+     Petcov, and A. V. Titov, J. High Energy Phys. 04 (2019) 174.          Rep. 281, 239 (1997).
+[17] M. Cvetic, A. Font, L. E. Ibanez, D. Lust, and F. Quevedo,       [32] S. Ferrara, D. Lust, A. D. Shapere, and S. Theisen, Phys.
+     Nucl. Phys. B361, 194 (1991).                                         Lett. B 225, 363 (1989).
+[18] T. Kobayashi, H. P. Nilles, F. Ploger, S. Raby, and M. Ratz,     [33] M. Tanabashi et al. (Particle Data Group), Phys. Rev. D 98,
+     Nucl. Phys. B768, 135 (2007).                                         030001 (2018).
+[19] M. Holthausen, M. Lindner, and M. A. Schmidt, J. High            [34] P. A. R. Ade et al. (Planck Collaboration), Astron. As-
+     Energy Phys. 04 (2013) 122.                                           trophys. 594, A13 (2016).
+[20] G. J. Ding, S. F. King, and A. J. Stuart, J. High Energy Phys.   [35] M. Agostini et al. (GERDA Collaboration), Phys. Rev. Lett.
+     12 (2013) 006.                                                        120, 132503 (2018); A. Gando et al. (KamLAND-Zen
+[21] C. D. Froggatt and H. B. Nielsen, Nucl. Phys. B147, 277               Collaboration), Phys. Rev. Lett. 117, 082503 (2016); 117,
+     (1979).                                                               109903(E) (2016).
+[22] L. E. Ibanez and G. G. Ross, Phys. Lett. 110B, 215 (1982);       [36] S. Antusch, J. Kersten, M. Lindner, M. Ratz, and M. A.
+     C.R. Phys. 8, 1013 (2007); B. R. Greene, K. H. Kirklin, P. J.         Schmidt, J. High Energy Phys. 03 (2005) 024.
+     Miron, and G. G. Ross, Nucl. Phys. B292, 606 (1987); I.          [37] S. Antusch and V. Maurer, J. High Energy Phys. 11 (2013)
+     de Medeiros Varzielas, S. F. King, and G. G. Ross, Phys.              115.
+
+
+
+
+                                                                015028-17
+
