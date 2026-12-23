@@ -1,0 +1,3 @@
+2601.09598_S4p_A Admitted normal {'M_atm < M_sol': (True, 13.53125), 'M_sol < M_atm': (True, 10.40625)} 575s
+skip 2601.09598_S4p_A
+2601.09598_S4p_A Admitted normal {'M_atm < M_sol': (False, None), 'M_sol < M_atm': (True, 10.40625)} 3860s

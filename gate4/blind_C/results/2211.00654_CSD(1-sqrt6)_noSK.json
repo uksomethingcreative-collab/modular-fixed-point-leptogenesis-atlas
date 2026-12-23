@@ -1,0 +1,7 @@
+{
+ "admission": "Not reproducible",
+ "detail": "Table 4 noSK n=1-sqrt6 (r=0.073, beta/pi=0.76, mb=2.23): dm21 pred 6.966e-5 vs 7.45e-5 (-6.5%, tol 2.0%), dm31 pred 2.398e-3 vs 2.51e-3 (-4.5%, tol 3.5%); masses invariant under every convention element; angles and delta pass with P=id+conj. Fails also with +-1-unit input variation. No A7 relation applies.",
+ "key": "2211.00654_CSD(1-sqrt6)_noSK",
+ "tree_CP": "not evaluated (not admitted)",
+ "leptogenesis": "not run"
+}

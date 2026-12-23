@@ -1,0 +1,7 @@
+{
+ "admission": "Not reproducible",
+ "detail": "Eq.94 (r relative to ma, checked against explicit matrix): masses (3.07,25.6,34.7) meV vs (3.83,9.41,50.43); no convention element close. r absolute or dec x0.5/x2 readings also fail (diagnostic only).",
+ "key": "1910.03460_S4_3RHN",
+ "tree_CP": "not evaluated (not admitted)",
+ "leptogenesis": "not run"
+}

@@ -1,0 +1,7 @@
+{
+ "admission": "Not reproducible",
+ "detail": "Eqs.86-89 literal (m=ma[YaYa^T+YsYs^T], Ys=r1e^{i eta1}Y_I+r2e^{i eta2}Y_II, vectors normalised to first component 1): m2=36.4, m3=246 meV vs 8.597, 50.279; with relative -1 on Y_II (Table-2 normalisation) m3=201 meV; angles far off. Equation reading confirmed from rendered PDF.",
+ "key": "1910.03460_S4_W6",
+ "tree_CP": "not evaluated (not admitted)",
+ "leptogenesis": "not run"
+}

@@ -1,0 +1,7 @@
+{
+ "admission": "Not reproducible",
+ "detail": "Table 2 unrestricted (ma=31.47, mb=-2.28, eta/pi=0.26): dm21 pred 6.852e-5 vs 7.41e-5 (-7.5%), dm31 pred 2.705e-3 vs 2.511e-3 (+7.7%) - U_l-independent, so fails also on U_l-independent observables only; with M_e encoded (Eq.28, xiF=0.22, xiT=0.41, tanb=10) no element reproduces theta23/delta either (best: 46.2/211.5 vs 48.95/253). mb=+2.28 reading also fails.",
+ "key": "2312.09010_unrestricted",
+ "tree_CP": "not evaluated (not admitted)",
+ "leptogenesis": "not run"
+}

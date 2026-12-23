@@ -1,0 +1,74 @@
+{
+ "key": "2304.05958_CSD(1-sqrt6)_noSK",
+ "admission": "Admitted",
+ "element": "P=emt,Ul,Y,noconj",
+ "admission_note": "Table 5 noSK; ma=31.47, mb=2.28, eta/pi=1.24; all pass but marginal: dm21 pred 7.275e-5 vs 7.42e-5 (diff 1.45 vs tol 1.49 in 1e-6 eV^2), dm31 diff 37.7 vs tol 40.5 (1e-6 eV^2). Unique element.",
+ "rebuilt_obs": {
+  "s12": 0.3185400807902626,
+  "s13": 0.02170817699773409,
+  "s23": 0.5538881793034507,
+  "delta": 283.8773207708426,
+  "m1": 1.742642078126626e-15,
+  "m2": 8.529186673449178,
+  "m3": 50.474871342674376,
+  "rho2": 274.01472209866967
+ },
+ "tree_CP": "normal",
+ "cp_detail": {
+  "bench": {
+   "unflav": 1.2860243070071338e-09,
+   "flav": 9.055207659188852e-10,
+   "eps_max": 2.614322190272512e-07,
+   "DI": 9.856504105473106e-07,
+   "eps_over_DI": 0.2652382794444163
+  },
+  "swap": {
+   "unflav": 1.2860243070071344e-09,
+   "flav": 9.055207659188855e-10,
+   "eps_max": 4.811270136133098e-07,
+   "DI": 9.856504105473106e-07,
+   "eps_over_DI": 0.488131500240689
+  }
+ },
+ "susy": true,
+ "tanb": 10.0,
+ "tanb_src": "not stated -> 10",
+ "heavy_states": [
+  "atm(N_a)",
+  "sol(N_s)"
+ ],
+ "Yhat_admitted_basis_sqrt_meV": [
+  [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.5558558848654845,
+    -1.4039317060528298
+   ]
+  ],
+  [
+   [
+    5.6098128311023,
+    0.0
+   ],
+   [
+    -0.8057074035781869,
+    2.034984607491664
+   ]
+  ],
+  [
+   [
+    -5.6098128311023,
+    0.0
+   ],
+   [
+    1.917419173309156,
+    -4.842848019597324
+   ]
+  ]
+ ],
+ "grid": "log10 M1 from 8 step 0.25 to cap 2e16 on heaviest; ratios 1e-3..1e3 step 0.25, |x-1|<0.1 excluded; no paper-fixed ratio range",
+ "leptogenesis_done": false
+}

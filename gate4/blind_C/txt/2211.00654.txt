@@ -1,0 +1,1240 @@
+                                                                             Littlest Modular Seesaw
+                                                        Ivo de Medeiros Varzielas1∗ , Steve F. King2† and Miguel Levy1‡
+
+                                                               1 CFTP, Departamento de Fı́sica, Instituto Superior Técnico,
+
+                                                         Universidade de Lisboa, Avenida Rovisco Pais 1, 1049 Lisboa, Portugal
+                                                            2 School of Physics and Astronomy, University of Southampton,
+
+                                                                       Southampton SO17 1BJ, United Kingdom
+arXiv:2211.00654v2 [hep-ph] 17 Nov 2022
+
+
+
+
+                                                                                            Abstract
+
+                                                  We present the first complete model of the Littlest Modular Seesaw, based on two right-handed
+                                              neutrinos, within the framework of multiple modular symmetries, justifying the use of multiple moduli
+                                              fields which take their values at 3 specific stabilizers of Γ4 ≃ S4 , including a new phenomenological
+                                              possibility. Using a semi-analytical approach, we perform a χ2 analysis of each case and show that
+                                              good agreement with neutrino oscillation data is obtained, including predictive relations between
+                                              the leptonic mixing angles and the ratio of light neutrino masses, which non-trivially agree with the
+                                              experimental values. It is noteworthy that in this very predictive setup, the models fit the global fits
+                                              of the experimental data remarkably well, both with and without the Super-Kamiokande atmospheric
+                                              data, for both choices of stabilizers. By extending the model to include a weighton and the double
+                                              cover group Γ04 ≃ S40 , we are able to also account for the hierarchy of the charged leptons using
+                                              modular symmetries, without altering the neutrino predictions.
+
+                                              PACS number(s): 14.60.Pq, 11.30.Hv, 12.60.Fr
+                                              Keywords: Lepton flavour mixing, flavour symmetry
+
+
+
+
+                                                                                 Dedicated to Graham G. Ross
+
+
+
+
+                                          ∗
+                                            Email: ivo.de@udo.edu
+                                          †
+                                            Email: s.f.king@soton.ac.uk
+                                          ‡
+                                            Email: miguelplevy@ist.utl.pt
+
+
+                                                                                                 1
+1    Introduction
+The mysterious threefold replication of the fermion generations is one important open issue of the Stan-
+dard Model (SM) at the heart of the flavour problem. The most promising solution are symmetries that
+relate the generations, known as family symmetries or flavour symmetries. Recent reviews include [1–3].
+    The idea of modular invariance [4, 5] has been suggested as key ingredient in solutions to the flavour
+problem [6]. In these promising scenarios, a modular symmetry associated with transformations of a
+modulus field can lead to very predictive models of flavour. The double covers of the groups have also
+been used in interesting flavour models [7].
+    Nevertheless, in order to apply the methodology of residual flavour symmetries, it is relevant to
+consider all their fixed points or stabilizers [8, 9]: special values for the modulus field where part of
+the modular transformations are preserved. Furthermore, if multiple residual symmetries are desired,
+multiple modular symmetries, each with its respective modulus, can be employed - as proposed in [10]
+and expanded upon in [11–13].
+    Modular symmetries can further be exploited to explain the mass hierarchy of the fermions by use
+of an extra field referred to as a weighton [14]. While similar to the Froggatt-Nielsen mechanism, the
+weighton explicitly relies on modular invariance and does not require extra symmetry.
+    Another mass hierarchy that is puzzling is the lightness of neutrino masses. Although the type I
+seesaw mechanism can qualitatively explain the smallness of neutrino masses through the heavy right-
+handed neutrinos (RHNs), if one doesn’t make other assumptions, it contains too many parameters to
+make any particular predictions for neutrino mass and mixing. The sequential dominance (SD) [15, 16]
+of right-handed neutrinos proposes that the mass spectrum of heavy Majorana neutrinos is strongly
+hierarchical, i.e. Matm  Msol  Mdec , where the lightest RHN with mass Matm is responsible for
+the atmospheric neutrino mass, that with mass Msol gives the solar neutrino mass, and a third largely
+decoupled RHN gives a suppressed lightest neutrino mass. It leads to an effective two right-handed
+neutrino (2RHN) model [17, 18] with a natural explanation for the physical neutrino mass hierarchy,
+with normal ordering and the lightest neutrino being approximately massless, m1 = 0.
+    A very predictive minimal seesaw model with two right-handed neutrinos and one texture zero is
+the so-called constrained sequential dominance (CSD) model [19–28]. The CSD(n) scheme assumes
+that the two columns of the Dirac neutrino mass matrix are proportional to (0, 1, −1) and (1, n, 2 − n)
+respectively in the RHN diagonal basis, where the parameter n was initially assumed to be a positive
+integer, but in general may be a real number. For example the CSD(3) (also called Littlest Seesaw
+model) [21–25], CSD(4) models [26, 27] and CSD(−1/2) [29] can give rise to phenomenologically viable
+predictions for lepton mixing parameters and the two neutrino mass squared differences ∆m221 and
+∆m231 , corresponding to special constrained cases of TM1 lepton mixing. As was observed, modular
+                                           √
+symmetry remarkably suggests CSD(1− 6) ≈ CSD(−1.45) [8,30], although such a model would require
+multiple moduli and so far there is no complete model of this kind in the literature.
+    In this paper, we construct the first complete model of the Littlest Modular Seesaw (LMS), based on
+          √
+CSD(1− 6) ≈ CSD(−1.45), within a consistent framework based on multiple modular symmetries. We
+                                                          √
+also propose a new related possibility based on CSD(1+ 6) ≈ CSD(3.45), intermediate between CSD(3)
+and CSD(4). In each case, three S4 modular symmetries are introduced, each with their respective
+modulus field at a distinct stabilizer, leading to three separate residual subgroups, thus dispensing
+with vacuum alignment mechanisms. The result, in the symmetry basis, is a diagonal charged lepton
+mass matrix and a LMS scenario of a particular kind. In order to account for the hierarchy of the
+
+
+                                                    2
+charged lepton masses, we subsequently introduce a weighton field, where this model is implemented
+by upgrading the modular symmetries to the respective double covers S40 . Using a semi-analytical
+approach, we perform a χ2 analysis of each case case and show that good agreement with neutrino
+oscillation data is obtained, for both possible octants of atmospheric angle, including predictive relations
+between the leptonic mixing angles and the ratio of light neutrino masses, which non-trivially agree
+with the experimental values. It is noteworthy that in this very predictive setup, all the models fit the
+experimental data remarkably well, depending on the choice of stabilizers and data set, in one case to
+within approximately 1σ.
+    In Section 2.1 we present the model with the respective fields and their assignments under the
+multiple modular symmetries. The charged-lepton structure is shown in Section 2.2, and the neutrino
+seesaw matrix is shown in sec 2.3. Analytical results for the leptonic mixing angles and the neutrino
+masses are given in Section 2.4 and a numerical analysis is done in Section 2.5. We conclude in Section 3.
+Appendix C gives two alternative models where the charged-lepton hierarchies are naturally explained
+by including a weighton.
+
+
+2       The Model
+2.1     Symmetries and stabilizers
+The model we are building features three commuting S4 modular symmetries, which we label as S4A , S4B ,
+S4C . At low energies, due to the VEVs of fields ΦAC and ΦBC , they are broken down to the diagonal
+subgroup, as described in [10]. Table 1 contains the transformation properties (representations and
+modular weights) under the modular symmetries of the fields and of the relevant modular forms, where
+we also take usual SU (2) doublets Hu,d to transform trivially under all flavour symmetries, and so we
+omit them from Table 1. These assignments are very similar to those used in [10]1 .
+
+              Field   S4A   S4B   S4C    2kA   2kB   2kC
+                                                           Yuk/Mass     S4A   S4B   S4C     2kA   2kB   2kC
+              L        1     1     3      0    0      0                                 0
+                                                           Ye (τC )      1     1     3       0     0     6
+              ec       1     1     10     0    0     −6
+                                                           Yµ (τC )      1     1     30      0     0     4
+              µc       1     1     10     0    0     −4
+                                                           Yτ (τC )      1     1     30      0     0     2
+              τc       1     1     10     0    0     −2
+                                                           YA (τA )      30    1     1       4     0     0
+              NA c
+                       10    1     1     −4    0     0
+                                                           YB (τB )      1     30    1       0     2     0
+              NB c
+                       1     10    1      0    −2    0
+                                                           MA (τA )      1     1     1       8     0     0
+              ΦAC      3     1     3      0    0      0
+                                                           MB (τB )      1     1     1       0     4     0
+              ΦBC      1     3     3      0    0      0
+
+Table 1: Transformation properties of fields and modular forms (Yuk/Mass) under the modular sym-
+metries.
+
+   Our goal is to achieve a CSD(3.45) [8] structure from the multiple modular symmetries. To that
+end, the desired directions of the modular forms are obtained for these representations and weights at
+specific stabilizers [8–10]. Namely, following the basis of [10], we compute the modular forms2 :
+
+                                         1  i                  (4)
+                                  τA =     + :               Y30 (τA ) = (0, −1, 1) ,                                (1)
+                                         2 2
+    1
+     We note there is a typo in [10] where RH leptons and the respective modular forms should have primes, as the modular
+form Yτ (τC ) (weight 2) only exists as a 30 .
+   2                                  0
+     This choice is not unique, and τA  = (−3 + i)/2 also gives the same modular form.
+
+
+                                                           3
+for one of the Dirac mass matrix columns, and
+                                  3  i                 (2)                  √            √
+                           τB =     + :              Y30 (τB ) = (1, 1 −        6, 1 +       6) ,               (2)
+                                  2 2
+or
+                               1   i             (2)               √      √
+                       τB = − + :               Y30 (τB ) = (1, 1 + 6, 1 − 6) ,                   (3)
+                               2 2
+for the other. These specific modular forms lead to the desired CSD structure. In the same basis, we
+want to enforce a diagonal structure for the charged-lepton Yukawa coupling matrices. This can be
+easily achieved through the weights 2, 4, and 6 modular forms transforming as 30 , for τC = ω:
+                                                               (2)
+                                                             Y30 (τC ) = (0, 1, 0)                             (4a)
+                                                              (4)
+                                    τC = ω :                 Y30 (τC ) = (0, 0, 1)                             (4b)
+                                                              (6)
+                                                             Y30 (τC ) = (1, 0, 0)                             (4c)
+
+A subtlety should be noted here. Indeed, for weight 6, there are two independent 30 modular forms,
+which could spoil the diagonal arrangement of the charged-leptons. Nevertheless, for τ = ω, one of them
+vanishes, introducing no further parameters.
+    In Appendix B it is shown that τA and τA0 are stabilisers of U , and that τB (either version) is a
+stabiliser of SU in our chosen basis. It is also shown that the respective modular forms we are using
+are eigenvectors of the 30 representation matrices.
+    For clarity, we note that the basis in which the modular forms are computed in the present work
+follows reference [10], which is different from [8]. To be precise, although the S4 basis used here and [10]
+is the same as that in [8], the basis of modular generators is different, and hence the modular forms
+differ also. However the physics should be and is basis independent, and indeed the Yukawa alignments
+shown above can be achieved for different values of the modulus field in the two different bases. It
+useful to present the different stabilisers for both cases which lead to the desired modular forms, which
+is shown in Table 23 .
+
+                     (4)
+                                     
+                                             (2)
+                                                           √     √             (2)
+                                                                                               √     √ 
+                    Y30 (τ ) = 0 −1 1       Y30 (τ ) = 1 1 − 6 1 + 6            Y30 (τ ) = 1 1 + 6 1 − 6
+
+                        1+i        −3 + i                 3+i                                       −1 + i
+          Basis 1   τ =      ,τ =                     τ =                                    τ =
+                          2          2                      2                                         2
+                                   −2 + i                −8 + i
+          Basis 2   τ = 2 + i, τ =                   τ =                                        τ =i
+                                     5                     13
+
+
+Table 2: Relevant stabilisers to obtain the desired modular forms to achieve either a CSD(3.45) or a
+CSD(-1.45) model, both for basis 1 (used throughout this paper), and basis 2 used in [8]. For both cases,
+the charged leptons are at the left cusp: τC = ω. Note that the convention of 3 and 30 is exchanged.
+
+
+     3
+    Note that with multiple moduli, transforming under a diagonal S4 subgroup, it is meaningful to have fixed points
+outside the fundamental domain.
+
+
+
+
+                                                         4
+2.2      Charged leptons
+With the fields and assignments of the previous subsection, we write the respective lepton sector super-
+potential as
+                            1
+                     w` =     [LΦAC YA (τA )NAc + LΦBC YB (τB )NBc ] Hu
+                            Λ
+                            + [LYe (τC )ec + LYµ (τC )µc + LYτ (τC )τ c ] Hd                                           (5)
+                              1                   1
+                            + MA (τA )NAc NAc + MB (τB )NBc NBc + MAB (τA , τB )NAc NBc .
+                              2                   2
+   Expanding the superpotential of Eq. (5), we can find the mass matrices for the fields after the EWSB.
+Due to the nature of the S4 tensor products in our chosen basis, and the particular structure chosen for
+the bi-triplets VEVs, the 3 ⊗ 3 tensor products are non-diagonal:
+
+                                              (a ⊗ b)1 = a1 b1 + a2 b3 + a3 b2 ,                                       (6)
+                                       (a ⊗ hΦi ⊗ b)1 ∝ a1 b1 + a2 b3 + a3 b2 .                                        (7)
+
+       Hence, the charged-lepton mass matrix is simply given by
+                                                                     
+                                                 (Ye )1 (Yµ )1 (Yτ )1
+                                      Ml = vd (Ye )3 (Yµ )3 (Yτ )3  ,                                                (8)
+                                                                     
+
+                                                 (Ye )2 (Yµ )2 (Yτ )2
+
+where we omit the τc dependency for clarity, and vd stands for hHd i. Plugging in the specific shapes
+of the modular forms given in Eqs. (4a)-(4c) we arrive at a diagonal charged-lepton mass matrix when
+τC = ω:                                                   
+                                                   ye 0 0
+                                        M l = v d  0 yµ 0  .                                    (9)
+                                                          
+
+                                                    0 0 yτ
+    In this model, the hierarchical masses of the charged-leptons are not addressed. In order to naturally
+deal with this issue, we present two modifications of this model in the Appendix C, where a weighton
+is responsible for the hierarchy of the masses, without affecting the remaining predictions of the model.
+
+2.3      Neutrinos
+We now turn to the Majorana mass terms for the neutrinos, NAC and NBC . From Table 1, we see that
+NAC NAC as well as NBC NBC are S4A × S4B × S4C singlets. As such, we just need to cancel out the weight
+with a singlet Yukawa form. From [7, 31] 4 we see that the Yukawa modular forms of weight 4 do have
+a singlet representation, needed for the MA (τA ) term. Due to the properties of the modular terms,
+this implies that there is also a singlet modular form of weight 8, required for MB (τB ). Conversely, as
+NAC NBC transforms non-trivially under both S4A and under S4B , there are no one-dimensional modular
+forms of weight 2 and the respective term is forbidden by the symmetries, and the RH neutrino mass
+matrix is diagonal:                                              !
+                                               MA (τA )    0
+                                        MR =                       .                                (10)
+                                                   0    MB (τB )
+   4
+    Although we use a different basis, the assignments of the representations are identical,
+                                                                                            as can be seen by the weight
+                                                                                         (2)     (2)
+2 modular forms. Furthermore, we have explicitly checked that the tensor product of Y30 ⊗ Y30           does not vanish for
+                                                                                                      1
+the relevant τA nor any of τB . This ensures a non-zero MA and MB .
+
+
+                                                            5
+   Finally, we need to check the shape of the Dirac mass matrices. Given the VEVs for the bi-triplets
+ΦAC , ΦBC , the tensor products after SSB will mimic those of the usual S4 (the diagonal S4 preserved
+by the bi-triplets symmetry breaking), as explained in [10–13]. This feature is preserved also in the
+weighton versions of the model, that are using S40 . The Dirac mass matrix is then given by:
+                                                                
+                                                   (YA )1 (YB )1
+                                      MD = vu (YA )3 (YB )3  ,                                 (11)
+                                                                
+
+                                                   (YA )2 (YB )2
+where, as usual, vu denotes the Hu VEV, and the 2 × 3 structure comes from the CSD with just two
+RH neutrinos. Choosing specific stabilisers for the two remaining moduli fields, we can achieve a new
+                                  √
+CSD(3.45) structure with n = 1 + 6:
+                                             
+                                0       b
+                                          √                3    i        3     i
+                    M D = vu  a b 1 + 6  ,          τA = − + , τB = + .                         (12)
+                             
+                                          √                 2 2           2 2
+                               −a b 1 − 6
+                                                            √
+We can similarly achieve the case CSD(−1.45) with n = 1 − 6 already discussed in [8]:
+                                            
+                               0      b
+                                         √                3   i           1      i
+                   MD = v u  a b 1 − 6  ,          τA = − + , τB = − + .                        (13)
+                            
+                                         √                 2 2             2 2
+                              −a b 1 + 6
+   The type-I seesaw mechanism will lead to an effective mass matrix for the light neutrinos:
+                                     2
+                                                       b2 n               b2 (2 − n)
+                                                                                          
+                                       b
+                                    M                 MB                     MB          
+                                     B                                                   
+                                                    2      2  2        2       2
+                                                                                          
+                       −1    T    2
+                                                  a       b n        a        b n(2 − n) 
+          mν = MD · MR · MD = vu  .                   +           −       +              ,       (14)
+                                                 MA       MB        MA           MB      
+                                                                                          
+                                                                                         
+                                                                    a 2       2       2
+                                                                              b (2 − n) 
+                                        .               .                 +
+                                                                    MA            MB
+              √                   √
+where n = 1 + 6 ≈ 3.45 or n = 1 − 6 ≈ −1.45.
+
+2.4   Analytic results
+The effective mass matrix for the light neutrinos can be split into two contributions,
+                                                                                 
+                                 0  0   0                     1       n      2 − n
+                       v2                       v2
+                mν = u |a|2 0 1 −1 + u |b|2 eiβ  n                 n2    n(2 − n) .            (15)
+                                                                                 
+                      MA                       MB
+                                 0 −1 1                    2 − n n(2 − n) (2 − n)2
+It is worth noting that the above neutrino mass matrix in the diagonal charged lepton mass basis is
+                                                        |a|2               2
+                                                                      2 |b| , one phase β and a discrete
+determined effectively by two real parameters, ma = vu2 M    , mb = v u M
+                   √                                      A               B
+choice of n = 1 ± 6. For a given choice of n, the remaining three real parameters determine all the
+parameters in the neutrino sector, namely all the neutrino masses and the entire PMNS matrix.
+    These two terms above can be simultaneously block-diagonalized by the following Tri-bimaximal
+mixing matrix,                                q q             
+                                            − 2   1
+                                                      0
+                                            q 3 q3 q 
+                                            1    1     1 ,
+                                    UTBM =  6    3
+                                                                                                   (16)
+                                                     q2 
+                                                           
+                                           q q
+                                              1   1      1
+                                              6   3 −    2
+
+
+                                                   6
+leading to
+                                                                                  
+                                            000                 0   0          0
+                                        vu2         v 2                    √
+         m0ν = UTBM
+                T
+                    · mν · UTBM =    |a|2 0 0 0 + u |b|2 eiβ 0   3        6(n − 1) .                             (17)
+                                                                                  
+                                  MA               MB             √
+                                            002                 0 6(n − 1) 2(n − 1)2
+
+We diagonalize the remaining (2, 2) block through the matrix
+                                                             
+                                             1     0     0
+                                      Uα = 0     cα   eiγ sα  ,                                                    (18)
+                                                             
+
+                                             0 −e−iγ sα cα
+
+such that
+                                       UαT · m0ν · Uα = diag(0, m1 , m2 ).                                           (19)
+
+To ensure that m1 , m2 are real and positive, we use the phase matrix, Pν :
+
+                           (UTBM Uα Pν )T mν (UTBM Uα Pν ) = diag(0, |m1 |, |m2 |),                                  (20)
+
+with                                  r                                         
+                                           2        cα                  sα
+                                                                     iγ √
+                                       −           √               e
+                                     r 3
+                                                     3                   3                    
+                                                                                   1 0 0
+                                      1 cα
+                                                      −iγ sα    cα       iγ sα  
+                                                                                 
+            Uν ≡ (UTBM Uα Pν ) =                                                      iφ2 0  .
+                                      6 √ − e √ √ + e √  · 0 e                                       (21)
+                                                3           2     2           3            iφ
+                                                                                    0 0 e      3
+                                     r
+                                      1 c                s      c           s 
+                                             √α + e−iγ √α − √α + eiγ √α
+                                         6      3           2      2           3
+   As this is effectively a 2 × 2 diagonalization, it is possible to find analytical relations for α. Namely,
+by requiring a vanishing UαT m0ν Uα 23 element we find [22]:
+                                     
+
+                                                    2y
+                            t ≡ tan 2α =                         ,                                                   (22)
+                                         z cos (ϕ − γ) − x cos γ
+                                            z sin ϕ
+                                 tan γ =             ,          with      ϕ = φz − β,                                (23)
+                                         x + z cos ϕ
+where we defined                                                  
+                                                      0 0      0
+                                              m0ν = 0 xeiβ yeiβ  ,                                                 (24)
+                                                                  
+
+                                                      0 yeiβ zeiφz
+with
+                    √                                                                   |a|2                |b|2
+  x = 3mb ,    y=       6(n − 1)mb ,   z = |2(ma + eiβ (n − 1)2 mb )| ,      ma = vu2        ,   mb = vu2        .   (25)
+                                                                                        MA                  MB
+     To relate this to the PMNS matrix in its standard parametrization, we must also take into account
+the charged-lepton rotation. In our specific realisation, the modular representations of the charged-
+leptons were chosen in such a way that its mass matrix is already diagonal. As such, the LH rotation
+is, in general, a diagonal phase matrix
+                                                              
+                                                 eiδe 0 0
+                                        U` =  0 eiδµ 0  ,                                       (26)
+                                                              
+
+                                                  0 0 e   iδ τ
+
+
+
+
+                                                         7
+which can be used to match the standard parametrization [32]5 :
+                                                                                              
+                              c12 c13                    s12 c13           s13 e−iδ     eiη1 0 0
+         UPMNS = −s12 c23 − c12 s13 s23 eiδ c12 c23 − s12 s13 s23 eiδ c13 s23  ·  0 eiη2 0 ,                     (27)
+                                                                                              
+
+                      s12 s23 − c12 s13 c23 eiδ −c12 s23 − s12 s13 c23 eiδ c13 c23       0 0 1
+
+which has the measured mixing angles and CP-violating phase, and sij (cij ) denotes sin θij (cos θij ).
+   Now, we can relate our Unitary matrix Uν to UPMNS and find out the relations between the measured
+neutrino data, and our model’s parameters. The resulting relations are
+                                                         s    r
+                                          sin α       1             1
+                                sin θ13 = √ = √           1−             ,                           (28)
+                                             3         6          1 + t2
+                                          cos α       1 p
+                               tan θ12 = √ = √             1 − 3 sin2 θ13 ,                          (29)
+                                             2          2
+                                          |1 + α |
+                               tan θ23 =            ,                                                (30)
+                                          |1 − α |
+
+where                                        r       r        √
+                                       2 iγ             2 iγ 1 + t2 − 1
+                                α =     e tan α =        e             .                        (31)
+                                       3                3           t
+   Note that the mixing angles depend only on two parameters, with θ13 and θ12 depending only on t.
+Since the mixing is unaffected by an overall factor, we can factorise mb in Eq. (24), leading to
+                                                                 
+                                                  0 0         0
+                                      m0ν = mb 0 x0 eiβ y 0 eiβ  ,                             (32)
+                                                                 
+                                                     0 iβ
+                                                  0 ye ze z 0  iφ
+
+
+where
+                                          √
+                                                                                   
+                                                                    1
+                        x0 = 3,     y 0 = 6(n − 1),        z0 = 2     + eiβ (n − 1)2 ,                               (33)
+                                                                    r
+                                                       
+                                        1                           mb
+                            φz = arg      + eiβ (n − 1)2 ,     r=      ,                                             (34)
+                                        r                           ma
+
+where we note how φz and z 0 depend on r and β. For fixed n, the mixing angles themselves will depend
+solely on r and β.
+    To obtain the neutrinos masses, we proceed as in [22] by taking the trace and determinant of the
+hermitian combination Hν0 = m0ν † m0ν , and equating it to the sum and product of the squared masses,
+respectively. Given that the LS paradigm forcibly leads to a massless light neutrino and thus, to Normal
+Ordering, the obtained masses can be readily equated to the ∆m221 and ∆m231 observables. Defining the
+combinations of parameters, that depend on those of Eqs. (23) and (33)-(34),
+
+                           m2b  0 2         2      2
+                                                      
+                        Σ≡      x + 2y 0 + z 0 ,                                                                     (35)
+                           2
+                           m2b
+                               q
+                      δM ≡      x0 2 (4y 0 2 − 2z 0 2 ) + x0 4 + 8x0 y 0 2 z 0 cos ϕ + 4y 0 2 z 0 2 + z 0 4 ,        (36)
+                           2
+   5
+    Indeed, the RH fields rotate away the possible phases of Ml and, as such, when we write down mν we are already in
+a basis where Ml is diagonal and positive. The LH rotation was used to enforce the reality of a. In general, this won’t be
+the basis where the light neutrino masses are real. Ul is then required to rotate into the standard parametrization basis.
+
+
+                                                                8
+then
+
+                                                                 ∆m221 = m22 = Σ − δM,                                       (37)
+                                                                 ∆m231 = m23 = Σ + δM,                                       (38)
+
+which are functions of r and β, and with the overall factor given by mb , which cancels out in the ratio.
+As such, ∆m221 /∆m231 , the 3 mixing angles, and the CP-phase are all functions of just two effective
+parameters.
+   The CP-phase of the PMNS matrix, as well as the physical Majorana phase (since there is one
+massless neutrino, only η2 of Eq. (27) is physical6 ) can be extracted through careful combinations of
+the elements [33], and lead to
+                                           p                            
+                      δ = −arg sign(t)eiβ 4      t2 + 1 − 1 + −2 + 3e2iγ t2 ,                       (39)
+                                          η2 = (−γ − δ − (φ3 − φ2 )) .                                                       (40)
+
+2.5    Numerical analysis
+Using the analytical expressions, we plot the allowed experimental ranges for the lepton mixing pa-
+rameters in the (r, β) plane. We present both the case where τB = (3 + i)/2 and τB = (−1 + i)/2,
+corresponding to the modular forms of Eqs (2) and (3). The results shown correspond to the NuFit 5.1
+values [34, 35] without SK atmospheric data in Figure 1 and with SK atmospheric data in Figure 2. We
+reproduce the ranges used in Table 3. In both Figures, the top row displays the 3σ ranges, the bottom
+                                               √                                          √
+row the 1σ ranges, the left column the n = 1 + 6 case and the right column the n = 1 − 6 case 7 .
+
+                                                  without SK atmospheric data               with SK atmospheric data
+                                                  bfp ±1σ          3σ range               bfp ±1σ          3σ range
+                                sin2 θ12         0.304+0.013
+                                                      −0.012         0.269 → 0.343       0.304+0.012
+                                                                                              −0.012       0.269 → 0.343
+                                      ◦
+                                θ12 /             33.44+0.77
+                                                       −0.74         31.27 → 35.86       33.45+0.77
+                                                                                              −0.75        31.27 → 35.87
+
+                                sin2 θ23         0.573+0.018         0.405 → 0.620       0.450+0.019       0.408 → 0.603
+              Normal Ordering
+
+
+
+
+                                                      −0.023                                  −0.016
+
+                                θ23 /◦             49.2+1.0
+                                                       −1.3           39.5 → 52.0         42.1+1.1
+                                                                                              −0.9          39.7 → 50.9
+
+                                sin2 θ13       0.02220+0.00068
+                                                      −0.00062     0.02034 → 0.02430   0.02240+0.00062
+                                                                                              −0.00062   0.02060 → 0.02435
+                                      ◦
+                                θ13 /             8.57+0.13
+                                                      −0.12           8.20 → 8.97         8.62+0.12
+                                                                                              −0.12         8.25 → 8.98
+
+                                δ/◦                194+52
+                                                      −25             105 → 405            230+36
+                                                                                              −25           144 → 350
+
+                                 ∆m221
+                                                  7.42+0.21
+                                                      −0.20           6.82 → 8.04         7.42+0.21
+                                                                                              −0.20         6.82 → 8.04
+                                10−5 eV2
+                                  ∆m23`
+                                                +2.515+0.028
+                                                      −0.028       +2.431 → +2.599      +2.510+0.027
+                                                                                              −0.027     +2.430 → +2.593
+                                10−3 eV2
+
+             Table 3: Normal Ordering NuFit 5.1 values [34, 35] for the neutrino observables.
+                                                                                √              √
+    We note the significant differences between the two possibilities n = 1 + 6 and n = 1 − 6. This
+corresponds to a change of sign in the effective parameter t, which does not affect the predictions for
+r, θ13 , θ12 , but does affect the prediction for θ23 and δ. This can be understood as the change of sign
+   6
+     This is made clear when computing mee . Alternatively, we can always rotate ν1 to absorb η1 , but this will not influence
+the second and third columns.
+   7
+                            √
+     The results for n = 1 − 6 match the results of [8], as expected.
+
+
+                                                                            9
+                                        θ12     θ23     θ13      m22 /m23        δ
+
+               0.20                                             0.20
+
+
+
+
+               0.15                                             0.15
+
+
+
+
+               0.10                                             0.10
+           r
+
+
+
+
+                                                            r
+               0.05                                             0.05
+
+
+
+
+               0.00                                             0.00
+                  0.0    0.5      1.0     1.5         2.0          0.0           0.5   1.0   1.5   2.0
+                                 β/π                                                   β/π
+               0.20                                             0.20
+
+
+
+
+               0.15                                             0.15
+
+
+
+
+               0.10                                             0.10
+           r
+
+
+
+
+                                                            r
+
+
+
+
+               0.05                                             0.05
+
+
+
+
+               0.00                                             0.00
+                  0.0    0.5      1.0     1.5         2.0          0.0           0.5   1.0   1.5   2.0
+                                 β/π                                                   β/π
+
+Figure 1: Allowed 3σ (top) and 1σ (bottom) experimental ranges in the (r, β) plane using NuFit 5.1
+                                                  √                                 √
+values without SK atmospheric data for the n = 1 + 6 case (left) and for the n = 1 − 6 case (right).
+The red circle indicates the best fit region.
+
+
+corresponds to changing from the tangent to a cotangent in the θ23 expression (30), and for δ (39) to
+adding π.
+    While qualitatively both possibilities are similarly successful in reproducing the experimental data
+at 3σ, it is visible from the plots how the 1σ range clearly favours different cases. It is worth emphasising
+how the new case we are considering is able to fit all observables at 1σ, with the exception of θ12 , for
+which the 1σ contour is just slightly above the intersection of all other observables, which include the
+very narrow contours from θ13 and from the mass ratio. To better quantify this we define
+                                                                            !2
+                                          2
+                                                X      xpred
+                                                        i    − xexp
+                                                                i
+                                        χ =                                                              (41)
+                                                             σi
+                                                 i
+                                                             √
+and list the respective χ2 values in Table 4. For the n = 1 + 6 case, χ2 = 1.87 can be obtained. Table 4
+
+
+
+
+                                                        10
+                                        θ12      θ23     θ13      m22 /m23   δ
+
+               0.20                                              0.20
+
+
+
+
+               0.15                                              0.15
+
+
+
+
+               0.10                                              0.10
+           r
+
+
+
+
+                                                             r
+               0.05                                              0.05
+
+
+
+
+               0.00                                              0.00
+                  0.0    0.5     1.0      1.5          2.0          0.0      0.5   1.0   1.5   2.0
+                                 β/π                                               β/π
+               0.20                                              0.20
+
+
+
+
+               0.15                                              0.15
+
+
+
+
+               0.10                                              0.10
+           r
+
+
+
+
+                                                             r
+
+
+
+
+               0.05                                              0.05
+
+
+
+
+               0.00                                              0.00
+                  0.0    0.5     1.0      1.5          2.0          0.0      0.5   1.0   1.5   2.0
+                                 β/π                                               β/π
+
+                                                                                                     √
+Figure 2: As in Figure 1 but using the NuFit 5.1 values with SK atmospheric data. Left: n = 1 +          6,
+               √
+right: n = 1 − 6, top: 3σ, bottom: 1σ.
+
+also gives the predictions for mee for the best-fit point in each case, where [32]:
+                                                        X
+                                                                2
+                                              mee =            Uei mi ,                              (42)
+                                                         i
+
+which, in our case (since we are working in a basis where the charged-leptons are already diagonal,
+positive, and ordered) can be extracted simply from
+
+                                                mee = (mν )1,1 .                                     (43)
+
+From Eq. (14), we can see that this is identically mb .
+
+
+3    Conclusion
+In this paper, we have constructed the first complete model of the Littlest Modular Seesaw (LMS),
+                   √
+based on CSD(1 − 6) ≈ CSD(−1.45), within a consistent framework based on multiple modular
+
+                                                         11
+                       Goodness of fit against NuFit 5.1 values without SK atmospheric data
+             n        χ2     r      β/π mb /10−3 m22 /10−5 m23 /10−3           θ12    θ23   θ13       δ
+              √
+           1+ 6     29.47 0.076 1.26          2.33        7.19       2.53     34.29 43.06 8.78       262
+              √
+           1− 6      4.96  0.073 0.76         2.23        7.45       2.51     34.34 48.26 8.55       284
+                         Goodness of fit against NuFit 5.1 results with SK atmospheric data
+             n        χ2      r     β/π mb /10−3 m22 /10−5 m23 /10−3            θ12     θ23   θ13     δ
+              √
+           1+ 6      1.87   0.074 1.24         2.30       7.42         2.51   34.33 42.03     8.62   257
+              √
+           1− 6     25.79 0.077 0.74           2.33       7.15         2.52   34.28 46.76     8.82   277
+
+                                                      √                √
+Table 4: Our χ2 values for the different cases n = 1 + 6 and n = 1 − 6. Note that from Eq. (14) and
+the definition Eq. (25), the output parameter mee is directly equal to the input parameters mb .
+
+                                                                                   √
+symmetries. We also proposed a new related possibility based on CSD(1 + 6) ≈ CSD(3.45). In
+each case, three S4 modular symmetries are introduced, each with their respective modulus field at a
+distinct stabilizer, leading to three separate residual subgroups, thus dispensing with vacuum alignment
+mechanisms. Of the three moduli, two are responsible implementing the viable Littlest Seesaw leading
+to Trimaximal 1 mixing, which correlates non-trivially with the observed ratio of neutrino masses. The
+remaining modulus guarantees the charged lepton mass matrix is diagonal in the same basis, preserving
+the predictive power of the model. The result, in the symmetry basis, is a diagonal charged lepton mass
+matrix and a LMS scenario of a particular kind.
+    Using a semi-analytical approach, we performed a χ2 analysis of each case case and showed that good
+agreement with neutrino oscillation data is obtained, for both possible octants of atmospheric angle,
+including predictive relations between the leptonic mixing angles and the ratio of light neutrino masses,
+which non-trivially agree with the experimental values. It is noteworthy that in this very predictive
+setup, all the models fit the experimental data very well, depending on the choice of stabilizers and data
+set, in one case to within approximately 1σ. This is a remarkable achievement, given that the neutrino
+mass matrix in the diagonal charged lepton mass basis is determined effectively by two real parameters,
+                                                                         √
+ma , mb and one phase β together with a discrete choice of n = 1 ± 6. For a given choice of n, the
+remaining three real parameters determine all the parameters in the neutrino sector, namely all the
+neutrino masses and the entire PMNS matrix.
+    By extending the model to include a weighton and the double cover group Γ04 ≃ S40 , we are able to
+also account for the hierarchy of the charged leptons using modular symmetries, without altering the
+neutrino predictions.
+    In summary, we have presented an extremely economical model of leptonic masses and mixing, by
+combining multiple modular symmetries with the littlest seesaw, and optionally adding a weighton. The
+latter accounts elegantly for the observed hierarchy of the lepton masses without the need for additional
+Froggatt-Nielsen style symmetries.
+    We argue that this is a minimal model of leptonic mixing, as we do not count the moduli as free
+continuous parameters given that we take them as stabilizers. As such, we have 3 real parameters in
+the charged lepton sector to fit the 3 masses, 1 real parameter that governs the overall neutrino mass
+scale, and just 2 effective parameters (the ratio r = mb /ma and the phase β) which fit the remaining
+observables: the neutrino mass ratio, the 3 PMNS mixing angles, the Dirac CP phase and a Majorana
+phase. The lightest neutrino mass is predicted to be zero and the PMNS phases are predicted in terms
+of the other observables. Within this predictive setup we are able to fit all the neutrino oscillation data
+to within approximately 1σ.
+
+
+                                                       12
+Acknowledgements
+IdMV acknowledges funding from Fundação para a Ciência e a Tecnologia (FCT) through the con-
+tract UID/FIS/00777/2020 and was supported in part by FCT through projects CFTP-FCT Unit 777
+(UID/FIS/00777/2019), PTDC/FIS-PAR/29436/2017, CERN/FIS-PAR/0004/2019 and CERN/FIS-
+PAR/0008/2019 which are partially funded through POCTI (FEDER), COMPETE, QREN and EU.
+The work of ML is funded by FCT Grant No.PD/BD/150488/2019, in the framework of the Doctoral
+Programme IDPASC-PT. SFK acknowledges the STFC Consolidated Grant ST/L000296/1 and the Eu-
+ropean Union’s Horizon 2020 Research and Innovation programme under Marie Sklodowska-Curie grant
+agreement HIDDeN European ITN project (H2020-MSCA-ITN-2019//860881-HIDDeN).
+
+
+A       Group Theory of S4
+In this appendix we summarize some relevant group theoretical details of S4 (see [10] and references
+therein). The products of irreps follows:
+
+                               10 ⊗ 10 = 1, 10 ⊗ 2 = 2, 10 ⊗ 3 = 30 , 10 ⊗ 30 = 3,
+                                  2 ⊗ 2 = 1 ⊕ 10 ⊕ 2, 2 ⊗ 3 = 2 ⊗ 30 = 3 ⊕ 30 ,
+                         3 ⊗ 3 = 30 ⊗ 30 = 1 ⊕ 2 ⊕ 3 ⊕ 30 , 3 ⊗ 30 = 10 ⊕ 2 ⊕ 3 ⊕ 30 .                     (44)
+
+      In the basis we are using, the representation matrices for T , S and U are shown in Table 5.
+
+                                           ρ(T )              ρ(S)                  ρ(U )
+                                  1          1                  1                     1
+                                  10         1 !                1 !                  −1 !
+                                           ω 0                1 0                   0 1
+                                  2
+                                           0 ω2               0 1                   1 0
+                                                                               
+                                         1 0 0             −1 2 2             1 0 0
+                                                       1 
+                                  3     0 ω2 0       3  2 −1 2          0 0 1
+                                                                                
+
+                                       0 0 ω            2 2 −1           0 1 0 
+                                         1 0 0             −1 2 2              1 0 0
+                                  30    0 ω2 0 
+                                                       1 
+                                                            2 −1 2         −0 0 1
+                                                                                 
+                                                       3 
+                                         0 0 ω              2 2 −1             0 1 0
+
+
+         Table 5: In the basis used, the representation matrices for T , S and U , with ω = e2πi/3 .
+
+
+      In this basis, the product of 3 dimensional irreps a and b:
+
+                 (ab)1i = a1 b1 + a2 b3 + a3 b2 ,
+                  (ab)2 = (a2 b2 + a1 b3 + a3 b1 , a3 b3 + a1 b2 + a2 b1 )T ,
+                 (ab)3i = (2a1 b1 − a2 b3 − a3 b2 , 2a3 b3 − a1 b2 − a2 b1 , 2a2 b2 − a3 b1 − a1 b3 )T ,
+                 (ab)3j = (a2 b3 − a3 b2 , a1 b2 − a2 b1 , a3 b1 − a1 b3 )T ,                              (45)
+
+for
+
+                                   1i = 1 , 3i = 3 , 3j = 30 for a ∼ b ∼ 3 , 30 ,
+                                   1i = 10 , 3i = 30 , 3j = 3 for a ∼ 3 , b ∼ 30 .                         (46)
+
+                                                             13
+    The expressions for the product of 2 dimensional irreps a = (a1 , a2 )T and b = (b1 , b2 )T are:
+
+                   (ab)1 = a1 b2 + a2 b1 ,   (ab)10 = a1 b2 − a2 b1 ,   (ab)2 = (a2 b2 , a1 b1 )T .            (47)
+
+
+B     Stabilizers and Residual symmetry
+In the basis we work in, we can make the following mapping of modular generators [10]:
+
+                                S = Tτ2 ,      T = Sτ Tτ ,      U = Tτ Sτ Tτ2 Sτ ,                             (48)
+
+where Sτ and Tτ are the usual modular generators of ΓN :
+                                             !                               !
+                                         0 1                            11
+                                 Sτ =          ,     Tτ =                                                      (49)
+                                        −1 0                            01
+
+which act on the modulus field as
+                                                                       !
+                                             aτ + b                a b
+                                        γτ =        ,        γ=          .                                     (50)
+                                             cτ + d                c d
+
+With the requirement that τ = τ + 4, which must hold true for Γ4 , we can compute the corresponding
+γ for U and SU [10]:                       !                        !
+                                      1 −1                    5 −3
+                             γ(U ) =         ,    γ(SU ) =            .                        (51)
+                                      2 −1                    2 −1
+
+Now, due to Tτ4 = 1, the choice of γ(g) is not unique. Indeed, any element of S4 , γ(g):
+                                         !
+                                     a b
+                           γ(g) =          ,    ad − bc = 1, a, b, c, d ∈ Z,                                   (52)
+                                     c d
+
+is equivalent to
+                                          !
+                         4k a + a 4kb + b
+          γ 0 (g) = (±1)                    ,        4ka kd + akd + dka = 4kb kc bkc + ckd ,          kx ∈ Z   (53)
+                         4kc + c 4kd + d
+
+where the constraint comes from requiring that γ 0 (g) also satisfies ad − bc = 1.
+   By choosing the following sets of integers, we arrive at equivalent representations of the γ(U ) and
+γ(SU ) matrices:
+                                         !
+                                    1 −1
+                       γ1 (U ) =              ≡ γ(U ),                                              (54)
+                                    2 −1
+                                         !
+                                  −3 −5
+                       γ2 (U ) =             , ka = −1 kb = −1 kc = 0 kd = 1,                       (55)
+                                   2 3
+                                         !
+                                  −1 −1
+                      γ1 (SU ) =             , ka = −1 kb = 1 kc = −1 kd = 0,                       (56)
+                                   2 1
+                                        !
+                                   −3 5
+                      γ2 (SU ) =           ,    ka = −2 kb = 2 kc = −1 kd = 1.                      (57)
+                                   −2 3
+
+
+                                                        14
+Using these matrices, it is straightforward to show that
+                                                               1+i
+                                      γ1 (U )τA = τA ,   τA =                                       (58)
+                                                                2
+                                                               −3 + i
+                                      γ2 (U )τA0 = τA0 , τA0 =                                      (59)
+                                                                 2
+                                                               −1 + i
+                                    γ1 (SU )τB = τB , τB =                                          (60)
+                                                                 2
+                                                               3+i
+                                    γ2 (SU )τB = τB , τB =          .                               (61)
+                                                                2
+In other words, τA and τA0 are stabilisers of the modular generator U , and that τB (either version) is a
+stabiliser of the modular generator SU in our chosen basis.
+    To further corroborate that the stabilisers are leaving an unbroken subgroup, we can check that the
+respective modular forms are eigenvectors of the appropriate representation matrices. From Appendix A,
+we have
+                                                                                      
+                    −1 2 2                             100                        1 −2 −2
+                 1                                                           1
+       ρ30 (S) =  2 −1 2  ,          ρ30 (U ) = − 0 0 1 ,      ρ30 (SU ) = −2 −2 1  ,         (62)
+                                                                                        
+                 3                                                            3
+                     2 2 −1                            010                       −2 1 −2
+from which is straightforward to arrive at
+                                                                         
+                        0              0                      1              1
+                                                               √             √ 
+            ρ30 (U ) · −1 = (+1) −1 ,     ρ30 (SU ) · 1 ± 6 = (−1) 1 ± 6 ,    (63)
+                                                                    
+                                                               √              √
+                         1             1                   1∓ 6           1∓ 6
+                                                                           √     √ 
+agreeing with the expected results. We note that both modular forms 1 1 ± 6 1 ∓ 6 have an
+eigenvalue −1, which is a consequence of [10]
+                                 (cτ + d)−2k = (2τSU + 1)−2k = (−1)k ,                                (64)
+                  (2)
+where k = 1 for Y30 . As such, we only preserve a residual flavour symmetry U by the modular form of
+τA , whereas the modular forms of τB only preserve a residual modular symmetry.
+
+
+C     Weighton models
+C.1    A minimal weighton model
+We now modify the model presented in the main text to include a weighton field φ. In order to preserve
+the features of the previous model (particularly the diagonal charged-lepton mass matrix) we employ
+S 0 4 modular symmetries [7] instead of S4 .
+      The assignments of the fields under the symmetries are listed in Table 6. Notice that this implemen-
+tation of the weighton is distinguished from the standard one as the weighton is assigned to non-trivial
+representations of S 0 A    0B          0C
+                       4 , S 4 , and S 4 . Due to this and the representations of the charged leptons, the
+invariant terms have the desired modular forms Yτ , Yµ and Ye respectively for the field combinations
+Lτ c , Lµc φ and Lec φ3 . This is shown (in green) in Table 7, where other possibilities are not invariant.
+      Since there are no charged leptons with weights under S 0 A,B
+                                                                4 , the charged-leptons Yukawa modular
+                                   0 A,B
+forms must be singlets under S 4 with weight 0 under these symmetries.
+      By having chosen the weighton to have a positive weight under S 0 C  4 , there are no additional con-
+tributions beyond the leading order ones, as the Yukawa modular forms also have positive weight. An
+alternative solution, where the weighton has a negative weight under S 0 C4 , is presented in Appendix C.2.
+
+
+                                                    15
+                             A           B          C
+             Field     S04           S04        S04       2kA     2kB      2kC
+                                                                                                            A         B            C
+             L              1           1         3       0       0        0        Yuk/Mass              S04      S04       S04          2kA        2kB       2kC
+             ec             1̂          1̂        10      0       0       −12       Ye (τC )              1         1          30           0         0         6
+             µc            1̂0         1̂0        10      0       0       −6        Yµ (τC )              1         1          30           0         0         4
+             τc             1           1         10      0       0       −2        Yτ (τC )              1         1          30           0         0         2
+             NA c
+                           10           1         1       −4      0        0        YA (τA )              30        1          1            4         0         0
+             NB c
+                            1          10         1       0       −2       0        YB (τB )              1         30         1            0         2         0
+             ΦAC            3           1         3       0       0        0        MA (τA )              1         1          1            8         0         0
+             ΦBC            1           3         3       0       0        0        MB (τB )              1         1          1            0         4         0
+             φ              1̂          1̂        1̂      0       0       +2
+
+                      Table 6: Assignments of fields for the weighton version of the model.
+
+                                         φ0                       φ1                      φ2                       φ3                           φ4
+                    Lec           1̂0 , 1̂0 , 3̂0−12      (10 0 , 10 0 , 3−10 )    1̂00 , 1̂00 , 3̂−8      (10 , 10 , 30 −6 )           1̂0 , 1̂0 , 3̂0−4
+                                                                                                                                                         
+
+                    Lµc            1̂00 , 1̂00 , 3̂−6      (10 , 10 , 30−4 )       1̂0 , 1̂0 , 3̂0−2       (10 0 , 10 0 , 30 )          1̂00 , 1̂00 , 3̂+2
+                                                                                                                                                         
+
+                    Lτ c         (10 , 10 , 30 −2 )          1̂0 , 1̂0 , 3̂00     (10 0 , 10 0 , 3+2 )      1̂00 , 1̂00 , 3̂+4         (10 , 10 , 30 +6 )
+                                                                                                                              
+
+
+Table 7: Irreps of the leptonic tensor products with different powers of the weighton. The invariant
+combinations are highlighted in green.
+
+
+C.2     An alternative weighton model
+In this subsection we provide an alternative weighton model, that does not require assigning large
+modular weights to the charged lepton fields.
+    This allows fields (in particular charged lepton fields) to be assigned as distinct non-trivial singlets
+of the underlying modular symmetries, as shown in Table 8.
+                             A           B          C
+             Field     S04           S04        S04       2kA     2kB      2kC
+                                                                                                            A         B            C
+             L              1           1         3        0      0         0       Yuk/Mass              S04     S04        S04          2kA        2kB       2kC
+             ec             1̂          1̂        10      0       0         0       Ye (τC )              1         1          3   0
+                                                                                                                                            0         0         6
+             µc            1̂0         1̂0        10       0      0        −2       Yµ (τC )              1         1          30           0         0         4
+             τc             1           1         10      0       0        −2       Yτ (τC )              1         1          30           0         0         2
+             NA c
+                           10           1         1       −4      0        0        YA (τA )              30        1          1            4         0         0
+             NB c
+                            1          10         1        0      −2       0        YB (τB )              1         30         1            0         2         0
+             ΦAC            3           1         3        0      0         0       MA (τA )              1         1          1            8         0         0
+             ΦBC            1           3         3        0      0         0       MB (τB )              1         1          1            0         4         0
+             φ              1̂          1̂        1̂       0      0        −2
+
+             Table 8: Assignments of fields for the alternative weighton version of the model.
+
+    Table 9 shows the assignments of the different field combinations and clarifies how the non-trivial
+singlet choices of the charged leptons allow only one coupling at leading order of powers of φ, with
+the next leading order term appearing only with the insertion of additional φ4 8 . We estimate this
+suppression factor should to be around 10−5 by assuming O(1) couplings for the charged leptons 9 .
+                                                             C
+   8
+     Since the weighton is charged under S 0 4 , and the 1D irreps have at most r4 = 1, there will always be corrections to
+the leading terms with 4 more weighton insertions. This is avoided by taking the weighton model of Appendix C.1.
+   9
+     Namely, we take hφi/M =  = 6.5 × 10−2 , to have mµ ∼ 0.92  mτ and me ∼ 1.08 3 mτ .
+
+
+
+
+                                                                                   16
+                             φ0                        φ1                          φ2                        φ3                           φ4
+      Lec               1̂0 , 1̂0 , 3̂00      (10 0 , 10 0 , 3−2 )           1̂00 , 1̂00 , 3̂−4     (10 , 10 , 30 −6 )              1̂0 , 1̂0 , 3̂0−8
+                                                                                                                                                    
+
+      Lµc             1̂00 , 1̂00 , 3̂−2        (10 , 10 , 30−4 )           1̂0 , 1̂0 , , 3̂0−6     (10 0 , 10 0 , 3−8 )           1̂00 , 1̂00 , 3̂−10
+                                                                                                                                                     
+
+      Lτ c           (10 , 10 , 30 −2 )           1̂0 , 1̂0 , 3̂0−4        (10 0 , 10 0 , 3−6 )       1̂00 , 1̂00 , 3̂−8         (10 , 10 , 30 −10 )
+                                                                                                                        
+              c
+                     (30 −4 , 10 , 10 )         3̂0−4 , 1̂0 , 1̂−2        (3−4 , 10 0 , 10 −4 )      3̂−4 , 1̂00 , 1̂0−6        (30 −4 , 10 , 1−8 )
+                                                                                                                         
+      LΦAC NA
+              c
+                     (10 , 30 −2 , 10 )         1̂0 , 3̂0−2 , 1̂−2        (10 0 , 3−2 , 10 −4 )      1̂00 , 3̂−2 , 1̂0−6        (10 , 30 −2 , 1−8 )
+                                                                                                                         
+      LΦBC NB
+        c  c
+                                                                          (10 −8 , 10 0 , 10 −4 )    1̂0−8 , 1̂00 , 1̂0−6
+                                                                                                                         
+      NA NA          (1−8 , 10 , 10 )           1̂−8 , 1̂0 , 1̂−2                                                                (1−8 , 10 , 1−8 )
+        c  c
+                                                                          (10 0 , 10 −4 , 10 −4 )    1̂00 , 1̂0−4 , 1̂0−6
+                                                                                                                         
+      NB  NB         (10 , 1−4 , 10 )           1̂0 , 1̂−4 , 1̂−2                                                                (10 , 1−4 , 1−8 )
+        c  c
+                    (10 −4 , 10 −2 , 10 )     1̂0−4 , 1̂0 −2 , 1̂−2       (1−4 , 1−2 , 10 −4 )      1̂−4 , 1̂−2 , 1̂0−6        (10 −4 , 10 −2 , 1−8 )
+                                                                                                                          
+      NA NB
+        c       c
+                                                                          (30 −8 , 10 0 , 30 −4 )    3̂0−8 , 1̂00 , 3̂0−6
+                                                                                                                         
+      NA  ΦAC NA     (3−8 , 10 , 30 )           3̂−8 , 1̂0 , 3̂−2                                                                (3−8 , 10 , 3−8 )
+        c       c
+                                                                          (30 0 , 10 −4 , 30 −4 )    3̂00 , 1̂0−4 , 3̂0−6
+                                                                                                                         
+      NB ΦAC NB      (30 , 1−4 , 30 )           3̂0 , 1̂−4 , 3̂−2                                                                (30 , 1−4 , 3−8 )
+        c       c
+                    (30 −4 , 10 −2 , 30 )      3̂0−4 , 1̂0−2 , 3̂−2       (3−4 , 1−2 , 30 −4 )      3̂−4 , 1̂−2 , 3̂0−6        (30 −4 , 10 −2 , 3−8 )
+                                                                                                                          
+      NA ΦAC NB
+        c       c
+                                                                          (10 −8 , 30 0 , 30 −4 )    1̂0−8 , 3̂00 , 3̂0−6
+                                                                                                                         
+      NA  ΦBC NA     (1−8 , 30 , 30 )           1̂−8 , 3̂0 , 3̂−2                                                                (1−8 , 30 , 3−8 )
+        c       c
+                                                                          (10 0 , 30 −4 , 30 −4 )    1̂00 , 3̂0−4 , 3̂0−6
+                                                                                                                         
+      NB ΦBC NB      (10 , 3−4 , 30 )           1̂0 , 3̂−4 , 3̂−2                                                                (10 , 3−4 , 3−8 )
+        c       c
+                    (10 −4 , 30 −2 , 30 )      1̂0−4 , 3̂0−2 , 3̂−2       (1−4 , 3−2 , 30 −4 )      1̂−4 , 3̂−2 , 3̂0−6        (10 −4 , 30 −2 , 3−8 )
+                                                                                                                          
+      NA ΦBC NB
+
+Table 9: Irreps of the leptonic tensor products with different powers of the weighton following the new
+assignments. The invariant combinations are highlighted in green.
+
+References
+ [1] S. F. King, Unified Models of Neutrinos, Flavour and CP Violation, Prog. Part. Nucl. Phys. 94
+     (2017) 217–256, [arXiv:1701.04413].
+
+ [2] Z.-z. Xing, Flavor structures of charged fermions and massive neutrinos, Phys. Rept. 854 (2020)
+     1–147, [arXiv:1909.09610].
+
+ [3] F. Feruglio and A. Romanino, Lepton flavor symmetries, Rev. Mod. Phys. 93 (2021), no. 1
+     015007, [arXiv:1912.06028].
+
+ [4] S. Ferrara, D. Lust, A. D. Shapere, and S. Theisen, Modular Invariance in Supersymmetric Field
+     Theories, Phys. Lett. B 225 (1989) 363.
+
+ [5] S. Ferrara, . D. Lust, and S. Theisen, Target Space Modular Invariance and Low-Energy Couplings
+     in Orbifold Compactifications, Phys. Lett. B 233 (1989) 147–152.
+
+ [6] F. Feruglio, Are neutrino masses modular forms?, pp. 227–266. 2019. arXiv:1706.08749.
+
+ [7] P. P. Novichkov, J. T. Penedo, and S. T. Petcov, Double cover of modular S4 for flavour model
+     building, Nucl. Phys. B 963 (2021) 115301, [arXiv:2006.03058].
+
+ [8] G.-J. Ding, S. F. King, X.-G. Liu, and J.-N. Lu, Modular S4 and A4 symmetries and their fixed
+     points: new predictive examples of lepton mixing, JHEP 12 (2019) 030, [arXiv:1910.03460].
+
+ [9] I. de Medeiros Varzielas, M. Levy, and Y.-L. Zhou, Symmetries and stabilisers in modular
+     invariant flavour models, JHEP 11 (2020) 085, [arXiv:2008.05329].
+
+[10] I. de Medeiros Varzielas, S. F. King, and Y.-L. Zhou, Multiple modular symmetries as the origin
+     of flavor, Phys. Rev. D 101 (2020), no. 5 055033, [arXiv:1906.02208].
+
+[11] S. F. King and Y.-L. Zhou, Trimaximal TM1 mixing with two modular S4 groups, Phys. Rev. D
+     101 (2020), no. 1 015001, [arXiv:1908.02770].
+
+                                                                          17
+[12] I. de Medeiros Varzielas and J. a. Lourenço, Two A4 modular symmetries for Tri-Maximal 2
+     mixing, Nucl. Phys. B 979 (2022) 115793, [arXiv:2107.04042].
+
+[13] I. de Medeiros Varzielas and J. a. Lourenço, Two A5 modular symmetries for Golden Ratio 2
+     mixing, Nucl. Phys. B 984 (2022) 115974, [arXiv:2206.14869].
+
+[14] S. J. D. King and S. F. King, Fermion mass hierarchies from modular symmetry, JHEP 09 (2020)
+     043, [arXiv:2002.00969].
+
+[15] S. F. King, Atmospheric and solar neutrinos with a heavy singlet, Phys. Lett. B 439 (1998)
+     350–356, [hep-ph/9806440].
+
+[16] S. F. King, Atmospheric and solar neutrinos from single right-handed neutrino dominance and
+     U(1) family symmetry, Nucl. Phys. B 562 (1999) 57–77, [hep-ph/9904210].
+
+[17] S. F. King, Large mixing angle MSW and atmospheric neutrinos from single right-handed neutrino
+     dominance and U(1) family symmetry, Nucl. Phys. B 576 (2000) 85–105, [hep-ph/9912492].
+
+[18] P. H. Frampton, S. L. Glashow, and T. Yanagida, Cosmological sign of neutrino CP violation,
+     Phys. Lett. B 548 (2002) 119–121, [hep-ph/0208157].
+
+[19] S. F. King, Predicting neutrino parameters from SO(3) family symmetry and quark-lepton
+     unification, JHEP 08 (2005) 105, [hep-ph/0506297].
+
+[20] S. Antusch, S. F. King, C. Luhn, and M. Spinrath, Trimaximal mixing with predicted θ13 from a
+     new type of constrained sequential dominance, Nucl. Phys. B 856 (2012) 328–341,
+     [arXiv:1108.4278].
+
+[21] S. F. King, Minimal predictive see-saw model with normal neutrino mass hierarchy, JHEP 07
+     (2013) 137, [arXiv:1304.6264].
+
+[22] S. F. King, Littlest Seesaw, JHEP 02 (2016) 085, [arXiv:1512.07531].
+
+[23] S. F. King and C. Luhn, Littlest Seesaw model from S4 × U(1), JHEP 09 (2016) 023,
+     [arXiv:1607.05276].
+
+[24] P. Ballett, S. F. King, S. Pascoli, N. W. Prouse, and T. Wang, Precision neutrino experiments vs
+     the Littlest Seesaw, JHEP 03 (2017) 110, [arXiv:1612.01999].
+
+[25] S. F. King, S. Molina Sedgwick, and S. J. Rowley, Fitting high-energy Littlest Seesaw parameters
+     using low-energy neutrino data and leptogenesis, JHEP 10 (2018) 184, [arXiv:1808.01005].
+
+[26] S. F. King, Minimal see-saw model predicting best fit lepton mixing angles, Phys. Lett. B 724
+     (2013) 92–98, [arXiv:1305.4846].
+
+[27] S. F. King, A model of quark and lepton mixing, JHEP 01 (2014) 119, [arXiv:1311.3295].
+
+[28] F. Björkeroth and S. F. King, Testing constrained sequential dominance models of neutrinos, J.
+     Phys. G 42 (2015), no. 12 125002, [arXiv:1412.6996].
+
+[29] P.-T. Chen, G.-J. Ding, S. F. King, and C.-C. Li, A New Littlest Seesaw Model, J. Phys. G 47
+     (2020), no. 6 065001, [arXiv:1906.11414].
+
+                                                  18
+[30] G.-J. Ding, S. F. King, and C.-Y. Yao, Modular S4 × SU (5) GUT, Phys. Rev. D 104 (2021), no. 5
+     055034, [arXiv:2103.16311].
+
+[31] P. P. Novichkov, J. T. Penedo, S. T. Petcov, and A. V. Titov, Modular S4 models of lepton masses
+     and mixing, JHEP 04 (2019) 005, [arXiv:1811.04933].
+
+[32] Particle Data Group Collaboration, R. L. Workman and Others, Review of Particle Physics,
+     PTEP 2022 (2022) 083C01.
+
+[33] S. Antusch, J. Kersten, M. Lindner, and M. Ratz, Running neutrino masses, mixings and CP
+     phases: Analytical results and phenomenological consequences, Nucl. Phys. B 674 (2003) 401–433,
+     [hep-ph/0305273].
+
+[34] I. Esteban, M. C. Gonzalez-Garcia, M. Maltoni, T. Schwetz, and A. Zhou, The fate of hints:
+     updated global analysis of three-flavor neutrino oscillations, JHEP 09 (2020) 178,
+     [arXiv:2007.14792].
+
+[35] “NuFit webpage.” http://www.nu-fit.org.
+
+
+
+
+                                                 19
+

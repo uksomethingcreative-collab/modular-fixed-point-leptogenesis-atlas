@@ -1,0 +1,1116 @@
+                                                        Modular flavour symmetry and orbifolds
+
+                                                                    Francisco J. de Anda‡∗ , Stephen F. King⋄†
+
+
+                                                ‡
+                                                    Tepatitlán’s Institute for Theoretical Studies, C.P. 47600, Jalisco, México,
+                                                    Dual CP Institute of High Energy Physics, C.P. 28045, Colima, México.
+                                                        ⋄
+                                                            School of Physics and Astronomy, University of Southampton,
+                                                                     SO17 1BJ Southampton, United Kingdom.
+arXiv:2304.05958v3 [hep-ph] 26 Jun 2023
+
+
+
+
+                                                                                      Abstract
+
+                                                We develop a bottom-up approach to flavour models which combine modular sym-
+                                                metry with orbifold constructions. We first consider a 6d orbifold T2 /ZN , with
+                                                a single torus defined by one complex coordinate z and a single modulus field τ ,
+                                                playing the role of a flavon transforming under a finite modular symmetry. We then
+                                                consider 10d orbifolds with three factorizable tori, each defined by one complex co-
+                                                ordinate zi and involving the three moduli fields τ1 , τ2 , τ3 transforming under three
+                                                finite modular groups. Assuming supersymmetry, consistent with the holomorphic-
+                                                ity requirement, we consider all 10d orbifolds of the form (T2 )3 /(ZN × ZM ), and list
+                                                those which have fixed values of the moduli fields (up to an integer). The key advan-
+                                                tage of such 10d orbifold models over 4d models is that the values of the moduli are
+                                                not completely free but are constrained by geometry and symmetry. To illustrate
+                                                the approach we discuss a 10d modular seesaw model with S43 modular symmetry
+                                                based on (T2 )3 /(Z4 × Z2 ) where τ1 = i, τ2 = i + 2 are constrained by the orbifold,
+                                                while τ3 = ω is determined by imposing a further remnant S4 flavour symmetry,
+                                                                                                                              √
+                                                leading to a highly predictive example in the class CSD(n) with n = 1 − 6.
+
+
+
+
+                                          ∗
+                                              E-mail: fran@tepaits.mx
+                                          †
+                                              E-mail: king@soton.ac.uk
+1    Introduction
+The Standard Model (SM), despite its many successes, does not account for the origin of
+neutrino mass nor the quark and lepton family replication, and gives no insight into the
+fermion masses and mixing parameters. One approach is to introduce a family symmetry
+which may be a finite discrete or continuous, gauged or global, Abelian or non-Abelian.
+Large lepton mixing has motivated studies of non-Abelian finite discrete groups such as
+A4 , S4 , A5 (for reviews see e.g. [1,2]). However such family symmetries must eventually be
+spontaneously broken by new Higgs fields called flavons, and it turns out that the vacuum
+alignment of such flavon fields plays a crucial role determining the physical predictions
+of such models.
+    Another interesting class of symmetries arise from the modular group SL(2, Z), which
+is the group of 2 × 2 matrices with integer elements, the kind you first learn about in
+high school with positive or negative elements, but with unit determinant. Geometrically,
+such a group is the symmetry of a torus, which essentially has a flat geometry in two
+dimensions (when it is cut open) and the symmetry corresponds to the discrete coordinate
+transformations which leave the torus invariant, in other words the different choices of
+two dimensional lattice vectors describing the same torus. The two dimensional space
+may be conveniently associated with the real and imaginary directions of the complex
+plane, with the lattice vectors becoming complex vectors in the Argand plane. The
+modular symmetry in the upper half of the complex plane, P SL(2, Z), has particularly
+nice features which rely on holomorphicity, the lack of complex conjugation symmetry,
+reminiscent of supersymmetry.
+    At first sight, modular symmetry does not look like a promising starting point for a
+family symmetry, for one thing it is an infinite group, since there are an infinite number of
+2×2 matrices with integer elements and unit determinant. Secondly, it is not immediately
+obvious what a torus has got to do with particle physics. With the advent of superstring
+theory and extra dimensions, this second question may at least find an answer, since
+orbifold compactifications of two extra dimensions are often done on a torus [3,4], and in
+superstring theory, the single lattice vector which describes the torus (in the convention
+that the other lattice vector has unit length and lies along the real axis) is promoted
+to the status of a field, called the modulus field τ , where its vacuum expectation value
+(VEV) fixes the geometry of the torus [5–7]. Moreover, it is possible to obtain a finite
+discrete group from the infinite modular group as discussed below.
+    The infinite modular group has a series of infinite normal subgroups called the prin-
+ciple congruence subgroups Γ(N ) of level N , whose elements are equal to the 2 × 2 unit
+matrix mod N (where typically N is an integer called the level of the group). For a given
+choice of level N > 2, the quotient group ΓN = P SL(2, Z)/Γ(N ) is finite and may be
+identified with the groups ΓN = A4 , S4 , A5 for levels N = 3, 4, 5, which may be subse-
+quently be used as a family symmetry [8]. Indeed the only flavon present in such theories
+
+
+                                             1
+is the single modulus field τ , whose VEV fixes the value of Yukawa couplings which
+form representations of ΓN and are modular forms, leading to very predictive theories
+independent of flavons [8].
+    Following the above observations [8], there has been considerable activity in applying
+modular symmetry to flavour models, and also in extending the framework to more
+general settings, following the bottom-up approach (see [9] for more details and extensive
+references). For example the modular S4 group was studied in [10–12]. To enhance the
+predictivity of such models, rather than considering the VEV of τ to be a free complex
+parameter, it is interesting to consider fixed points or stabilizers which are special values
+for the modulus field τ such as τ = i, ω, i∞ where part of the modular transformations
+are preserved. However such an approach with one modulus ‡ is rather too restrictive and
+generally calls for additional moduli fields which can be introduced in a straightforward
+way by considering additional modular groups, with one modulus per modular group, as
+suggested in [14–18]. A recent example of a model of this kind was based on three finite
+modular groups S43 broken to its diagonal subgroup S4 , with three moduli fields in the low
+energy theory located at three different fixed points, for example τ1 = i, τ2 = i+2, τ3 = ω,
+leading to a very predictive and successful phenomenological description of the neutrino
+and charged lepton masses and lepton mixing based on a version of the littlest seesaw [19].
+    While there has been considerable effort devoted to studying modular symmetry aris-
+ing from orbifolds in top-down heterotic string constructions [20], § there has been little
+work on bottom-up approaches which combine orbifolds together with modular symme-
+try. In the bottom-up approach to modular symmetry as applied to flavour models,
+orbifolds are usually not considered at all. Instead the formalism of modular symmetry
+and modular forms is adopted and flavour models then constructed, without any refer-
+ence to the underlying orbifold [8]. However there have been some bottom-up attempts to
+relate modular symmetry to orbifold GUTs, such as the model based on supersymmetric
+SU (5) in 6d, where the two extra dimensions are compactified on a T2 /Z2 , leading to a
+remnant A4 with single modulus field located at the fixed point τ = ω of the orbifold [26].
+In this model, there was also an A4 flavour symmetry commuting with the A4 modular
+symmetry, which was a pre-curser to the eclectic flavour symmetry approach [26].
+    In this paper we develop a bottom-up approach to flavour models which combines
+modular symmetry with orbifold constructions. We shall consider orbifolds in 10d which
+can provide three modular groups and three moduli fields in the low energy theory (below
+the compactification scales). We assume that the 6 extra dimensions are factorisable into
+3 tori, each defined by one complex coordinate zi . Assuming supersymmetry, consistent
+with the holomorphicity requirement, we consider all the orbifolds of the form (T2 )3 /(ZN ×
+   ‡
+      Recently it has been claimed that a single modulus at τ = i can provide a good phenomenological
+description of leptons, but this requires that the neutrino mass matrix is infinite at the fixed point [13].
+    §
+      Top-down approaches suggest that the finite modular symmetry will typically be accompanied by a
+flavour symmetry leading to so called eclectic symmetry [21–25].
+
+
+
+                                                     2
+ZM ), and list all the available orbifolds, which have fixed values of the moduli fields (up
+to an integer). The key advantage of such 10d orbifold models over 4d models is that the
+values of the moduli are not completely free but are constrained geometry and symmetry.
+    To illustrate the approach, we focus on the orbifold example (T2 )3 /(Z4 × Z2 ), and
+discuss in detail the fixed points, with the choices τ1 = i, τ2 = i + 2 being constrained
+by the orbifold, while τ3 is unconstrained but may be fixed by specifying a remnant
+symmetry. Motivated by model building considerations we consider τ3 = ω determined
+by imposing a remnant S4 flavour symmetry. We assume an S43 modular symmetry,
+associated with each of the three moduli. We show that such a model can reproduce a
+minimal 4d modular seesaw model of leptons based on three finite modular groups S43
+broken to the diagonal modular subgroup S4 . In the 4d models the three moduli fields
+were simply assumed to lie at the fixed points, τ1 = i, τ2 = i + 2, τ3 = ω [19], but in the
+10d model, these values are constrained by geometry and symmetry. The resulting model
+                                        √
+is in the class CSD(n) with n = 1 − 6, where the atmospheric angle θ23 is restricted to
+the second octant.
+    The bottom-up approach to modular symmetry from orbifolds followed here can read-
+ily be extended to Grand Unified Theories (GUTs), with up to three moduli groups and
+moduli fields, including a remnant flavour symmetry, leading to a bottom-up version of
+the ecletic flavour symmetry in orbifold GUTs as anticipated in [26].
+    The layout of the remainder of the paper is as follows: In Sec. 2, the general SUSY
+preserving orbifolding is presented and shown how it fixes the modulus. This is shown for
+the case of 6 and 10 spacetime dimensions, as well as an specific detailed example. In Sec.
+3 we describe the basics of the modular symmetry S4 , its corresponding modular forms
+at the fixed points as well as how it can arise as a remnant symmetry in orbifolding. In
+Sec. 4 we present a viable and predictive lepton model which uses S43 modular symmetry
+in a (T2 )3 /(Z4 × Z2 ) orbifold. Finally in Sec. 5 we present our conclusions.
+
+
+2    Orbifolding
+Modular symmetries have proved themselves very useful in model building. They may
+provide predictive flavor structure specially for the lepton sector without requiring the
+addition of extra fields nor complicated symmetry breaking mechanisms. A model with
+modular symmetry requires to be built in 6 dimensions (at least) and start with N = 1
+SUSY, as the modular transformations are essentially transformations of the extra di-
+mensional part of the enhanced Poincaré symmetry coupled with a SUSY transformation
+on the fields.
+    Most models assume a 6 dimensional spacetime with SUSY where the extra dimensions
+are compactified as a torus (with twist angle τ ) and build a model using the assumed
+modular symmetries. However assuming the extra dimensions to be a torus can’t lead
+to a viable theory as the resulting model after compactification would have no chirality
+
+                                             3
+and N = 2 SUSY. The standard solution is to compactify the extra dimensions as an
+orbifold, which we now present its basics.
+
+
+2.1    The orbifold T2 /ZN
+The two extra dimensional coordinates can be treated as a single complex coordinate
+z = x5 + ix6 . The torus compactification is done by identifying
+
+                                  z ∼ z + 1,       z ∼ z + τ,                           (1)
+
+where τ is called the twist angle and, for now, it is an arbitrary complex number. This
+identification restricts the range of the complex coordinate. The {1, τ } are called the
+basis vectors which generate the lattice of the extra dimensional plane and define the
+torus.
+    The torus by itself leads to a non chiral theory after compactification. The solution is
+to assume orbifolding, which is equivalent to assume that the extra dimensional part of the
+Poincaré group is not a full symmetry. This is done by modding out a discrete subgroup
+of the extra dimensional Lorentz group, which is called orbifolding. In 6 dimensions, the
+extra dimensional part of the Lorentz group is
+
+                           SO(1, 5)/SO(1, 3) ≃ SO(2) ≃ U (1),                           (2)
+
+which correspond to rotation in the 2 extra dimensions. One can mod out by any discrete
+subgroup F ∈ U (1), which can only be F = ZN , with N an arbitrary integer (for now).
+It has to be a discrete group to avoid reducing the dimensionality. The ZN orbifolding is
+achieved by the identification
+                                        z ∼ e2iπ/N z,                                (3)
+which further restricts the range of the extra dimensional coordinates. The orbifold has
+fixed points which allow boundary conditions that generate chirality, may break the gauge
+symmetry and reduce the enhanced SUSY. Therefore they may lead to a consistent model
+after compactification.
+    To avoid dimensional reduction and therefore for the orbifold to be consistent, the
+orbifold action in Eq.3 must be equivalent to an integer number of lattice transformations
+as in Eq. 3. In other words, there must exist integer numbers a, b ∈ Z such that a solution
+exists for
+                                   e2iπ/N z = z + a + bτ.                               (4)
+It is enough to find a solution for each of the basis vectors {1, τ },
+
+                            e2iπ/N = a + bτ,       e2iπ/N τ = c + dτ,                   (5)
+
+
+
+
+                                               4
+where there must exist a, b, c, d ∈ Z that solve these equations. It is clear that there is
+no solution for arbitrary N and τ . This restricts the N and τ to be one of
+
+                                  N = 2, τ = z ∈ C,
+                                  N = 3, τ = ω,
+                                                                                       (6)
+                                  N = 4, τ = i,
+                                                   √
+                                  N = 6, τ = {ω, ρ/ 3},
+
+where ω = e2iπ/3 and ρ = eiπ/6 and all the solutions are valid up to an integer.
+    Therefore working with an orbifold may fix τ geometrically, adding predictivity, and
+solves the chirality problem therefore allowing a viable model.
+
+
+2.2    The orbifold (T2 )3 /(ZN × ZM )
+Many models may require various independent modular symmetries or different τ values
+to achieve a better fit. One such model is presented in Sec. 4. As it needs 3 independent
+modular symmetries, we focus on 10 dimensional spaces with N = 1 SUSY before and
+after compactification.
+    In the 10 dimensional case, one can orbifold by a discrete subgroup of the extra
+dimensional part of the Lorentz group
+
+                          SO(1, 9)/SO(1, 3) ≃ SO(6) ≃ SU (4),                          (7)
+
+which corresponds to rotations in the extra 6 dimensions. The former SU (4) can be
+identified with the SU (4)R of the enhanced N = 4 SUSY. As we want to preserve simple
+SUSY after compactification, the discrete orbifolding group must be F ⊂ SU (3). As it
+is rank 2, a general 10d SUSY preserving abelian factorisable orbifolding is
+
+                                       (T2 )3 /(ZN × ZM )                              (8)
+
+which can be compactified by the basis vectors
+
+                                  zi ∼ zi + 1,       zi ∼ zi + τi ,                    (9)
+
+and the orbifolding defined by
+
+                       θN : (x, z1 , z2 , z3 ) ∼ (x, αN z1 , βN z2 , γN z3 ),
+                                                                                      (10)
+                       θM : (x, z1 , z2 , z3 ) ∼ (x, αM z1 , βM z2 , γM z3 ),
+
+where αN,M , βN,M , γN,M are Nth, Mth roots of unity.
+   The choice of the phases of the orbifolding are restricted by the preservation of N = 1
+SUSY. The τi must be fixed so that the lattice is unchanged by the orbifold transfor-
+mation. The τi are fixed, as they must such that the orbifolding identification does not
+
+                                                 5
+change the lattice and therefore the torus remains unchanged. Therefore there must exist
+integers a, b, c, d such that
+
+                                          (δ, δτ ) = (a + bτ, c + dτ ),                            (11)
+
+for each corresponding δ = αN,M , βN,M , γN,M
+    These restrictions limit the available (SUSY preserving [27]) orbifolds to be as in Table
+1, which displays all the available orbifolds with some of the τi fixed as shown (up to an
+integer), while the non-fixed values are indicated by the complex number z.
+
+        (N, M )    (αN , βN , γN )        (αM , βM , γM )   (τ1 , τ2 , τ3 )
+
+        (3, 1)     (ω, ω, ω)              (1, 1, 1)         (ω, ω, ω)
+        (4, 1)     (i, i, −1)             (1, 1, 1)         (i, i, z)
+                                                                      √        √
+        (6, 1)I    (−ω 2 , −ω 2 , ω 2 )   (1, 1, 1)         ({ω, ρ/ 3}, {ω, ρ/ 3}, ω)
+                                                                      √
+        (6, 1)II   (−ω 2 , ω, −1)         (1, 1, 1)         ({ω, ρ/ 3}, ω, z)
+        (2, 2)     (1, −1, −1)            (−1, 1, −1)       (z, z, z)
+        (4, 2)     (i, −i, 1)             (1, −1, −1)       (i, i, z)
+                                                                      √          √
+        (6, 2)I    (−ω 2 , 1, −ω)         (1, −1, −1)       ({ω, ρ/ 3}, z, {ω, ρ/ 3})
+                                                                        √        √
+        (6, 2)II   (ω 2 , −ω 2 , −ω 2 )   (1, −1, −1)       (ω, {ω, ρ/ 3}, {ω, ρ/ 3})
+        (3, 3)     (1, ω, ω 2 )           (ω, 1, ω 2 )      (ω, ω, ω)
+                                                                      √        √
+        (6, 3)     (−ω 2 , 1, −ω)         (1, ω, ω 2 )      ({ω, ρ/ 3}, {ω, ρ/ 3}, ω)
+        (4, 4)     (1, i, −i)             (i, 1, −i)        (i, i, i)
+                                                                      √        √         √
+        (6, 6)     (1, −ω 2 , −ω)         (−ω 2 , 1, −ω)    ({ω, ρ/ 3}, {ω, ρ/ 3}, {ω, ρ/ 3})
+
+Table 1: Comprehensive list of 6d abelian factorisable and SUSY preserving orbifolds (T2 )3 /(ZN × ZM ),
+where ω = e2iπ/3 and ρ = eiπ/6 , and the fixed points of τi are specified only up to an integer. For
+example, τ2 = i, i + 1, i + 2 and so on are all equivalent. The values of the complex numbers z are not
+restricted by the orbifold, but particular values of z may be fixed by a remnant global symmetry.
+
+
+
+
+2.3       The orbifold (T2 )3 /(Z4 × Z2 )
+In this subsection we discuss an example of an orbifold chosen from Table 1 corresponding
+to (N, M ) = (4, 2) which leads to an interesting model ¶ . The full model based on the
+resulting orbifold (T2 )3 /(Z4 ×Z2 ) will be presented in Sec. 4. The model we have in mind
+is an extra dimensional version of a four dimensional model based on three finite modular
+groups S43 broken to a diagonal subgroup S4 , with the three moduli fields in the low energy
+theory located at three different fixed points, namely τ1 = i, τ2 = i + 2, τ3 = ω. In a 4d
+framework, this was shown to lead to a very predictive and successful phenomenological
+  ¶
+      This example is not unique, there are other choices which also lead to viable models.
+
+
+                                                       6
+description of the neutrino and charged lepton masses and lepton mixing based on a type
+of littlest seesaw [19].
+    In the 10d framework considered here, the desired moduli fields τi for such model are
+in principle consistent with the orbifold divisors Z2 × Z2 , Z4 , Z4 × Z2 . However Z2 × Z2
+does not fix any of the τi , so is not so restrictive. The Z4 orbifold divisor fixes the τi as
+needed by the model, but does not have the necessary fixed branes to build consistent
+interactions. We are then left with the only viable and predictive choice being the orbifold
+divisor Z4 × Z2 , which can lead to the desired fixed points, as we discuss below.
+    We assume, then, a 10d spacetime where the 6 extra dimensions are factorisable into
+3 tori, each defined by one complex coordinate zi with i = 1, 2, 3, and compactified as in
+Eq. 9
+                                  zi ∼ zi + 1, zi ∼ zi + τi ,                            (12)
+The orbifold (T2 )3 /Z4 × Z2 as defined by the orbifolding actions in Eq. 10, using Table 1
+with (N, M ) = (4, 2) then implies,
+
+                            θ4 : (x, z1 , z2 , z3 ) ∼ (x, iz1 , −iz2 , z3 ),
+                                                                                         (13)
+                            θ2 : (x, z1 , z2 , z3 ) ∼ (x, z1 , −z2 , −z3 ).
+
+    In the orbifold approach, (1, τi ) define the twist and the basis vectors of each torus.
+For the orbifold to be consistent, the orbifolding actions θ2,4 must not change the lattice,
+i.e. its action over the lattice basis vectors (1, τi ) must be a linear combination of the
+original lattice vectors, with integer coefficients. Therefore there must exist integers
+a1,2,3 , b1,2,3 , c1,2,3 , d1,2,3 ∈ Z such that, as in Eq. 11
+
+                            (i, iτ1,2 ) = (a1,2 + b1,2 τ1,2 , c1,2 + dτ1,2 ),
+                                                                                         (14)
+                          (−1, −τ3 ) = (a3 + b3 τ3 , c3 + dτ3 ),
+
+In the present example, solving Eq. 14 gives,
+
+                                τ1,2 = i + n1,2 ,      | n1,2 ∈ Z,
+                                                                                         (15)
+                                  τ3 ∈ C.
+
+which corresponds to the result given in Table 1 with (N, M ) = (4, 2). We emphasise
+that the twists τi are fixed geometrically by the orbifold actions. Therefore in the orbifold
+approach to modular symmetries, the moduli fields are not a completely free choice, but
+are constrained as in Table 1.
+    Each orbifold action in Eq. 13, leaves some invariant subspaces which are called fixed
+
+
+
+
+                                                   7
+branes
+                                                
+                                 i+1        i+1
+                    θ4 : x, 0,         , 0,         , z3 ,
+                                  2            2
+                                                         
+                     2           1 i i+1           1 i i+1
+                    θ4 : x, 0, , ,          , 0, , ,           , z3 ,
+                                 2 2 2             2 2 2
+                                                               
+                                    1 i i+1           1 τ3 τ3 + 1
+                    θ2 : x, z1 , 0, , ,          , 0, , ,             ,                (16)
+                                    2 2 2             2 2     2
+                                                                
+                                 i+1        i+1          1 τ3 τ3 + 1
+                 θ2 θ4 : x, 0,         , 0,         , 0, , ,             ,
+                                  2            2         2 2       2
+                                                               
+                     2           1 i i+1              1 τ3 τ3 + 1
+                 θ2 θ4 : x, 0, , ,          , z2 , 0, , ,             .
+                                 2 2 2                2 2     2
+When building a model, fields can be chosen to be located in any of the previous branes
+or in the bulk.
+    We want a minimal model where all fields can behave as modular forms (with different
+τi depending on their location) but can interact with each other, we will only use the 6d
+branes
+                                     T2A = (x, z1 , 0, 0),
+                                     T2B = (x, 0, z2 , 0),                             (17)
+                                     T2C = (x, 0, 0, z3 ),
+where all of them touch at the origin brane, where all interactions happen.
+   From Eq. 13, we note that the z1 only feels the θ4 action, therefore the T2A is a Z4
+orbifold. As the action of θ2 on z2 is also contained in θ4 , the T2B is also a Z4 orbifold.
+Finally the z3 only feels the θ2 action, therefore the T2C is a Z2 orbifold.
+
+
+3    Modular S4 symmetries in the orbifold approach
+So far we have considered possible orbifolds in which the VEVs of the moduli fields τi are
+fixed at least partially by the geometry. We now turn to the modular symmetries of the
+fields τi which are broken by the VEVs of the moduli fields τi . In general such modular
+symmetries are infinite but have a series of infinite normal subgroups called the principle
+congruence subgroups Γ(N ) of level N , whose elements are equal to the 2 × 2 unit matrix
+mod N (where typically N is an integer called the level of the group).
+    These matrix modular transformations are applied to the 2 extra dimensional basis
+vectors {1, τ } and are such that the lattice these vectors generate remains invariant.
+In this work we study 10 dimensional orbifolds where we restrict ourselves to the case
+where the 6 extra dimensions are factorisable into 3 independent tori T21 × T22 × T23 . Each
+torus generated by it own set of basis vectors {1, τi } and therefore each of them has
+an independent modular symmetry, making the general modular symmetry the direct
+product of each one corresponding to each torus.
+
+                                              8
+    For a given choice of level N > 2, the quotient group ΓN = P SL(2, Z)/Γ(N ) is finite
+and may be identified with the groups ΓN = A4 , S4 , A5 for levels N = 3, 4, 5, which may
+be subsequently be used as a family symmetry [8]. In this section we consider the case
+N = 4 which corresponds to modular S4 symmetries.
+    With two extra dimensions the single complex modulus τ has an infinite modular
+symmetry Γ = SL(2, Z) as follows. The modular group Γ is the group of linear fraction
+transformations which acts on the complex modulus τ in the upper half complex plane
+as follow,
+                           aτ + b
+            τ → γτ =              , with a, b, c, d ∈ Z, ad − bc = 1,                Im τ > 0 .   (18)
+                           cτ + d
+
+The modular group Γ can be generated by two generators S and T
+                                            1
+                                  S : τ 7→ − ,             T : τ 7→ τ + 1.                        (19)
+                                            τ
+     From the infinite modular group the finite subgroup ΓN = P SL(2, Z)/Γ(N ) may be
+obtained. A crucial element of the modular invariance approach is the modular form
+f (τ ) of weight k and level N . The modular form f (τ ) is a holomorphic function of the
+complex modulus τ and it is required to transform under the action of Γ(N ) as follows,
+                                          
+                                    aτ + b
+                                f            = (cτ + d)k f (τ )                      (20)
+                                    cτ + d
+
+The modular forms of level N = 4 have been constructed in [10, 28] .
+    The associated finite modular group Γ4 has two generators S and T which fulfill the
+following rations
+                            S 2 = (ST )3 = (T S)3 = T 4 = 1 .                      (21)
+The finite modular group Γ4 is isomorphic to the permutation group S4 of four objects.
+In order to see the correlation between S4 and tri-bimaximal mixing and the connection
+to S3 , A4 groups more easily, it is convenient to generate the S4 group in terms of three
+generators Ŝ, T̂ and Û with the multiplication rules [29, 30],
+
+                Ŝ 2 = T̂ 3 = Û 2 = (Ŝ T̂ )3 = (Ŝ Û )2 = (T̂ Û )2 = (Ŝ T̂ Û )4 = 1 ,       (22)
+
+where Ŝ and T̂ alone generate the group A4 , while T̂ and Û alone generate the group S3 .
+The generators S, T can be expressed in terms of Ŝ, T̂ and Û
+
+                                    S = Ŝ Û , T = Ŝ T̂ 2 Û , ST = T̂                          (23)
+
+or vice versa
+                              Ŝ = (ST 2 )2 ,     T̂ = ST,      Û = T 2 ST 2 ,                   (24)
+
+
+
+                                                       9
+with the explicit matrices being
+                                                                                          
+           −1      2     2            1                   0      0               1         0 0
+       1
+  Ŝ =  2        −1     2  , T̂ =  0                   ω2     0 ,   Û = ∓  0         0 1  , (25)
+                                                                                           
+       3
+            2      2    −1            0                   0      ω               0         1 0
+
+where the minus sign in Û applies for the 3 representation while the plus sign is for the
+3′ representation.
+
+                                       S                                      T
+                     ′
+              1, 1                     ±1                                     ±1
+                                               !                                       !
+                                      0    1                              0      ω2
+                2
+                                      1    0                              ω      0
+                                                                                         
+                                1         −2       −2                 1       −2ω 2    − 2ω
+              3, 3′         1
+                          ± 3  −2        −2       1            1
+                                                               ± 3  −2       −2ω 2     ω 
+                                                                                           
+                                −2        1        −2                −2        ω2      − 2ω
+
+Table 2: The representation matrices of the generators S and T in the five irreducible representations of
+                                √
+S4 , where ω = e2πi/3 = −1/2 + i 3/2 is a cubic root of unity.
+
+
+
+    We assume N = 1 SUSY in 10d and this abelian orbifold preserves N = 1 SUSY in 4d
+after compactification [27]. Therefore we can assume 3 independent modular symmetry
+groups, each associated with a different tori [14–17]. We assume three discrete modular
+symmetries S4A,B,C associated to each complex coordinate z1,2,3 correspondingly.
+    With the assumed S4 modular symmetries, the corresponding moduli from Eq.15,
+which have an arbitrary integer, now can only be
+
+                                               n = 0, 1, 2, 3,                                      (26)
+
+where it is now limited to a choice of one in four.
+
+
+3.1     Fixed points and S4 modular forms
+In most models using modular symmetries, the τ is a free parameter that is minimized
+by a potential and treated as a VEV. A standard strategy to increase the predictivity of
+the model is to restrict to fixed points which are geometrically preferred. These point
+τ̄ are defined as the points that are invariant under some element of the modular group
+γ ∈ S4 called the stabilizer.
+    In an orbifold, the τ is not a free parameter and it is fixed by the geometry of the
+orbifold itself. However, there are a finite number of choices, which allow specific modular
+forms which are listed in Table 3 [31]. All the presented S4 modular forms are defined in
+the basis from Table 2.
+
+                                                     10
+                             (2)      (6)                       (4)         (6)                (4)           (6)
+       τ                  Y3 (τ ), Y3,I (τ )                Y3 (τ ), Y3′ (τ )                Y3′ (τ ), Y3,II (τ )
+                                √        √                                                        q           q
+       i                (1, 1 + 6, 1 − 6)                       (1, − 21 , − 12 )          (1, 1 − 2 , 1 + 32 )
+                                                                                                      3
+                               √       2       √                                                              2
+      i+1      (1, − ω3 (1 + i 2), − ω3 (1 + i 2))                (0, 1, −ω)                       (1, √iω2 , iω
+                                                                                                              √ )
+                               √               √                                                                2
+      i+2       (1, 13 (−1 + i 2), 13 (−1 + i 2))                 (0, 1, −1)                   (1, − √i2 , − √i2 )
+                               √             √                                 2
+                                                                                                  q                q
+      i+3          (1, ω(1 + 6), ω(1 − 6))                      (1, − ω2 , − ω2 )      (1, ω(1 − 32 ), ω 2 (1 + 32 ))
+                    (2)             (4)         (4)             (6)        (6)                         (6)
+       τ         Y3 (τ )           Y3 (τ ),Y3′ (τ )          Y3,II (τ ),Y3′ (τ )                     Y3,I (τ )
+      ω          (0, 1, 0)             (0, 0, 1)                 (1, 0, 0)
+    ω+1         (1, 1, − 12 )         (1, − 12 , 1)            (1, −2, −2)
+                        2
+    ω+2        (1, − ω2 , ω)         (1, ω 2 , − ω2 )        (1, −2ω 2 , −2ω)
+                            2
+    ω+3        (1, ω, − ω2 )         (1, − ω2 , ω 2 )        (1, −2ω, −2ω 2 )                        (0, 0, 0)
+      √                                           2
+    ρ/ 3       (1, − ω2 , ω 2 )      (1, ω, − ω2 )           (1, −2ω, −2ω 2 )
+    √
+  ρ/ 3 + 1       (0, 0, 1)             (0, 1, 0)                 (1, 0, 0)
+    √
+  ρ/ 3 + 2      (1, − 21 , 1)         (1, 1, − 21 )            (1, −2, −2)
+    √                                         2
+  ρ/ 3 + 3     (1, ω 2 , − ω2 )      (1, − ω2 , ω)           (1, −2ω 2 , −2ω)
+
+Table 3: The alignments of triplet modular forms Y3,3′ (τ ) of level 4 up to weight 6 with the available
+fixed moduli in orbifolds. We have ignored the overall constant appearing in each alignment.
+
+
+
+    In the (T2 )3 /(Z4 × Z2 ) orbifold, it will be assumed that
+
+                                              τ1 = i,      τ2 = i + 2,                                              (27)
+
+which are particular cases of Eq. 15 which are phenomenologicaly preferred, as described
+in the Sec. 4. However the choice of τ3 is undetermined by the (T2 )3 /(Z4 × Z2 ) orbifold,
+and instead shall be fixed by assuming a remnant S4 symmetry, as discussed in the next
+subsection.
+
+
+3.2        S4 Remnant Symmetry
+The orbifold Z2 , associated with the third torus T2C , does not fix τ . However, supposing
+that the twist angle is τ = ω = e2iπ/3 would leave a remnant S4 symmetry (which is a
+subgroup of the extra dimensional Poincaré group) after compactification [32, 33]. We
+shall assume that there is a remnant S4 after compactification, therefore fixing uniquely
+
+                                                        τ3 = ω.                                                     (28)
+
+    We focus on the branes of the fixus torus TC [33–35],
+
+                                          z̄ = {0, 1/2, ω/2, ω 2 /2},                                               (29)
+
+which are naturally invariant under the orbifold transformations
+
+                          T1 : z̄ → z̄ + 1,           T2 : z̄ → z̄ + ω,            Z : z̄ → −z̄.                    (30)
+
+                                                           11
+   The set of branes is invariant under the permutation set of them. However not all
+permutations are Poincaré transformations.
+   These fixed branes and are permuted by the Poincaré transformations
+        S1 : z̄ → z̄ + 1/2,   S2 : z̄ + ω/2,   R : z̄ → ωz̄,    P : z̄ → z̄ ∗ ,   P ′ : z̄ → −z̄ ∗ ,   (31)
+which, after orbifolding, generate the remnant symmetry. We can write these operations
+explicitly S1 [(12)(34)], S2 [(13)(24)], R[(243)(1)], P [(34)(1)(2)], P ′ [(34)(1)(2)]. There are
+only 3 independent transformations since S2 = R2 · S1 · R, P = P ′ .
+   These symmetry transformations relate to the S4 generators with Ŝ = S1 , T̂ = R, Û =
+P satisfying Eq. 22 which is the presentation rules for the S4 symmetry [1].
+   The TA,B have only 2 branes from Eq. 16. Therefore its remnant symmetry can only
+be Z2 .
+   With the assumption of an S4 remnant symmetry, the τ3 is fixed geometrically to be
+equal to ω [26]. .
+
+
+4          A realistic orbifold model
+We now turn to a concrete 10d bottom-up orbifold model with three factorizable tori
+built from the fundamental space depicted geometrically in Fig. 1. The 10d model is
+compactified on an orbifold (T2 )3 /(Z4 × Z2 ) and we assume three finite modular sym-
+metries S4A,B,C . Furthermore there is a remnant S4 symmetry whose only role is to fix
+τ3 = ω ‖ . This uniquely fixes the moduli geometrically to be τ1 = i, τ2 = i + 2, τ3 = ω,
+(up to a choice in four).
+    The field content which defines the model is given in Table 4.
+    The fields Table 4 are interacting extra dimensional fields whose profiles are described
+in the Appendix A. The low energy phenomenology is studied after compactification.
+The resulting 4d superpotential is [19], ignoring the dimensionless coupling coefficients,
+                                   1
+                          wℓ =       [LΦBC Ya Nac + LΦAC Ys Nsc ] Hu
+                                  Λ
+                                  + [LYe ec + LYµ µc + LYτ τ c ] Hd                     (32)
+                                     1            1
+                                  + Ma Nac Nac + Ms Nsc Nsc .
+                                     2            2
+and the modular Yukawa forms are fixed by the moduli τ1 = i, τ2 = i + 2, τ3 = ω resulting
+in the alignments, using Tables 3 and 4, ignoring the overall constants,
+                                       Ya = (0, 1, −1)T ,
+                                                    √     √
+                                       Ys = (1, 1 + 6, 1 − 6)T ,
+                                       Yτ = (0, 1, 0)T ,                                               (33)
+                                      Yµ = (0, 0, 1)T ,
+                                       Ye = (1, 0, 0)T .
+    ‖
+        As discussed later, remnant S4 symmetry may be further employed to control the Kähler potential.
+
+                                                     12
+   (a) The extra dimensional space for T2A . The Z4 orb-              (c) The extra dimensional space for T2C . I The Z2 orb-
+   ifolding identifies the four isosceles triangles labeled as        ifolding identifies the two equilateral triangles labeled
+   a.                                                                 as e.
+
+
+
+
+  (b) The extra dimensional space for T2B . The Z4 orbifolding is done by rotating the space by π/2 and creating
+  drawing the lattice (dotted pink). One identifies the overlaps, which is this case are four quadrilaterlas labeled as b,
+  four isosceles triangles labeled as c and four right angle triangles labeled as d.
+
+Figure 1: Visualization of the extra dimensional space for each of the fundamental tori T2A,B,C . Identifying
+together opposite sides we obtain T2 . The orbifolding is described in each subfigure. The dots represent
+the fixed points.
+
+
+    The Φ fields are assumed to obtain a diagonal VEV that breaks two modular symme-
+tries into the diagonal one [19].
+    Hence, the charged-lepton mass matrix is simply given by
+                                                          
+                                      (Ye )1 (Yµ )1 (Yτ )1
+                             Ml = vd (Ye )3 (Yµ )3 (Yτ )3  ,                   (34)
+                                                          
+                                      (Ye )2 (Yµ )2 (Yτ )2
+
+where vd stands for ⟨Hd ⟩, and we ignore the dimensionless coupling coefficients.
+
+
+                                                                 13
+   Field   S4A   S4B   S4C   2kA 2kB 2kC       Loc
+                                                          Yuk/Mass   S4A   S4B   S4C   2kA 2kB 2kC
+   L        1     1     3     0    0     0     T2C
+                                                          Ye (τ3 )   1     1     3     0     0     6
+   ec       1     1     1     0    0     −6    T2C
+                                                          Yµ (τ3 )   1     1     3     0     0     4
+   µc       1     1     1     0    0     −4    T2C
+                                                          Yτ (τ3 )   1     1     3     0     0     2
+   τc       1     1     1     0    0     −2    T2C
+                                                          Ya (τ2 )   1     3     1     0     4     0
+   Nac      1     1     1     0    −4     0    T2B
+                                                          Ys (τ1 )   3     1     1     2     0     0
+   Nsc      1     1     1    −2     0     0    T2A
+                                                          Ma (τ2 )   1     1     1     0     8     0
+   ΦBC      1     3     3     0    0     0     Bulk
+                                                          Ms (τ1 )   1     1     1     4     0     0
+   ΦAC      3     1     3     0    0     0     Bulk
+
+Table 4: Transformation properties of fields and modular forms (Yuk/Mass) under the modular sym-
+metries S4A,B,C with modular weights kA,B,C . The Higgs fields Hu,d (not displayed) transform trivially
+under all the modular S4 symmetries. The leptons L ∼ (2, −1/2), and ec , µc , τ c ∼ (1, 1) have the usual
+                                                                        c
+SM SU (2)L × U (1)Y quantum numbers and the right-handed neutrinos Na,s     are SM singlets. The Higgs
+Φ which break the three modular symmetries to their diagonal subgroup, live in the 10d bulk, while the
+leptons live in the 2d subspaces as shown.
+
+
+   Plugging in the specific shapes of the modular forms given in Eq. 33 we arrive at a
+diagonal charged-lepton mass matrix for τC = ω, including the dimensionless coupling
+coefficients:                                      
+                                          ye 0 0
+                                Ml = vd  0 yµ 0  .                              (35)
+                                                   
+                                           0 0 yτ
+    The Dirac neutrino mass matrix is then given by:
+                                                      
+                                         (Ya )1 (Ys )1
+                             MD = vu (Ya )3 (Ys )3  ,                                             (36)
+                                                      
+                                         (Ya )2 (Ys )2
+where, as usual, vu denotes the Hu VEV, and the 2×3 structure comes from the CSD with
+just two RH neutrinos. We have ignored the dimensionless coupling coefficients. Choos-
+ing specific stabilisers for the two remaining moduli fields, we can achieve a CSD(3.45)
+                          √
+structure with n = 1 − 6:
+                                                         
+                                           0      b
+                                                    √ 
+                                MD = vu  a b 1 − 6  .                             (37)
+                                        
+                                                    √ 
+                                          −a b 1 + 6
+    The type-I seesaw mechanism will lead to an effective mass matrix for the light neu-
+trinos:
+                              2
+                               b             b2 n                b2 (2 − n)
+                                                                                 
+                              Ms            Ms                      Ms          
+                                                                                
+                                           2      2 2          2       2
+                                         a       bn          a        b n(2 − n) 
+                                                                                
+                 −1    T   2
+    mν = MD · MR · MD = vu  .               +            −       +               , (38)
+                             
+                                        Ma       Ms        Ma            Ms     
+                                                                                 
+                                                              2       2        2 
+                                                           a        b (2 − n)
+                                .             .                  +
+                                                           Ma            Ms
+
+                                                     14
+                √
+where n = 1 −       6 ≈ −1.45. This can be rewritten in terms of 3 independent physical
+parameters
+                                                            
+                    0 0  0               1      n      2−n
+          mν = ma 0 1 −1  + mb eiη  n        n2    n(2 − n)  ,                     (39)
+                                                            
+                    0 −1 1             2 − n n(2 − n) (2 − n)2
+
+where
+                           v 2 a2          v 2 b2
+                                                              2
+                                                              a
+                      ma = u      ,   mb = u ,        ρ = Arg 2 .                      (40)
+                           Ma              Ms                 b
+Therefore the model has only these 3 parameters for the whole neutrino sector.
+
+
+4.1     Eclectic symmetry with the remnant S4
+As discussed in Sec. 3.2, the remnant symmetry S4 acts on the branes and in the previous
+model, it has been identified with the modular symmetry S4C . Therefore we have built
+a model whose flavour structure is completely defined by the modular symmetries S4A ×
+S4B × S4C . However, it is known that having purely modular symmetries to define the
+flavour structure complicates the Kähler [36].
+    In our setup, the only modular multiplet is the lepton doublet L. In general, the
+minimal Kähler potential for a superfield L would be a single term K = LL̄. However as
+L is modular form, the Kähler potential is enhanced to include terms
+                              X                       X
+                  K = LL̄ +      ak (Yk Yk )1 (LL)1 +   bk (Yk L)1 (Yk L)1 ,        (41)
+                               k                      k
+
+where the sum is over all available modular forms and the fields inside a parenthesis ()1
+are contracted into a modular symmetry singlet and the ak , bk are arbitrary dimensionless
+constants. The bk terms appear only the case where L is something larger than a singlet,
+like in our model, which is a triplet. In that case the sum is done over the three different
+modular forms from Table 3, depending on the chosen τ .
+    The ak terms can be absorbed as an overall normalization of the field L, therefore they
+are not relevant. The bk terms are absorbed by the normalization of each component of
+the field L and therefore introducing parameters that change the flavour structure given
+from the superpotential.
+    In our model, the only nontrivial modular form is the lepton doublet L which will have
+3 bk Kähler terms. These parameters will affect the charged lepton mass matrix and can
+be reabsorbed in the definition of ye,µ,τ , therefore preserving the same flavour structure
+there. However these parameters also affect the normalization of each left handed neutrino
+independently, introducing these 3 extra free parameters to the neutrino mass matrix and
+therefore reducing the predictiveness of the model. In general, for all modular symmetry
+models, it is assumed that these parameters are negligible, although they not necessarily
+need be.
+
+                                            15
+    One could avoid the presence of the unwanted terms by enhancing the modular sym-
+metry by adding a standard flavour symmetry, such that the undesired Kähler terms
+are forbidden by the standard flavour symmetry [37]. Relating flavor symmetries and
+modular symmetries are called eclectic symmetries [21, 22, 25].
+    As an alternative model to the one presented in the previous section, we could use the
+remnant symmetry as a standard flavour symmetry, as described in Sec 3.2. This way the
+S4C becomes standard flavour symmetry while S4A,B remain as modular symmetries, thus
+having a trivial (where they all commute) eclectic symmetry. With this assumption the
+lepton doublet is no longer a modular form and there are no bk Kähler terms. The model
+would require an extra Z3 shaping symmetry which would differentiate the three charged
+lepton singlets. Furthermore the modular forms Ye,µ,τ would not be available and they
+would have to be replaced by 3 flavon S4 triplets ϕe,µ,τ whose VEV has the same desired
+alignments. This could be easily achieved through the orbifold boundary conditions and a
+very simple alignment superpotential [32]. With these changes, the flavour structure and
+all the phenomenological implications would be exactly the same as the model described
+                                                                      √
+in the previous subsection. Thus the same flavour structure CSD(1− 6) can be achieved
+easily through modular or eclectic S43 symmetry.
+
+
+4.2     Numerical Fit
+
+                             without SK atmospheric data     with SK atmospheric data
+                             NuFit ±1σ        Model          NuFit ±1σ      Model
+                 θ12 /◦       33.41+0.75
+                                   −0.72         34.34         33.41+0.75
+                                                                    −0.72      34.30
+                                   +1.0
+                 θ23 /◦        49.1−1.3          48.31          42.2+1.1
+                                                                    −0.9       46.98
+
+                 θ13 /◦        8.54+0.11
+                                   −0.12         8.54          8.58+0.11
+                                                                   −0.11        8.75
+
+                 δ/◦            197+42
+                                   −25            284           232+36
+                                                                   −26          278
+
+                  ∆m221
+                               7.41+0.21
+                                   −0.20         7.42          7.41+0.21
+                                                                   −0.20        7.13
+                 10−5 eV2
+                  ∆m23ℓ            +0.028
+                             +2.511−0.021        2.510       +2.507+0.026
+                                                                   −0.027      2.520
+                 10−3 eV2
+                   ma
+                                                 31.47                         30.50
+                 10−3 eV
+                   mb
+                                                 2.28                           2.32
+                 10−3 eV
+                 η/π                             1.24                           1.26
+
+                 χ2                               6.3                          26.61
+
+Table 5: Normal Ordering NuFit 5.2 values [38, 39] for the neutrino observables, and the best fit point
+from the model. The best fit is for NuFit data without SK atmospheric data where the atmospheric
+angle θ23 is in the second octant, as preferred by the model.
+
+
+
+                                                  16
+                         √
+   With the CSD(1 − 6) structure, we can achieve the fits shown in Table 5. Note
+that in both best fits, there is a unique physical phase η ≈ 5π/4 which could point to a
+geometrical origin.
+   To quantify how good the fit is we use
+                                      X  xexp − xmodel 2
+                                  2         i       i
+                                χ =              exp       ,                        (42)
+                                       i
+                                               σi
+
+
+where it is summed over all 6 experimental neutrino values (θ12 , θ13 , θ23 , δ, ∆m221 , ∆m23ℓ ).
+The model fits these 6 observables plus the lightest neutrino mass (which is zero), the
+Majorana phases (where one is unphysical) which determine neutrinoless beta decay
+parameter which is just equal to the (1, 1) element of the neutrino mass matrix, mee = mb
+[19]. Note that the 6 experimentally constrained observables are being fit with only 3 real
+parameters (ma , mb , η), which is a non-trivial achievement. Overall these 3 parameters
+are predicting 9 neutrino observables, which shows that the model is highly predictive. In
+particular the model requires a normal neutrino mass squared ordering with the lightest
+neutrino being massless, and predicts the atmospheric angle to be in the second octant,
+θ23 ≈ 48◦ , with close to maximal leptonic CP violation, δ ≈ 280◦ .
+
+
+5    Conclusions
+In recent years modular symmetries have been applied to flavour models in bottom-up
+approaches, where finite modular groups ΓN may result from the quotient group of the
+modular symmetry by its principal congruence subgroup of level N , where for example
+N = 4 corresponds to S4 . In such approaches the role of the flavon field is played by a
+complex modulus field τ in orbifold models with two extra dimensions.
+    In this paper we have discussed modular symmetry models arising from bottom-up
+orbifold constructions. The simplest example in 6d involves the orbifold T2 /ZN with a
+single torus defined by one complex coordinate z and a single modulus field τ , playing
+the role of a flavon transforming under a finite modular symmetry. More generally we
+have considered bottom-up orbifolds in 10d, where the 6 extra dimensions are factorisable
+into 3 tori, each defined by one complex coordinate zi and involving the three moduli
+fields τ1 , τ2 , τ3 transforming under three independent finite modular groups. Assuming
+supersymmetry, consistent with the holomorphicity requirement, we consider all the orb-
+ifolds of the form (T2 )3 /(ZN × ZM ), and list all the available orbifolds, which have fixed
+values of the moduli fields (up to an integer). The key advantage of such 10d orbifold
+models over 4d models is that the values of the moduli are not completely free but are
+constrained by geometry and symmetry.
+    To illustrate the approach we have shown how a recently proposed littlest modular
+seesaw model with S43 modular symmetry could result from such an orbifold construction.
+We have shown how this model may arise from an (T2 )3 /(Z4 × Z2 ) orbifold with τ1 =
+
+                                               17
+i, τ2 = i + 2 being fixed by the geometry of the Z4 orbifold, while τ3 = ω is determined by
+imposing a further remnant S4 flavour symmetry, commuting with the three S4 modular
+                                                           √         √
+symmetries. The τ1 = i leads to an alignment (1, 1 + 6, 1 − 6) and CSD(n) with
+          √
+n = 1 − 6, where the atmospheric angle θ23 is restricted to lie in the second octant.
+The χ2 fit shows that this is a highly predictive and successful description of all neutrino
+phenomenology, with two real parameters describing all neutrino mixing and mass ratios.
+                                    √
+    An alternative case n = 1 + 6, which prefers the atmospheric angle θ23 to be in
+the first octant, which was possible in the 4d model [19], is not allowed here since it
+                                     √       √
+corresponds to an alignment (1, 1 − 6, 1 + 6) and a stabilizer τ1 = (−8 + i)/13 which is
+not achievable in the 10d orbifold model considered here. Whereas in the 4d model [19],
+the fixed points were selected in an ad hoc way, in the 10d orbifold model considered here
+the values of τ1,2 are fixed by the geometry to be equal to i (up to an integer).
+    In the modular symmetry model considered here, the remnant S4 plays no role apart
+from fixing τ3 = ω. However in an alternative orbifold model, the combination of flavour
+symmetry and modular symmetry could be used to control the corrections to the Kähler
+potential, as in top-down eclectic flavour symmetry. This would reintroduce flavons, and
+lead to a more complicated model which is beyond the scope of the main discussion here,
+although we have briefly sketched the consequences.
+    Finally we note that the bottom-up approach to modular symmetry from orbifolds
+followed here can readily be extended to GUTs, with up to three moduli groups and
+moduli fields. One could similarly include a remnant flavour symmetry, leading to a
+bottom-up version of the ecletic flavour symmetry in orbifold GUTs.
+
+
+Acknowledgements
+SFK acknowledges the STFC Consolidated Grant ST/L000296/1 and the European
+Union’s Horizon 2020 Research and Innovation programme under Marie Sklodowska-Curie
+grant agreement HIDDeN European ITN project (H2020-MSCA-ITN-2019//860881-HIDDeN).
+SFK would also like to thank CERN for its hospitality.
+
+
+A     Extra dimensional fields
+We assume N = 1 Super Yang-Mills in 10 dimensions where the gauge fields propagate
+in the bulk as well as the superfields Φ, Hu,d . The 6 extra dimensions are compactified
+into three factorisable flat tori.
+    Let us work out the profiles for the first torus which must fulfill
+                           z1 ∼ z1 + 2πR1 ,    z1 ∼ z1 + τ1 2πR1 ,                     (43)
+where the extra dimensional coordinate
+                                z1 = x5 + ix6 = y5 + τ1 y6 ,                           (44)
+
+                                              18
+where y5,6 ∈ [0, 2πR1 ] and
+
+                            x5 = Re(z1 ),                   x6 = Im(z1 ),
+                                                                                                 (45)
+                            y5 = Re(z1 ) − Im(τ1 ) Im(z1 ), y6 = Im(z
+                                           Re(τ1 )                    1)
+                                                                 Im(τ1 )
+                                                                         ,
+
+from which the ED profile is determined to be
+
+                          ξn1 m1 (z1 ) ∼ ei(n1 y5 +m1 y6 )/R1 = ei2 Re[Mm1 n1 z1 ]/R1 ,          (46)
+
+where n1 , m2 are integers. These are orthogonal functions [40]
+                           Z
+                             dzdz ∗ ξn1 m1 (z1 )ξn′1 m′1 (z1 ) ∼ δnn′1 δm
+                                                                        m1
+                                                                          ′ ,                    (47)
+                                                                         1    1
+
+
+
+and they are translation eigenfunctions
+
+                                     ∂z1 ξn1 m1 (z1 ) =Mm1 n1 ξn1 m1 (z1 ).                      (48)
+
+This can be repeated for each of the 3 tori.
+   The 10 dimensional fields can be decomposed into a Fourier series
+                          X
+   Φ(x, z1 , z2 , z3 ) =           Φn1 n2 n3 m1 m2 m3 (x)ξn1 m1 (z1 )ξn2 m2 (z2 )ξn3 m3 (z3 ),   (49)
+                         n1 ,n2 ,n3 ,m1 ,m2 ,m3
+
+
+where ni , mi are integers and only the massless zero mode Φ000000 (x) is relevant at low
+energies. The massless modes of 10d bulk fields, which in the present model include the
+Higgs fields, will appear in the effective superpotential in Eq. 32.
+   All of the SM fermions belong to 6d superfields located in different tori T2A,B,C which
+are 6 dimensional subspaces where N = 1 6d SUSY is preserved. These superfields
+containing the SM fermions, for example the L, can be written as 10d superfields and
+decomposed as
+                                     X
+               L(x, z1 , z2 , z3 ) =   Ln3 m3 (x)ξn3 m3 (z3 )δ(z1 )δ(z1∗ )δ(z2 )δ(z2∗ ). (50)
+                                        n3 ,m3
+
+
+Due to the Dirac delta functions, this field is effectively a 6d field and transforms under
+the modular symmetry appropriate to that 6d subspace [3, 4]. As in Eq. 49, it may be
+expanded in a Fourier series, with the zero modes appearing in the effective superpotential
+in Eq. 32.
+    Note that the boundary conditions are chosen such that all the SM superfields have
+a single zero mode and N = 1 4d SUSY is preserved after compactification. Writing all
+the 6d fermion fields in Table 4 as in Eq. 50, then expanding these fields, together with
+the 10d Higgs fields as a Forurier series in Eq. 49, one can identify the most relevant 10d
+interaction terms which, after compactification, involves the zero modes which appear in
+the resulting effective 4d superpotential in Eq. 32.
+
+                                                      19
+References
+ [1] S. F. King and C. Luhn, Rept. Prog. Phys. 76 (2013), 056201 doi:10.1088/0034-
+     4885/76/5/056201 [arXiv:1301.1340 [hep-ph]].
+
+ [2] S.    F.   King,     Prog.    Part.    Nucl.   Phys.    94     (2017),     217-256
+     doi:10.1016/j.ppnp.2017.01.003 [arXiv:1701.04413 [hep-ph]].
+
+ [3] S. Ferrara, D. Lust, A. D. Shapere and S. Theisen, Phys. Lett. B 225 (1989), 363
+     doi:10.1016/0370-2693(89)90583-2
+
+ [4] S. Ferrara, D. Lust and S. Theisen, Phys. Lett. B 233 (1989), 147-152
+     doi:10.1016/0370-2693(89)90631-X
+
+ [5] K. Ishiguro, T. Kobayashi and H. Otsuka, JHEP                  01   (2022),   020
+     doi:10.1007/JHEP01(2022)020 [arXiv:2107.00487 [hep-th]].
+
+ [6] D. Cremades, L. E. Ibanez and F. Marchesano, JHEP 05 (2004), 079
+     doi:10.1088/1126-6708/2004/05/079 [arXiv:hep-th/0404229 [hep-th]].
+
+ [7] K. Ishiguro, T. Kobayashi and H. Otsuka, JHEP                  03   (2021),   161
+     doi:10.1007/JHEP03(2021)161 [arXiv:2011.09154 [hep-ph]].
+
+ [8] F. Feruglio, doi:10.1142/9789813238053_0012 [arXiv:1706.08749 [hep-ph]].
+
+ [9] F. Feruglio and A. Romanino, Rev. Mod. Phys. 93 (2021) no.1, 015007
+     doi:10.1103/RevModPhys.93.015007 [arXiv:1912.06028 [hep-ph]].
+
+[10] J. T. Penedo and S. T. Petcov, Nucl. Phys. B 939 (2019),                   292-307
+     doi:10.1016/j.nuclphysb.2018.12.016 [arXiv:1806.11040 [hep-ph]].
+
+[11] P. P. Novichkov, J. T. Penedo and S. T. Petcov, Nucl. Phys. B 963 (2021), 115301
+     doi:10.1016/j.nuclphysb.2020.115301 [arXiv:2006.03058 [hep-ph]].
+
+[12] X. G. Liu, C. Y. Yao and G. J. Ding, Phys. Rev. D 103 (2021) no.5, 056013
+     doi:10.1103/PhysRevD.103.056013 [arXiv:2006.10722 [hep-ph]].
+
+[13] F. Feruglio, [arXiv:2211.00659 [hep-ph]].
+
+[14] I. de Medeiros Varzielas, S. F. King and Y. L. Zhou, Phys. Rev. D 101 (2020) no.5,
+     055033 doi:10.1103/PhysRevD.101.055033 [arXiv:1906.02208 [hep-ph]].
+
+[15] S. F. King and Y. L. Zhou, Phys. Rev. D 101 (2020) no.1,                   015001
+     doi:10.1103/PhysRevD.101.015001 [arXiv:1908.02770 [hep-ph]].
+
+[16] I. de Medeiros Varzielas and J. Lourenço, Nucl. Phys. B 979 (2022), 115793
+     doi:10.1016/j.nuclphysb.2022.115793 [arXiv:2107.04042 [hep-ph]].
+
+                                           20
+[17] I. de Medeiros Varzielas and J. Lourenço, Nucl. Phys. B 984 (2022), 115974
+     doi:10.1016/j.nuclphysb.2022.115974 [arXiv:2206.14869 [hep-ph]].
+
+[18] M. R. Devi, [arXiv:2303.04900 [hep-ph]].
+
+[19] I. de Medeiros Varzielas, S. F. King and M. Levy, JHEP 02 (2023), 143
+     doi:10.1007/JHEP02(2023)143 [arXiv:2211.00654 [hep-ph]].
+
+[20] A. Baur, H. P. Nilles, A. Trautner and P. K. S. Vaudrevange, Phys. Lett. B 795
+     (2019), 7-14 doi:10.1016/j.physletb.2019.03.066 [arXiv:1901.03251 [hep-th]].
+
+[21] H. P. Nilles, S. Ramos-Sánchez and P. K. S. Vaudrevange, JHEP 02 (2020), 045
+     doi:10.1007/JHEP02(2020)045 [arXiv:2001.01736 [hep-ph]].
+
+[22] H. P. Nilles, S. Ramos-Sanchez and P. K. S. Vaudrevange, Nucl. Phys. B 957 (2020),
+     115098 doi:10.1016/j.nuclphysb.2020.115098 [arXiv:2004.05200 [hep-ph]].
+
+[23] H. P. Nilles, S. Ramos–Sánchez and P. K. S. Vaudrevange, Phys. Lett. B 808 (2020),
+     135615 doi:10.1016/j.physletb.2020.135615 [arXiv:2006.03059 [hep-th]].
+
+[24] A. Baur, M. Kade, H. P. Nilles, S. Ramos-Sanchez and P. K. S. Vaudrevange, JHEP
+     02 (2021), 018 doi:10.1007/JHEP02(2021)018 [arXiv:2008.07534 [hep-th]].
+
+[25] G. J. Ding, S. F. King, C. C. Li, X. G. Liu and J. N. Lu, [arXiv:2303.02071 [hep-ph]].
+
+[26] F. J. de Anda, S. F. King and E. Perdomo, Phys. Rev. D 101 (2020) no.1, 015028
+     doi:10.1103/PhysRevD.101.015028 [arXiv:1812.05620 [hep-ph]].
+
+[27] M. Fischer, M. Ratz, J. Torrado and P. K. S. Vaudrevange, JHEP 01 (2013), 084
+     doi:10.1007/JHEP01(2013)084 [arXiv:1209.3906 [hep-th]].
+
+[28] P. P. Novichkov, J. T. Penedo, S. T. Petcov and A. V. Titov, JHEP 04 (2019), 005
+     doi:10.1007/JHEP04(2019)005 [arXiv:1811.04933 [hep-ph]].
+
+[29] C. Hagedorn, S. F. King and C. Luhn, JHEP                         06   (2010),    048
+     doi:10.1007/JHEP06(2010)048 [arXiv:1003.4249 [hep-ph]].
+
+[30] G. J. Ding, S. F. King, C. Luhn and A. J. Stuart, JHEP 05 (2013), 084
+     doi:10.1007/JHEP05(2013)084 [arXiv:1303.6180 [hep-ph]].
+
+[31] G. J. Ding, S. F. King, X. G. Liu and J. N. Lu, JHEP 12 (2019), 030
+     doi:10.1007/JHEP12(2019)030 [arXiv:1910.03460 [hep-ph]].
+
+[32] F. J. de Anda and S. F. King, JHEP 07 (2018), 057 doi:10.1007/JHEP07(2018)057
+     [arXiv:1803.04978 [hep-ph]].
+
+
+
+                                            21
+[33] G. Altarelli, F. Feruglio and Y. Lin, Nucl. Phys. B 775 (2007), 31-44
+     doi:10.1016/j.nuclphysb.2007.03.042 [arXiv:hep-ph/0610165 [hep-ph]].
+
+[34] A. Adulpravitchai, A. Blum and M. Lindner, JHEP 07 (2009), 053 doi:10.1088/1126-
+     6708/2009/07/053 [arXiv:0906.0468 [hep-ph]].
+
+[35] A. Adulpravitchai and M. A. Schmidt,               JHEP     01    (2011),   106
+     doi:10.1007/JHEP01(2011)106 [arXiv:1001.3172 [hep-ph]].
+
+[36] M. C. Chen, S. Ramos-Sánchez and M. Ratz, Phys. Lett. B 801 (2020), 135153
+     doi:10.1016/j.physletb.2019.135153 [arXiv:1909.06910 [hep-ph]].
+
+[37] M. C. Chen, V. Knapp-Perez, M. Ramos-Hamud, S. Ramos-Sanchez, M. Ratz and
+     S. Shukla, Phys. Lett. B 824 (2022), 136843 doi:10.1016/j.physletb.2021.136843
+     [arXiv:2108.02240 [hep-ph]].
+
+[38] I. Esteban, M. C. Gonzalez-Garcia, M. Maltoni, T. Schwetz and A. Zhou, JHEP 09
+     (2020), 178 doi:10.1007/JHEP09(2020)178 [arXiv:2007.14792 [hep-ph]].
+
+[39] “NuFit webpage.” http://www.nu-fit.org.
+
+[40] L. Nilse, AIP Conf. Proc. 903 (2007) no.1, 411-414 doi:10.1063/1.2735211
+     [arXiv:hep-ph/0601015 [hep-ph]].
+
+
+
+
+                                         22
+

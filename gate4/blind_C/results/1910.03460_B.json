@@ -1,0 +1,7 @@
+{
+ "admission": "Not reproducible",
+ "detail": "Table 4 case B, best element P=id+conj: delta/pi pred -0.4300 vs -0.426 (diff 0.73 deg, tol 0.50 deg), beta(=rho2)/pi pred -0.4676 vs -0.473 (diff 0.97 deg, tol 0.64 deg); all else passes. NEAR MISS: with +-1 unit (instead of +-0.5) of the inputs last digit in tolerance (a), both pass and the case would be admitted uniquely (P=id, conj).",
+ "key": "1910.03460_B",
+ "tree_CP": "not evaluated (not admitted)",
+ "leptogenesis": "not run"
+}

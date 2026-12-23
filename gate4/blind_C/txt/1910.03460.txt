@@ -1,0 +1,2062 @@
+                                                                                                                          USTC-ICTS-19-26
+
+
+
+
+                                           Modular S4 and A4 Symmetries and Their Fixed
+                                          Points: New Predictive Examples of Lepton Mixing
+
+                                               Gui-Jun Ding1∗, Stephen F. King2†, Xiang-Gan Liu1‡, Jun-Nan Lu1§
+arXiv:1910.03460v3 [hep-ph] 10 Jan 2026
+
+
+
+
+                                                1
+                                                    Interdisciplinary Center for Theoretical Study and Department of Modern Physics,
+                                                      University of Science and Technology of China, Hefei, Anhui 230026, China
+                                               2
+                                                   Physics and Astronomy, University of Southampton, Southampton, SO17 1BJ, U.K.
+
+
+
+
+                                                                                     Abstract
+                                                  In the modular symmetry approach to neutrino models, the flavour symmetry
+                                              emerges as a finite subgroup ΓN of the modular symmetry, broken by the vacuum
+                                              expectation value (VEV) of a modulus field τ . If the VEV of the modulus τ takes
+                                              some special value, a residual subgroup
+                                                                              √         of ΓN would  √ be preserved. We derive the fixed
+                                              points τS = i, τST = (−1 + i 3)/2, τT S = (1 + i 3)/2, τT = i∞ in the fundamen-
+                                              tal domain which are invariant under the modular transformations indicated. We then
+                                              generalise these fixed points to τf = γτS , γτST , γτT S and γτT in the upper half complex
+                                              plane, and show that it is sufficient to consider γ ∈ ΓN . Focussing on level N = 4, cor-
+                                              responding to the flavour group S4 , we consider all the resulting triplet modular forms
+                                              at these fixed points up to weight 6. We then apply the results to lepton mixing, with
+                                              different residual subgroups in the charged lepton sector and each of the right-handed
+                                              neutrinos sectors. In the minimal case of two right-handed neutrinos, we find three
+                                              phenomenologically viable cases in which the light neutrino mass matrix only depends
+                                              on three free parameters, and the lepton mixing takes the trimaximal TM1 pattern
+                                              for two examples. One of these√cases corresponds to a new Littlest Modular Seesaw
+                                              based on CSD(n) with n = 1 + 6 ≈ 3.45, intermediate between CSD(3) and CSD(4).
+                                              Finally, we generalize the results to examples with three right-handed neutrinos, also
+                                              considering the level N = 3 case, corresponding to A4 flavour symmetry.
+
+
+
+
+                                          ∗
+                                            E-mail: dinggj@ustc.edu.cn
+                                          †
+                                            E-mail: king@soton.ac.uk
+                                          ‡
+                                            E-mail: hepliuxg@mail.ustc.edu.cn
+                                          §
+                                            E-mail: hitman@mail.ustc.edu.cn
+1    Introduction
+    It is well-known that there are huge mass hierarchies among the quarks and leptons, and
+the quark mixing angles are small while the lepton sector has two large mixing angles θ12 ,
+θ23 and one small mixing angles θ13 which is of the same order of magnitude as the quark
+Cabibbo mixing angle [1]. The origin of the flavour structure of the quarks and leptons such
+as the mass hierarchies, mixing angles and CP violation phases is a big mystery of particle
+physics. Considerable effort has been devoted to understanding fermion masses and flavour
+mixing from flavour symmetry for decades. In particular, it is found that the observed lepton
+mixing angles can be naturally explained by the non-abelian discrete flavour symmetry, see
+Refs. [2–7] for review. Moreover, the leptonic CP violation phases can be predicted and the
+precisely measured quark CKM mixing matrix can be accommodated if the discrete flavour
+symmetry is combined with generalized CP symmetry [8–11].
+    In the usual paradigm of discrete flavour symmetry, the standard model gauge symmetry
+is extended by certain finite flavour symmetry at high energy scale which is subsequently
+broken down to different subgroups in the neutrino and charged lepton sectors at low energy.
+In general some flavon fields which are standard model singlets are required to realize the
+flavour symmetry breaking. The flavon fields usually obtain vacuum expectation values
+(VEVs) along specific directions in order to reproduce phenomenologically viable lepton
+mixing angles. As a consequence, the scalar potential of discrete flavour symmetry models
+is rather elaborate, and certain auxiliary abelian symmetries are usually needed to forbid
+dangerous operators.
+    Recently, modular symmetry has been suggested as the origin of flavour symmetry [12].
+In this new framework, flavon fields might not be needed and the flavour symmetry can be
+uniquely broken by the VEV of the modulus τ . Moreover, all higher-dimensional operators
+in the superpotential are completely determined by modular invariance if supersymmetry is
+exact. In modular invariant models, the Yukawa couplings transform nontrivially under the
+modular symmetry and they are modular forms which are holomorphic functions of τ [12].
+Models with modular flavour symmetry can be highly predictive; the neutrino masses and
+mixing parameters can be predicted in terms of few input parameters, although the predictive
+power of this framework may be reduced by the Kähler potential which is less constrained
+by modular symmetry [13].
+    The finite modular groups Γ2 ∼                   = A4 [12,14,15,18–23], Γ4 ∼
+                                    = S3 [14–17], Γ3 ∼                         = S4 [24–26] and
+    ∼
+Γ5 = A5 [27, 28] have been studied and some simple modular models have been constructed.
+It is remarkable that even the A4 modular models can reproduce the measured neutrino
+masses and mixing angles [12,19,23]. The modular invariance approach has been extended to
+include odd weight modular forms which can be decomposed into irreducible representations
+of the the homogeneous finite modular group Γ′N [29], and the modular symmetry Γ′3 ∼      = T′
+has been discussed. It has been shown that the modular symmetry can be consistently
+combined with generalized CP symmetry, and the modulus transform as τ → −τ ∗ under
+the CP transformation [30–34]. Motivated by factorized tori compactification in superstring
+theory, the formalism of the single modulus has been generalized to the case of a direct
+product of multiple moduli [35, 36]. From the view of top-down, the modular symmetry
+naturally appears in string constructions [31, 37–39].
+    It has been realised that, if the VEV of the modulus τ takes some special value, a residual
+subgroup of the finite modular symmetry group ΓN would be preserved. The phenomeno-
+logical implications of the residual modular symmetry have been discussed in the context
+of modular A4 [21], S4 [25] and A5 [27] symmetries. If the modular symmetry is broken
+down to a residual Z3 (or Z5 ) subgroup in charged lepton sector and to a Z2 subgroup in the
+neutrino sector, the trimaximal TM1 and TM2 mixing patterns can be obtained [21, 25].
+
+                                              2
+                                                                     √                  √
+    In this paper, we derive the fixed points τS = i, τST = (−1 + i 3)/2, τT S = (1 + i 3)/2,
+τT = i∞ in the fundamental domain which are invariant under the modular transformations
+indicated. We then generalise these fixed points to τf = γτS , γτST , γτT S and γτT in the
+upper half complex plane, and show that it is sufficient to consider γ ∈ ΓN . Focussing on
+level N = 4, corresponding to the flavour group S4 , we consider all the resulting triplet
+modular forms at these fixed points up to weight 6. We then apply the results to obtain
+new predictive examples of lepton mixing, with different residual subgroups in the charged
+lepton sector and each of the right-handed neutrinos sectors. In the minimal case of two
+right-handed neutrinos, we find three phenomenologically viable cases in which the light
+neutrino mass matrix only depends on three free parameters, and the lepton mixing takes
+the trimaximal TM1 pattern for two examples. Finally, we generalize the results to examples
+with three right-handed neutrinos, also considering the level N = 3 case, corresponding to
+A4 flavour symmetry, listing the values of modular forms at the fixed points in this case also.
+    It is interesting to compare the modular symmetry approach here to the tri-direct CP
+approach in usual discrete flavour symmetry based on the residual symmetry [40, 41], which
+can also give rise to very predictive models such as the Littlest seesaw model based on
+CSD(n) with n = 3, 4 or a variant [42–45]. In the present work, we shall also follow the
+tri-direct approach but in the context of modular invariant models and without CP. In the
+minimal scenario, with two right-handed neutrinos, the two columns of the Dirac neutrino
+mass matrix are modular forms which are aligned along certain directions at some special
+values of τ . One of the minimal   √ S4 cases corresponds to a new Littlest Modular Seesaw
+based on CSD(n) with n = 1 + 6 ≈ 3.45, intermediate between CSD(3) and CSD(4).
+    The paper is organized as follows. In section 2, we give a brief review on the modular
+symmetry and the modular forms of level 4 are constructed from the products of the Dedekind
+η function. In section 3, we analyze the nontrivial fixed points τf of the complex modulus
+which preserves a residual modular subgroup. We find there are infinity fixed modulus with
+the form τf = γτS , γτST√
+                          , γτT S and γτT √
+                                          , where γ is an arbitrary modular transformation and
+τS = i, τST = − 2 + i 2 , τT S = 2 + i 23 , τT = i∞. However, the independent alignments
+                   1      3         1
+
+of modular forms at the fixed points are finite. In section 4, we present the framework of
+tri-direct modular model, the minimal scenario is based on the two right-handed neutrinos
+model, and we generalize this approach to the three right-handed neutrinos case. In order
+to show concrete examples, we analyze the tri-direct modular models for the S4 group.
+Furthermore, in section 5 we present the cases which can also be obtained, if the modular
+symmetry is A4 instead of S4 . We conclude in section 6. Finally the group theory of S4 as
+well as Clebsch-Gordan coefficients in our basis are collected in Appendix A.
+
+
+2    Modular symmetry and modular form multiplets of
+     level N = 4
+   The modular group Γ is the group of linear fraction transformations which acts on the
+complex modulus τ in the upper half complex plane as follow,
+                         aτ + b
+              τ → γτ =          , with a, b, c, d ∈ Z, ad − bc = 1,    ℑτ > 0 .            (1)
+                         cτ + d
+We note that the map                              
+                                    aτ + b      ab
+                                           7→                                           (2)
+                                    cτ + d      cd
+is an isomorphism from the modular group to the projective matrix group P SL(2, Z) ∼     =
+SL(2, Z)/{±I}, where SL(2, Z) is the group of two-by-two matrices with integer entries and
+
+                                              3
+determinant equal to one. It is obvious that
+                             aτ + b                         −aτ − b
+                                        is the same as              ,                         (3)
+                             cτ + d                         −cτ − d
+therefore we identify                                               
+                               ab                              −a −b
+                                        is the same as                                        (4)
+                               cd                              −c −d
+in matrix notation. The modular group Γ can be generated by two generators S and T
+                                         1
+                               S : τ 7→ − ,         T : τ 7→ τ + 1 ,                          (5)
+                                         τ
+which are represented by the following two matrices of P SL(2, Z),
+                                                       
+                                     0 1               11
+                            S=             ,    T =         .                                 (6)
+                                    −1 0               01
+
+We can check that the generators S and T obey the relations,
+
+                                    S 2 = (ST )3 = (T S)3 = 1 .                               (7)
+
+The principal congruence subgroup of level N is the subgroup
+                                                                       
+                     ab
+          Γ(N ) =         ∈ SL(2, Z), b = c = 0 (mod N), a = d = 1 (mod N) ,                  (8)
+                     cd
+
+which is an infinite normal subgroup of SL(2, Z). It is easy to see that T N is an element of
+Γ(N ). The projective principal congruence subgroup is defined as Γ(N ) = Γ(N )/{±I} for
+N = 1, 2. For the values of N ≥ 3, we have Γ(N ) = Γ(N ) because Γ(N ) doesn’t contain the
+element −I. The quotient group ΓN ≡ Γ/Γ(N ) is the finite modular group, and it can be
+obtained by further imposing the condition T N = 1 besides those in Eq. (7).
+   A crucial element of the modular invariance approach is the modular form f (τ ) of weight
+k and level N . The modular form f (τ ) is a holomorphic function of the complex modulus τ
+and it is required to transform under the action of Γ(N ) as follows,
+                                                            
+                        aτ + b             k               ab
+                    f            = (cτ + d) f (τ ) for ∀          ∈ Γ(N ) .               (9)
+                        cτ + d                             cd
+
+The modular forms of weight k and level N span a linear space of finite dimension. It is
+always possible to choose a basis in this linear space such that the modular forms can be
+arranged into some modular multiplets fr ≡ (f1 (τ ), f2 (τ ), ...)T which transform as irreducible
+representation r of the finite modular group ΓN for even k [12, 29], i.e.
+
+                         fr (γτ ) = (cτ + d)k ρr (γ)fr (τ ) for ∀ γ ∈ Γ ,                    (10)
+
+where γ is the representative element of the coset γΓ(N ) in ΓN , and ρr (γ) is the represen-
+tation matrix of the element γ in the irreducible representation r.
+
+
+
+
+                                                4
+2.1     Modular forms of level 4
+    The modular forms of level 4 has been constructed in [24, 25] in terms of η ′ (τ )/η(τ ),
+where η(τ ) and η ′ (τ ) are the Dedekind eta function and its derivative. In this section, we
+shall construct the modular forms of level 4 from the products of η(τ ). The modular forms
+of weight k and level 4 form a linear space Mk (Γ(4)) as follow [46],
+                                                     M               η 2b−2a (4τ )η 5a−b (2τ )
+                            Mk (Γ(4)) =                          C                             ,                      (11)
+                                               a+b=2k, a,b≥0
+                                                                              η 2a (τ )
+
+where a, b and k are positive integers, and the Dedekind eta function η(τ ) is defined as [47–
+49],
+                                      ∞
+                                      Y
+                                 1/24
+                       η(τ ) ≡ q         (1 − q n ) , with q = e2πiτ ,                    (12)
+                                               n=1
+
+which satisfies the following well-known identities
+                                                                                 √
+                           η(τ + 1) = eiπ/12 η(τ ),              η(−1/τ ) =          −iτ η(τ ) .                      (13)
+
+We can read from Eq. (11) that the linear space Mk (Γ(4)) has dimension 2k + 1. As shown
+in [12, 29], the even weight modular forms of level 4 can be decomposed into irreducible
+representations of the inhomogeneous finite modular groups Γ4 ∼       = S4 , while odd weight
+modular forms can be arranged into irreducible representations of the homogeneous finite
+modular groups Γ′4 which is the double covering group of S4 . In the present work, we shall
+focus on the modular forms of even weights. For the weight 2 modular forms with k = 2,
+Eq. (11) implies that without loss of generality the basis vectors of M2 (Γ(4)) could be chosen
+to be
+                                     η 2b−2a (4τ )η 5a−b (2τ )
+                                                               ,                           (14)
+                                              η 2a (τ )
+with (a, b) = (0, 4), (1, 3), (2, 2), (3, 1) and (4, 0). To be more specific, the basis vectors of
+M2 (Γ(4)) are
+
+                            η 8 (4τ )                    η 4 (4τ )η 2 (2τ )                   η 8 (2τ )
+                   e1 (τ ) =          ,    e 2 (τ ) =                        ,     e 3 (τ ) =           ,
+                            η 4 (2τ )                          η 2 (τ )                        η 4 (τ )
+                                                                                                                      (15)
+                                η 14 (2τ )                           η 20 (2τ )
+                   e4 (τ ) = 4               ,      e 5 (τ ) =                     .
+                            η (4τ )η 6 (τ )                      η 8 (4τ )η 8 (τ )
+
+The q-expansions of the above basis vectors ei are given by
+
+      e1 (τ ) = q + 4q 3 + 6q 5 + 8q 7 + 13q 9 + . . . ,
+      e2 (τ ) = q 3/4 (1 + 2q + 3q 2 + 6q 3 + 5q 4 + 6q 5 + 10q 6 + 8q 7 + 12q 8 + 14q 9 + . . . ) ,
+      e3 (τ ) = q 1/2 (1 + 4q + 6q 2 + 8q 3 + 13q 4 + 12q 5 + 14q 6 + 24q 7 + 18q 8 + 20q 9 + . . . ) ,
+      e4 (τ ) = q 1/4 (1 + 6q + 13q 2 + 14q 3 + 18q 4 + 32q 5 + 31q 6 + 30q 7 + 48q 8 + 38q 9 . . . ) ,
+      e5 (τ ) = 1 + 8q + 24q 2 + 32q 3 + 24q 4 + 48q 5 + 96q 6 + 64q 7 + 24q 8 + 104q 9 + . . . . (16)
+
+Note that any modular form of weight 2 and level 4 can be written as a linear combination
+of e1,2,3,4,5 . Under the action of the generator T , it is easy to check that the basis vectors ei
+transform as
+            T                        T                           T                       T                    T
+   e1 (τ ) 7−→ e1 (τ ),    e2 (τ ) 7−→ −ie2 ,        e3 (τ ) 7−→ −e3 ,          e4 (τ ) 7−→ ie4 ,     e5 (τ ) 7−→ e5 . (17)
+
+
+                                                             5
+Under another generator S, we have
+                                     τ2
+                                      S
+                              e1 (τ ) 7−→ −
+                                         (16e1 − 32e2 + 24e3 − 8e4 + e5 ) ,
+                                     64
+                                 S   τ2
+                       e2 (τ ) 7−→ − (−16e1 + 16e2 − 4e4 + e5 ) ,
+                                     32
+                                 S   τ2
+                       e3 (τ ) 7−→ − (16e1 − 8e3 + e5 ) ,
+                                     16
+                                 S   τ2
+                       e4 (τ ) 7−→ − (−16e1 − 16e2 + 4e4 + e5 ) ,
+                                      8
+                                 S   τ2
+                       e5 (τ ) 7−→ − (16e1 + 32e2 + 24e3 + 8e4 + e5 ) .                   (18)
+                                      4
+We see that the basis vectors e1,2,3,4,5 are closed under S and T up to multiplicative factors,
+and they are mapped into themselves by the elements S 2 , (ST )3 , (T S)3 and T 4 . The above
+five modular forms can be organized into a doublet 2 and a triplet 3 of the finite modular
+group S4 1 ,                                                        
+                                                            Y3 (τ )
+                           (2)        Y1 (τ )       (2)
+                        Y2 (τ ) =              , Y3 (τ ) = Y4 (τ ) ,                    (19)
+                                      Y2 (τ )
+                                                              Y5 (τ )
+where
+         Y1 (τ ) = 16ω 2 e1 (τ ) − 8(2 + ω 2 )e3 (τ ) + ω 2 e5 (τ ),
+                                  √
+         Y2 (τ ) = 16e1 (τ ) + 8i 3e3 (τ ) + e5 (τ ),
+         Y3 (τ ) = −ω 2 [16e1 (τ ) + 16(1 − i)e2 (τ ) + 4(1 + i)e4 (τ ) − e5 (τ )] ,
+                      h                      √                           √                  i
+         Y4 (τ ) = −ω 16e1 (τ ) + 8(1 − 3)(−1 + i)e2 (τ ) − 2(1 + 3)(1 + i)e4 (τ ) − e5 (τ ) ,
+                                        √                            √
+         Y5 (τ ) = −16e1 (τ ) + 8(1 + 3)(1 − i)e2 (τ ) + 2(1 − 3)(1 + i)e4 (τ ) + e5 (τ ) ,    (20)
+                                                                                      (2)         (2)
+with ω = ei2π/3 . From Eq. (16), we can read out the q-expansion of Y2                      and Y3
+                                                                                               as follows,
+      Y1 (τ ) = ω 2 1 + 24q1 − 72q12 − 288q13 + 216q14 + 1296q15 − 2592q 6 − 5184q17 + . . . ,
+                                                                                                 
+
+      Y2 (τ ) = 1 − 24q1 − 72q12 + 288q13 + 216q14 − 1296q15 − 2592q 6 + 5184q17 + . . . ,
+      Y3 (τ ) = ω 2 (1 − 8q2 + 64q23 + 32q24 + 192q25 − 512q27 + 384q28 − 1664q29 + . . . ) ,
+      Y4 (τ ) = ω(1 − 8aq2 + 64bq23 + 32q24 + 192aq25 − 512bq27 + 384q28 − 1664aq29 + . . . ) ,
+      Y5 (τ ) = 1 − 8bq2 + 64aq23 + 32q24 + 192bq25 − 512aq27 + 384q28 − 1664bq29 + . . . ,           (21)
+                                    √                   √                 p                 1
+where the constants a = (−1 − 3)/2, b = (−1 + 3)/2, q1 = −i q/3 and q2 = (1 + i)q 1/4 .
+                                                                                            2
+Form the above expressions of q-expansion, we see that the modular forms Yi (i = 1, . . . , 5)
+satisfy the following constraints:
+                                               √
+              3Y12 − ω(Y52 + 2Y3 Y4 ) = 0,       3 (Y2 Y3 − Y1 Y5 ) − ω 2 (Y52 − Y3 Y4 ) = 0 ,
+                                               √
+              3Y22 − ω(Y42 + 2Y3 Y5 ) = 0,       3 (Y2 Y4 − Y1 Y3 ) − ω 2 (Y42 − Y3 Y5 ) = 0 ,
+                                                √
+              3Y1 Y2 − ω(Y32 + 2Y4 Y5 ) = 0,       3 (Y2 Y5 − Y1 Y4 ) − ω 2 (Y32 − Y4 Y5 ) = 0 .      (22)
+                                                                                                     (2)      (2)
+The weight 4 modular forms can be generated from the tensor products of Y2 and Y3 .
+There are 9 linearly independent weight 4 modular forms which can be arranged into S4
+irreducible representations 1, 1′ , 2, 3, 3′ as follow:
+                               
+                (4)     (2) (2)
+              Y1,I = Y2 Y2         = 2Y1 Y2 ,
+                                          1
+   1
+       In our working basis, the triplet representations 3 and 3′ correspond to 3′ and 3 of [24, 25] respectively.
+
+
+                                                         6
+                                           T
+               (4)     (2) (2)
+             Y2,I = Y2 Y2          = Y22 , Y12 ,
+                                 2
+                                                                               T
+               (4)     (2) (2)
+             Y3,I = Y2 Y3          = Y1 Y4 + Y2 Y5 , Y2 Y3 + Y1 Y5 , Y1 Y3 + Y2 Y4 ,
+                                 3
+                                                                                  T
+               (4)      (2) (2)
+             Y3′ ,I = Y2 Y3        = Y1 Y4 − Y2 Y5 , −Y2 Y3 + Y1 Y5 , Y1 Y3 − Y2 Y4 .         (23)
+                                    3′
+
+Notice that the other possible modular multiplets are either vanishing or parallel to the
+above modular multiplets:
+                                                                    
+               (4)       (2) (2)                  (4)          (2) (2)
+             Y1′ = Y2 Y2              = 0,     Y3,II = Y3 Y3               = (0, 0, 0)T ,
+                                   1′                                    3
+               (4)
+                      
+                          (2) (2)
+                                        3 (4)             (4)
+                                                                  
+                                                                      (2) (2)
+                                                                                   3 (4)
+             Y1,II = Y3 Y3            =    Y1,I ,        Y2,II = Y3 Y3            = Y2,I ,
+                                  1 2ω √                                      2   ω
+               (4)         (2) (2)                   (4)
+             Y3′ ,II = Y3 Y3           = −2 3ωY3′ ,I .                                     (24)
+                                         3′
+
+The linear space of modular forms of level 4 and weight 6 has dimension 2k+1 = 2×6+1 = 13,
+under the finite modular group S4 it can be decomposed into
+                             
+              (6)     (2) (4)
+            Y1 = Y2 Y2,I            = Y13 + Y23 ,
+                                1
+                             
+              (6)     (2) (4)
+            Y1′ = Y2 Y2,I           = Y13 − Y23 ,
+                                1 ′
+                                                     T
+              (6)     (2) (4)              2          2
+            Y2 = Y2 Y1,I            = 2Y1 Y2 , 2Y1 Y2 ,
+                                2
+                                                                    T
+              (6)     (2) (4)
+            Y3,I = Y3 Y1,I          = 2Y1 Y2 Y3 , 2Y1 Y2 Y4 , 2Y1 Y2 Y5 ,
+                                3
+                                                                                       T
+              (6)      (2) (4)
+            Y3,II = Y3 Y2,I         = Y22 Y4 + Y12 Y5 , Y12 Y3 + Y22 Y5 , Y22 Y3 + Y12 Y4
+                                 3
+                                                                                         T
+              (6)     (2) (4)
+            Y3′ = Y3 Y2,I           = Y22 Y4 − Y12 Y5 , −Y12 Y3 + Y22 Y5 , Y22 Y3 − Y12 Y4 .   (25)
+                               3′
+
+Higher weight modular forms can be constructed in the same fashion, see Refs. [24, 25] for
+modular forms of weight 8 and weight 10. Note that in our working basis the representation
+matrices are different from those of [24, 25], and they are related to the choices of [24, 25] by
+unitary transformation.
+
+
+3     Fixed points and residual modular symmetry
+   In this section, we shall first discuss the fixed point in the fundamental domain, subse-
+quently we study all the possible fixed points in the upper half complex plane. Finally we
+investigate the constraints on the neutrino and charged lepton mass matrices imposed by
+the residual modular symmetries at fixed points.
+
+3.1    Fixed point in the fundamental domain
+  If a modulus parameter τ0 is invariant under the action of a nontrivial SL(2, Z) transfor-
+mation γ0 ̸= ±I, we call τ0 is the fixed point of γ0 and γ0 is the stabilizer of τ0 , i.e.
+
+                                              γ0 τ0 = τ0 .                                    (26)
+
+
+
+                                                   7
+The fundamental domain of the modular group is denoted as F : |ℜτ | ≤ 12 , ℑτ > 0, |τ | ≥ 1.
+Firstly we consider the case that the fixed point τ0 is in the fundamental region τ0 ∈ F. The
+modular transformation γ0 can be generally parameterized as
+                            
+                      a0 b 0
+              γ0 =             , with a0 , b0 , c0 , d0 ∈ Z and a0 d0 − b0 c0 = 1 .       (27)
+                      c0 d 0
+
+Thus the fixed point condition of Eq. (26) gives
+
+                                               a0 τ0 + b0
+                                                            = τ0 .                        (28)
+                                               c0 τ 0 + d 0
+
+Multiplying c0 τ0 + d0 on both sides of Eq. (28), we can obtain2
+
+                                       c0 τ02 + (d0 − a0 )τ0 − b0 = 0 .                   (29)
+
+If c0 = 0, then we have τ0 = d0b−a
+                                0
+                                   0
+                                     which is outside the fundamental domain F. Consequently
+c0 should be non-vanishing with c0 ̸= 0. Thus the roots of equation in Eq. (29) are given by
+                                                p
+                                      a0 − d0 ± (a0 + d0 )2 − 4
+                               τ0 =                             .                       (30)
+                                                  2c0
+Since the modular parameter τ0 is in the fundamental domain and its imaginary part is
+positive ℑτ0 > 0, the constraint |a0 + d0 | < 2 should be satisfied. Therefore we have a0 +d0 =
+0, ±1, as the parameters a0 , b0 , c0 and d0 are all integers.
+
+      • a0 + d0 = 0
+        In this case, we have a0 = −d0 . The fixed modulus τ0 in Eq. (30) is of the following
+        form,
+                                                 a0   i
+                                           τ0 =     ± .                                  (31)
+                                                 c0  c0
+        Since τ0 is in fundamental region with |ℜτ0 | ≤ 21 and |τ0 | ≥ 1, thus we have the
+        following constraint,                             √
+                                      a0    1      1        3
+                                         ≤ ,           ≥      ,                       (32)
+                                      c0    2     c0       2
+        which implies
+                                            a0 = d0 = 0,        c0 = ±1 .                 (33)
+        Moreover, the unit determinant of γ0 requires a0 d0 − b0 c0 = 1, thus we find
+
+                                                  b0 = −c0 = ∓1 .                         (34)
+
+        Hence the modular transformation γ0 takes the form
+                                                  
+                                               0 1
+                                    γ0 = ∓            = ∓S .                              (35)
+                                              −1 0
+
+        Notice that S and −S lead to the same linear fractional transformation, as shown in
+        Eq. (4). Accordingly the fixed point is τ0 = i ≡ τS .
+  2
+      Notice that c0 τ0 + d0 ̸= 0 for τ0 in the fundamental domain.
+
+
+
+
+                                                       8
+• a0 + d0 = 1
+  The parameter d0 can be expressed in terms of a0 as
+
+                                              d0 = 1 − a0 .                     (36)
+
+  The solution for τ0 in Eq. (30) is simplified into
+                                                         √
+                                              2a0 − 1 ± i 3
+                                         τ0 =               .                   (37)
+                                                   2c0
+  The requirement of τ0 ∈ F entails
+                                                           √     √
+                                  2a0 − 1  1                 3     3
+                                          ≤ ,                  ≥     ,          (38)
+                                    2c0    2               2c0    2
+
+  which leads to
+                           a0 = 0, b0 = ∓1, c0 = ±1, d0 = 1 ,                   (39)
+  or
+                           a0 = 1, b0 = ∓1, c0 = ±1, d0 = 0 .                   (40)
+  As a consequence, γ0 and τ0 are fixed to be
+                                                        √
+                             0 −1                   −1 + i 3
+                      γ0 =            = −ST, τ0 =             ,
+                             1 1                       2
+                                                          √                   (41)
+                              0 1             2       1+i 3
+                      γ0 =            = −(T S) , τ0 =           ,
+                             −1 1                         2
+  or                                                              √
+                                  1 −1                          1+i 3
+                       γ0 =                  = −T S,       τ0 =       ,
+                                  1 0                             2
+                                                                       √      (42)
+                                  1 1                  2           −1 + i 3
+                       γ0 =                  = −(ST ) ,       τ0 =          .
+                                  −1 0                                2
+
+• a0 + d0 = −1
+  In this case, the parameter d0 = −1 − a0 and the solution of τ0 is
+                                                   √
+                                        2a0 + 1 ± i 3
+                                   τ0 =               .                         (43)
+                                             2c0
+  The condition τ0 ∈ F imposes the following constraints,
+                                                           √     √
+                                  2a0 + 1  1                 3    3
+                                          ≤ ,                  ≥    .           (44)
+                                    2c0    2               2c0   2
+
+  Hence the parameters a0 , b0 , c0 and d0 are determined to be
+
+                         a0 = −1,         b0 = ∓1,     c0 = ±1,     d0 = 0 ,    (45)
+
+  or
+                         a0 = 0,     b0 = ∓1,        c0 = ±1,     d0 = −1 .     (46)
+
+
+                                                9
+      The modular transformation γ0 and the corresponding fixed point τ0 are found to be
+      given by                                                 √
+                                −1 −1           2         −1 + i 3
+                         γ0 =            = (ST ) , τ0 =               ,
+                                1 0                           2
+                                                        √                         (47)
+                                −1 1                 1+i 3
+                         γ0 =          = T S, τ0 =           ,
+                                −1 0                    2
+      or                                                     √
+                                 0 −1                    1 + i  3
+                          γ0 =           = (T S)2 , τ0 =          ,
+                                 1 −1                       2
+                                                             √                    (48)
+                                  0 1                   −1 + i 3
+                          γ0 =            = ST, τ0 =                .
+                                 −1 −1                      2
+                                   √                        √
+      We see that τST = −1+i
+                           2
+                             3
+                               and τT S = 1+i2 3 are the fixed points of the modular
+      transformation ±ST and ±T S respectively. Moreover they are related by modular
+      transformation T ,
+                                      T τST = τT S .                            (49)
+      Furthermore, there is a fourth fixed point τ0 = i∞. It is easy to check that i∞ is
+      invariant under the action of T as T (i∞) = i∞ + 1 = i∞. We shall denote τT ≡ i∞
+      in the following. In short, we have only the following four nontrivial fixed points in
+      the fundamental domain,
+                                           √                 √
+                                      1      3          1      3
+                    τS = i, τST = − + i        , τT S = + i      , τT = i∞ .            (50)
+                                      2     2           2     2
+                                           (k)
+   In general, a modular multiplet Yr (τ ) of weight k in the irreducible representation r of
+the finite modular group ΓN satisfies the following property,
+
+                                Yr(k) (γτ ) = Jk (γ, τ )ρr (γ)Yr(k) (τ ) ,                 (51)
+
+where Jk (γ, τ ) is the so-called automorphy factor [47],
+                                                              
+                                                 k        a b
+                            Jk (γ, τ ) ≡ (cτ + d) , γ=           ∈ Γ.                      (52)
+                                                           c d
+
+At the fixed point τ0 , Eq. (51) gives us,
+
+                     Yr(k) (τ0 ) = Yr(k) (γ0 τ0 ) = (c0 τ0 + d0 )k ρr (γ0 )Yr(k) (τ0 ) ,   (53)
+
+which implies
+                                ρr (γ0 )Yr (τ0 ) = Jk−1 (γ0 , τ0 )Yr (τ0 ) ,               (54)
+Hence the modular multiplets Yr (τ0 ) at the fixed point τ0 is actually the eigenvector of the
+representation matrix ρr (γ0 ) with eigenvalue Jk−1 (γ0 , τ0 ). It is straightforward to obtain
+                                       
+                                   0 1
+                           S=             ,     J1 (S, τS ) = −i ,
+                                   −1 0
+                                           
+                                     0 1
+                           ST =               ,     J1 (ST, τST ) = ω 2 ,
+                                    −1 −1
+                                        
+                                    −1 1
+                           TS =             ,    J1 (T S, τT S ) = ω 2 ,
+                                    −1 0
+
+                                                    10
+                        τS                       τST                        τT S                     τT
+    (2)
+  Y2               YS (1, −1)                  Y (0, 1)                  YT S (1, 0)             YT (1, ω)
+    (2)     ω
+                           √    √            √ ST
+  Y3      − √3 YS (1, 1 + 6, 1 − 6)           3ωYST (0, 1, 0)         2ω
+                                                                    − √3 YT S (1, 1, − 12 )     YT (1, ω 2 , ω)
+    (4)
+  Y1                 −2YS2                         0                          0                     2ωYT2
+    (4)
+  Y2                Y 2 (1, 1)                   2
+                                                Y (1, 0)                   2
+                                                                         YT S (0, 1)            ω 2 YT2 (1, ω)
+    (4)         √ S2                         √ ST2
+  Y3        −2 2ωYS (1, − 21 , − 12 )          3ωYST (0, 0, 1)        2ω
+                                                                    − √3 YT2S (1, − 21 , 1)   2ω 2 YT2 (1, ω 2 , ω)
+    (4)    2ω 2
+                          q
+                             3
+                                     q
+                                       3
+                                              √                      2ω 2
+  Y3′     −√  Y
+             3 S
+                 (1, 1 −     2
+                               , 1 +   2
+                                         )         2
+                                             − 3ωYST  (0, 0, 1)     −√  Y (1, − 21 , 1)
+                                                                       3 TS
+                                                                                                   (0, 0, 0)
+    (6)                                                3
+  Y1                    0                            YST                    YT3S                   2YT3
+    (6)
+  Y1′                −2YS3                             3
+                                                     YST                   −YT3S                     0
+    (6)
+  Y2             −2YS3 (1, −1)                      (0, 0)                 (0, 0)                    3
+                                                                                               2ωYT (1, ω)
+    (6)    2ω 3
+                         √         √
+  Y3,I     √  Y (1, 1 + 6, 1 − 6)
+             3 S
+                                                   (0, 0, 0)              (0, 0, 0)           2ωYT3 (1, ω 2 , ω)
+    (6)    2ω 3
+                          q
+                            3
+                                    q
+                                       3
+                                             √      3                ω
+  Y3,II   −√  Y
+             3 S
+                 (1, 1 −    2
+                              , 1 +    2
+                                         )       3ωYST (1, 0, 0)     √  Y 3 (1, −2, −2)
+                                                                       3 TS
+                                                                                              2ωYT3 (1, ω 2 , ω)
+    (6)         √                            √
+  Y3′       −2 2ωYS3 (1, − 21 , − 12 )              3
+                                                 3ωYST (1, 0, 0)    − √ω3 YT3S (1, −2, −2)         (0, 0, 0)
+
+Table 1: The values of the modular forms with weights k = 2, 4, 6 and level 4 at the fixed points τS , τST ,
+τT S and τT , where YS ≃ −1.045 − 0.603i, YST ≃ 1.793, YT S ≃ −0.896 − 1.553i and YT ≃ −0.5 − 0.866i.
+
+                                     
+                                     11
+                                T =     ,            J1 (T, τT ) = 1 .                                         (55)
+                                     01
+
+Therefore the automorphy factor Jk (γ0 , τ0 ) at the fixed points τS , τST , τT S and τT must be
+a phase with unit absolute value. We find that the weight two modular forms at these fixed
+points take the following values
+                                                                            
+                                                                      1√
+                    (2)             1            (2)         ω
+                  Y2 (τS ) = YS           ,   Y3 (τS ) = − √ YS 1 + √6 ,
+                                   −1                         3      1− 6
+                                                                      
+                                     
+                                                            √          0
+                    (2)               0           (2)
+                  Y2 (τST ) = YST          ,   Y3 (τST ) = 3ωYST 1 ,
+                                      1
+                                                                       0
+                                                                       
+                                                                       1
+                    (2)               1           (2)         2ω
+                  Y2 (τT S ) = YT S        ,   Y3 (τT S ) = − √ YT S  1  ,
+                                      0                          3      − 12
+                                                             
+                                                             1
+                    (2)             1          (2)
+                  Y2 (τT ) = YT         ,    Y3 (τT ) = YT ω 2  ,
+                                                                                           (56)
+                                    ω
+                                                               ω
+
+with YS ≃ −1.045 − 0.603i, YST ≃ 1.793, YT S ≃ −0.896 − 1.553i and YT ≃ −0.5 − 0.866i.
+                                  (2)
+From Eq. (54) we know that Y3 (τS ) is an eigenvector of the representation matrix ρ3 (S)
+with eigenvalue −1. However ρ3 (S) has two degenerate eigenvalues −1, consequently the
+                 (2)
+alignment of Y3 (τS ) can not be uniquely fixed by Eq. (54). It is remarkable that modular
+                                                                   (2)
+symmetry helps to break the degeneracy in some sense and fix Y3 (τS ) along the direction
+       √          √ T
+ 1, 1 + 6, 1 − 6 . The values of the modular forms of level 4 up to weight 6 at the fixed
+points τS , τST , τT S and τT are summarized in table 1. In the present work, we are mainly
+concerned with the triplet modular forms transforming as 3 or 3′ .
+
+
+
+                                                       11
+3.2    Fixed points in upper half complex plane
+    Let us consider the general fixed points τf of the modular transformation γf in the upper
+half complex plane. By definition, τf must be related to some modulus τ ′ ∈ F by certain
+modular transformation γ ′ , i.e., τf = γ ′ τ ′ . Then the fixed point condition γf τf = τf becomes
+
+                                             γf γ ′ τ ′ = γ ′ τ ′ .                             (57)
+
+Multiplying γ ′−1 from left on both sides of the above equation, we can obtain
+
+                                           γ ′−1 γf γ ′ τ ′ = τ ′ ,                             (58)
+
+which is exactly the fixed point condition Eq. (26) inside the fundamental domain. Hence
+we have
+                                   τ ′ = τ0 ∈ {τS , τST , τT S , τT } ,
+                                                                                    (59)
+                          γ ′−1 γf γ ′ = γ0 ∈ {±S, ±ST, ±T S, ±T } .
+Hence the fixed point τf of the modular group and the corresponding stabilizer γf are given
+by
+                          τf = γ ′ τ0 ,  γf = γ ′ γ0 γ ′−1 , γ ′ ∈ Γ ,                 (60)
+ where γ ′ is an arbitrary modular symmetry element. It is straightforward to check γf τf = τf
+which means that τf is really the fixed point of γf . Hence all fixed points are related
+to τS , τST , τT S , and τT by modular transformations. For illustration, we display part of
+the fixed points of the modular group in figure 1. Since there are infinity fixed points, it
+is impossible to show all the fixed points. From Eq. (60) we see that only the modular
+symmetry transformation conjugate to γ0 can have fixed point. In other words, γf and γ0
+must belong to the same conjugacy class. The value of the modular form at the fixed point
+γf is
+                            Yr (τf ) = Yr (γ ′ τ0 ) = Jk (γ ′ , τ0 )ρr (γ ′ )Yr (τ0 ) ,   (61)
+which implies that the direction of Yr (τf ) is proportional to ρr (γ ′ )Yr (τ0 ). The modular group
+Γ can be decomposed into disjoint union of right cosets of the principal congruence subgroup
+Γ(N ) in Γ,
+                                     |ΓN |
+                                      [
+                                Γ=         gi Γ(N ),    gi ∈ ΓN ,                                (62)
+                                       i=1
+
+where we taken into account the fact ΓN = Γ/Γ(N ) such that the finite modular group ΓN
+can be regarded as the system of right coset representatives of Γ(N ) in Γ. As a consequence,
+any element γ ∈ Γ can always be written as γ = gi h, h ∈ Γ(N ), thus ρr (γ) = ρr (gi )ρr (h) =
+ρr (gi ) because of the representation matrix ρr (h) = 1. Therefore the alignment Yr (gi hτ0 ) is
+proportional to ρr (gi )Yr (τ0 ) and it is independent of h ∈ Γ(N ). The nonequivalent directions
+of the modular forms Yr (τf ) at fixed points are actually generated by the finite modular group
+ΓN . Although there are infinite numbers of fixed points τf , it sufficient to only consider these
+fixed points τf which belong to the orbits ΓN τS , ΓN τST , ΓN τT S and ΓN τT . Moreover, for any
+fixed point τ0 = τS , τST , τT S or τT in the fundamental domain, the corresponding stabilizer
+subgroup is an abelian subgroup generated by γ0 and it is denoted as StabΓN (τ0 ) ≡ ⟨γ0 ⟩.
+We can decomposeSthe modular group ΓN into the right coset of the stabilizer subgroup
+StabΓN (τ0 ): ΓN = i Ai StabΓ (τ0 ) where Ai is the right coset representative element. Thus
+the orbit ΓN τ0 can be generally simplified into
+                                         [                      [
+                                ΓN τ0 =      Ai StabΓ (τ0 )τ0 =   Ai τ0 .                     (63)
+                                       i                              i
+
+
+                                                      12
+Figure 1: The fixed points of the modular group, it is impossible to display all of them because there are
+infinite fixed points. The red region and yellow region are the fundamental domains of Γ and Γ(4) respectively.
+The fixed points are displayed in solid (hollow) circles and diamonds in (outside) the fundamental domain
+of Γ(4).
+
+
+Hence the number of the independent modulus in the orbit ΓN τ0 is equal to |ΓN |/|StabΓ (τ0 )|
+which is the number of distinct right cosets of StabΓN (τ0 ). Here the notation |G| denotes
+the order of a group G. Furthermore, after some algebra, we can show that the modular
+multiplet Yr (τf ) has the following property
+
+                                    Yr (τf ) = Jk (γ0 , τ0 )ρr (γf )Yr (τf ) ,                            (64)
+
+which gives rise to
+                                   ρr (γf )Yr (τf ) = Jk−1 (γ0 , τ0 )Yr (τf ) .                           (65)
+This means that the modular multiplet Yr (τf ) at the fixed point τf is an eigenvector of the
+representation matrix ρr (γf ) with the eigenvalue Jk−1 (γ0 , τ0 ) given in Eq. (55). We give the
+nontrivial and nonequivalent fixed points and the corresponding alignments of the triplet
+modular forms of level 4 in table 2. As we shall show in the present work, these alignments
+at the fixed points could give a rich phenomenology of neutrino mixing in the framework of
+tri-direct modular approach.
+
+
+                                                       13
+                                         The alignments of triplet modular forms Y3,3′ (γτS ) of level 4 up to weight 6
+                                                                      (2)         (6)                 (4)             (6)                    (4)               (6)
+                     γ                        γτS                 Y3 (γτS ), Y3,I (γτS )            Y3 (γτS ), Y3′ (γτS )               Y3′ (γτS ), Y3,II (γτS )
+                                                                            √         √                                                        q           q
+                   {1, S}                       i                  (1, 1 + 6, 1 − 6)                      (1, − 2 , − 12 )
+                                                                                                                 1
+                                                                                                                                        (1, 1 − 32 , 1 + 32 )
+                                                               1
+                                                                            √ 1           √
+             {T 2 , T 2 S}                    2+i          (1, 3 (−1 + i 2), 3 (−1 + i 2))                 (0, 1, −1)                         (1, − √i2 , − √i2 )
+                                                                            √             √
+            {ST 2 S, ST 2 }                 − 52 + 5i      (1, − 13 (1 + i 2), − 31 (1 + i 2))             (0, 1, −1)                           (1, √i2 , √i2 )
+                                              8
+                                                                            √         √                                                           q             q
+          {(ST 2 )2 , T 2 ST 2 }           − 13  + 13i             (1, 1 − 6, 1 + 6)                      (1, − 12 , − 12 )              (1, 1 + 32 , 1 − 32 )
+                                                                            √           √                         2
+                                                                                                                                                  q               q
+              {ST, ST S}                    − 21 + 2i        (1, ω 2 (1 + 6), ω(1 − 6))                  (1, − ω2 , − ω2 )           (1, ω 2 (1 − 32 ), ω(1 + 32 ))
+                                                                           √        2      √                                                                    2
+                {T S, T }                     1+i         (1, − ω3 (1 + i 2), − ω3 (1 + i 2))              (0, 1, −ω)                         (1, √iω2 , iω
+                                                                                                                                                         √ )
+                                                                                                                                                           2
+                                                                            √           √                                2
+                                                                                                                                               q             q
+             {(ST )2 , T 3 }                −1 + i            (1, ω(1 + 6), ω(1 − 6))                    (1, − ω2 , − ω2 )           (1, ω(1 − 2 ), ω 2 (1 + 32 ))
+                                                                                                                                                   3
+
+                                             1     i          ω2
+                                                                            √ ω            √                                                               2
+            {(T S)2 , T ST }                 2
+                                                +2        (1, 3 (−1 + i 2), 3 (−1 + i 2))                 (0, 1, −ω )  2
+                                                                                                                                            (1, − iω
+                                                                                                                                                  √ , −√  iω
+                                                                                                                                                              )
+                                                                            √           √                                                       q2          2   q
+                                             3     i                                                              2
+               2
+          {(T ST, T ST }     3
+                                             2
+                                                + 2
+                                                             (1,  ω  2
+                                                                       (1 −   6), ω(1 +   6))            (1, − ω2 , − ω2 )           (1, ω (1 + 2 ), ω(1 − 32 ))
+                                                                                                                                         2         3
+
+                                             3
+                                                                           √            √                                2
+                                                                                                                                               q                q
+         {(T ST 2 , T ST 2 S}                5
+                                                + 5i         (1, ω(1 − 6), ω 2 (1 + 6))                  (1, − ω2 , − ω2 )           (1, ω(1 + 32 ), ω 2 (1 − 32 ))
+                                             13     i         ω
+                                                                           √ ω2            √                                                                         2
+         {T 3 ST 2 , ST 2 ST }               5
+                                                +5        (1, 3 (−1 + i 2), 3 (−1 + i 2))                  (0, 1, −ω)                         (1, − √iω2 , − iω
+                                                                                                                                                             √ )
+                                            17                     2        √              √                                                           2
+                                                                                                                                                               2
+          {T 2 ST 3 , T 3 ST }              10
+                                                + 10i     (1, − ω3 (1 + i 2), − ω3 (1 + i 2))             (0, 1, −ω 2 )                             iω
+                                                                                                                                                (1, 2 , 2 )
+                                                                                                                                                    √      iω
+                                                                                                                                                           √
+
+                                         The alignments of triplet modular forms Y3,3′ (γτST ) of level 4 up to weight 6
+                                                            (2)              (4)                (4)     (6)             (6)                          (6)
+                     γ                        γτST        Y3 (γτST ) Y3 (γτST ) , Y3′ (γτST ) Y3,II (γτST ), Y3′ (γτST )                           Y3,I (γτST )
+          {1, ST, (ST )2 }                      ω           (0, 1, 0)                (0, 0, 1)                  (1,
+                                                                                                                  √0, 0) √
+                                                                   2
+         {T 2 , T S, T 2 ST }                 ω +√2       (1, − ω2 , ω)            (1, ω 2 , − ω2 )    (1, 1 + i 3, 1 − i 3)
+                                             −5+i 3                                              2                √         √
+      {ST 2 S, (T S)2 , T ST 2 }                14 √
+                                                          (1, − ω2 , ω 2 )         (1, ω, − ω2 )       (1, 1 − i 3, 1 + i 3)
+                                             −9+i 3
+     {(ST 2 )2 , T 3 ST 2 , T 2 ST 3 }          14
+                                                           (1, − 12 , 1)            (1, 1, − 12 )             (1, −2, −2)                            (0, 0, 0)
+           {(S, T, T ST }                     −ω 2         (1, 1, − 12 )            (1, − 12 , 1)             (1, −2, −2)
+                                                                         2
+         {T 3 ST, T 3 , T 2 S}                ω +√3       (1, ω, − ω2 )            (1, − ω2 , ω 2 )         (1, −2ω, −2ω 2 )
+                                              9+i 3
+     {T ST 3 , T 2 ST 2 , T ST 2 S}             14 √
+                                                            (0, 0, 1)                (0, 1, 0)                  (1, 0, 0)
+                                             −3+i 3                                         2
+       {ST 2 ST, ST 2 , ST S}                    6
+                                                          (1, ω 2 , − ω2 )         (1, − ω2 , ω)            (1, −2ω 2 , −2ω)
+                                         The alignments of triplet modular forms Y3,3′ (γτT S ) of level 4 up to weight 6
+                                                            (2)               (4)              (4)      (6)             (6)                          (6)
+                    γ                         γτT S       Y3 (γτT S )       Y3 (γτT S ), Y3′ (γτT S ) Y3,II (γτT S ), Y3′ (γτT S )                 Y3,I (γτT S )
+          {1, T S, (T S)2 }                   −ω√2         (1, 1, − 12 )            (1, − 12 , 1)             (1, −2, −2)
+                                              5+i 3
+       {T 2 , (ST )2 , T 2 ST 3 }             √ 2
+                                                         (1, ω, − 21 ω 2 )        (1, − 12 ω, ω 2 )         (1, −2ω, −2ω 2 )
+                                                3i−3                   1                 1 2
+       {ST 2 S, ST, T 3 ST 2 }               √ 6
+                                                         (1, ω 2
+                                                                 , −   2
+                                                                         ω)       (1, −  2
+                                                                                           ω   , ω)         (1, −2ω 2 , −2ω)
+                                               3i−23
+      {(ST 2 )2 , T 2 ST, T ST 2 }              38
+                                                            (0,  0,  1)              (0, 1,   0)                (1, 0, 0)                            (0, 0, 0)
+           {S, T 3 , ST S}                      ω           (0, 1, 0)                (0, 0, 1)                  (1, 0, 0)
+                                                     5/6
+     {T ST, T 2 ST 2 , ST 2 ST }
+        3
+                                           3 + (−1)√
+                                                     3
+                                                           (1, −   1
+                                                                   2
+                                                                     , 1)           (1, 1,  −  1
+                                                                                               2
+                                                                                                 )            (1, −2, −2)
+                                                   √
+                                              19+i 3
+         {T ST 3 , T, T 2 S}                    26√
+                                                      (1, − 21 ω 2 , ω)        (1, ω 2 , − 12 ω)           (1, −2ω 2 , 2ω)
+                                              3+i 3
+       {T ST 2 S, ST 2 , T ST }                  6
+                                                      (1, − 21 ω, ω 2 )        (1, ω, − 12 ω 2 )          (1, −2ω, −2ω 2 )
+                                        The alignments of triplet modular forms Y3,3′ (γτT ) of level 4 up to weight 6
+                                                                        (2)        (4)             (6)     (6)                               (4)               (6)
+                   γ                         γτT                      Y3 (γτT ), Y3 (γτT ), Y3,I (γτT ), Y3,II (γτT )                    Y3′ (γτT ), Y3′ (γτT )
+            {1, T, T 2 , T 3 }               i∞
+                                                                                         (1, ω 2 , ω)
+ {ST 2 S, ST 2 ST, (ST 2 )2 , T ST 2 S}      − 12
+                     2         2
+        {ST, (T S) , S, ST }                   0
+                                                                                         (1, ω, ω 2 )                                                (0, 0, 0)
+  {T 2 ST, T 2 ST 3 , T 2 ST 2 , T 2 S}        2
+     {T S, T ST 2 , T ST 3 , T ST }            1
+                                                                                          (1, 1, 1)
+   {(ST )2 , T 3 ST 2 , T 3 ST, ST S}        −1
+
+                                                                                       (2)            (4)                  (6)
+Table 2: The alignments of the triplet modular forms Y3,3′ (τf ), Y3,3′ (τf ) and Y3,3′ (τf ) of level 4 at the fixed
+point τf . As shown in section 3, it is sufficient to only consider the fixed points τf = γτS , γτST , γτT S ,
+γτT with γ ∈ S4 . In the second column of the table, we have identified the modulus parameter τ with
+T 4 τ = τ + 4, the reason is T 4 = 1 in the S4 group and Yr (τ ) = Yr (τ + 4) for any modular multiplet Yr .
+
+
+
+3.3         Residual modular symmetry and its implication
+   We assume that neutrinos are Majorana particles in the following. The charged lepton
+and neutrino mass terms in modular invariant approach can be generally written as
+                                                                                         1
+                                   Wm = −(ye )ij Eic Ye (τ )Lj Hd −                        (yν )ij Li Lj Yν (τ )Hu Hu ,                                                  (66)
+                                                                                        2Λ
+where the two-component notation of the fermion fields is used. The fields Li and Eic =
+ec , µc , τ c stand for the left-handed lepton doublets and the right-handed charged leptons
+respectively, Hu and Hd are Higgs doublets, and Ye (τ ) and Yν (τ ) are modular forms. The
+                                                                              0
+neutral components of the Higgs fields acquire vacuum expectation values ⟨Hu,d  ⟩ = vu,d after
+the electroweak symmetry breaking, then the charged lepton and neutrino mass matrices
+
+                                                                                  14
+can be read off as
+                                                                                   v2
+                               me (τ ) = ye Ye (τ )vd ,        mν (τ ) = yν Yν (τ ) u .                            (67)
+                                                                                   Λ
+Under a generic modular transformation γ ∈ Γ, the lepton fields L = (L1 , L2 , L3 ) and
+E c = (ec , µc , τ c )T transform as
+                           γ                                      γ
+                       L 7→ (cτ + d)−kL ρL (γ)L,             E c 7→ (cτ + d)−kE ρE (γ)L ,                          (68)
+
+where −kL and −kE are the modular weights of L and E c respectively. Modular invari-
+ance requires that the summation of the modular weights of each term in Eq. (66) should
+be vanishing and the mass matrices me (τ ) and mν (τ ) should transform under a modular
+transformation as
+                                   γ
+                         me (τ ) 7→ me (γτ ) = (cτ + d)kL +kE ρ∗E (γ)me (τ ) ρ†L (γ) ,
+                                   γ                                                                               (69)
+                         mν (τ ) 7→ mν (γτ ) = (cτ + d)2kL ρ∗L (γ)mν (τ ) ρ†L (γ) .
+
+In modular invariant models, the vacuum expectation value of the complex modulus ⟨τ ⟩ is
+the unique source offlavour symmetry breaking. If ⟨τ ⟩ is at some fixed point ⟨τ ⟩ = τf ,
+a residual subgroup γfn : n ∈ Z generated by the stabilizer γf would be preserved. For
+example, the residual symmetries are Z2S ≡ √ {1, S} and Z3ST ≡ {1, ST, (ST )2 } respectively
+for ⟨τ ⟩ = τS = i and ⟨τ ⟩ = τST = (−1 + i 3)/2. In the following, we shall discuss the
+constraints on the lepton mass matrices me (τ ) and mν (τ ) imposed by the residual modular
+symmetry. At the fixed point τf which fulfills τf = γf τf , we have
+
+                      me (τf ) = me (γf τf ) = JkL +kE (γf , τf )ρ∗E (γf )me (τf ) ρ†L (γf ) ,
+                                                                                                                   (70)
+                      mν (τf ) = mν (γf τf ) = J2kL (γf , τf )ρ∗L (γf )mν (τf ) ρ†L (γf ) ,
+
+where JkL +kE (γf , τf ) = JkL +kE (γ0 , τ0 ) and J2kL (γf , τf ) = J2kL (γ0 , τ0 ) are certain phase fac-
+tors 3 , as shown in Eq. (55). From Eq. (70), we know that the hermitian combination of the
+charged lepton mass matrix m†e (τf )me (τf ) should be subject to the following constraint,
+
+                               ρ†L (γf )m†e (τf )me (τf )ρL (γf ) = m†e (τf )me (τf ) ,                            (71)
+
+which implies ρL (γf ) and m†e (τf )me (τf ) are commutable. The representation matrix ρL (γf )
+can be diagonalized by a unitary matrix Ue ,
+
+                                             Ue† ρL (γf )Ue = ρbL (γf ) ,                                          (72)
+
+where ρbL (γf ) is a diagonal unitary matrix and the non-vanishing entries are eigenvalues of
+ρL (γf ). Then we can see
+
+  Ue† m†e (τf )me (τf )Ue = Ue† ρ†L (γf )m†e (τf )me (τf )ρL (γf )Ue = ρb†L (γf )Ue† m†e (τf )me (τf )Ue ρbL (γf ) . (73)
+
+ If the diagonal entries of ρbL (γf ) are non-degenerate, then Ue† m†e (τf )me (τf )Ue is also diagonal
+since only a diagonal matrix is invariant when conjugated by a non-degenerate phase matrix.
+If ρbL (γf ) has two degenerate diagonal entries, only one column of Ue can be determined at
+the fixed point τf . In the same fashion, we can show that the neutrino mass matrix mν (τf ) is
+also diagonalized by the unitary transformation Ue in Eq. (72). As a result, the lepton mixing
+matrix would have six zeros for non-degenerate ρbL (γf ) or four zeros for partially degenerate
+   3
+     Using the identities Jk (γ1 γ2 , τ ) = Jk (γ1 , γ2 τ )Jk (γ2 , τ ) and Jk (γ −1 , γτ ) = Jk−1 (γ, τ ), one can prove
+Jk (γf , τf ) = Jk (γ ′ γ0 γ ′−1 , γ ′ τ0 ) = Jk (γ0 , τ0 )
+
+
+                                                          15
+ρbL (γf ) [21, 25], and this is not consistent with the experimental data. Therefore there are
+no phenomenologically viable models with one common fixed point τf in both neutrino and
+charged lepton sectors.
+     In order to accommodate the observed lepton mixing angles, it is assumed the complex
+modulus τ in the charged lepton and neutrino mass matrices takes two different values τf,e
+and τf,ν which break the modular symmetry into the residual subgroups generated by γf,e and
+γf,ν respectively in the charged lepton and neutrino sectors. In this approach, the trimaximal
+TM2 lepton mixing pattern can be obtained from the A4 modular group [21] and the models
+giving TM1 mixing are constructed with multiple modular S4 groups [35, 36]. Inspired by
+the tri-direct CP approach [40,41,45], in the following we shall present the tri-direct modular
+model which has three fixed moduli.
+
+
+4     New Predictive Examples of Lepton Mixing
+    The tri-direct approach is based on the minimal seesaw model with two right-handed
+                                  c           c
+neutrinos which are denoted as Natm   and Nsol  [40, 41, 45]. In this section we shall generalize
+the tri-direct approach to the modular invairance models, and the flavon fields would be
+replaced by modular forms. The superpotential for the charged lepton and neutrino masses
+in the tri-direct modular model is of the following form
+
+              W = −ye E c Ye (τ )LHd − yatm LYatm (τ )Natm
+                                                         c                        c
+                                                             Hu − ysol LYsol (τ )Nsol Hu
+                   1            c  c      1       c    c
+                  − Matm Natm     Natm − Msol Nsol  Nsol   ,                                      (74)
+                   2                      2
+where we don’t specify whether the above operators arise from only one independent or
+several independent modular invariant contractions. We assign the lepton doublets L to
+                                                                                         c          c
+triplet of the finite modular group ΓN , while both right-handed neutrinos Natm              and Nsol
+transform as singlets of ΓN . Then modular invariance requires Yatm (τ ) and Ysol (τ ) are triplet
+                                                                                             c
+modular forms. For instance, in the case of N = 4, we can assume L ∼ 3, Natm                     ∼ 1,
+   c       ′                           ′                  c      ′ c                   ′
+Nsol ∼ 1 , Yatm (τ ) ∼ 3, Ysol (τ ) ∼ 3 or L ∼ 3, Natm ∼ 1 , Nsol ∼ 1, Yatm (τ ) ∼ 3 , Ysol (τ ) ∼ 3.
+                      c    c                                                             c         c
+The cross term Natm      Nsol could be forbidden by proper weight assignment of Natm         and Nsol .
+Motivated by the idea of tri-direct CP approach [40,41,45], we shall consider the scenario of
+three moduli in the theory: τe and its vacuum expectation value (VEV) at certain fixed point
+τf,e break the modular symmetry in the charged lepton sector, τatm and τsol are responsible for
+the breaking of modular symmetry in the atmospheric and solar neutrino sectors respectively.
+     Similar to section 3.3, the charged lepton mass matrix is determined to be me (τe ) =
+ye Ye (τe )vd and it is diagonalized by the unitary matrix Ue fulfilling Ue† ρL (γf,e )Ue = ρbL (γf,e )
+at the fixed point ⟨τe ⟩ = τf,e . Notice that Ue is determined up to permutations and phases of
+its column vectors since the order of the charged lepton masses is undefined in our framework.
+Subsequently we can read out the neutrino Dirac mass matrix and the Majorana mass matrix
+of right-handed neutrinos,
+                                                                                      
+                                                                        Matm     0
+              mD = yatm Yatm (τatm ) vu , ysol Ysol (τsol ) vu ,   mN =                    ,     (75)
+                                                                          0      Msol
+                                                                       c                      c
+where the Clebsch-Gordan coefficients in both contractions yatm LYatm Natm Hu and ysol LYsol Nsol Hu
+are omitted for notation simplicity. The effective light neutrino mass matrix is given by the
+seesaw formula mν = −mD m−1       T
+                             N mD which implies
+
+                                   y2 v2             y2 v2
+                             mν = − atm u Yatm Yatm
+                                                 T
+                                                    − sol u Ysol Ysol
+                                                                   T
+                                                                      .                           (76)
+                                    Matm              Msol
+
+                                                  16
+           Case      Ge          Yatm            Ysol                τf,atm              τf,sol
+                                    (2)             (6)                             2
+            A                    Y3              Y3′                 τS = i        T τST = 2 + ω
+                   Z3ST         (4)     (6)         (2)            2
+            B                 Y3 , Y3′           Y3             T τS = 2 + i            τS = i √
+                          2         (2)         (4)     (4)
+            C      Z4ST          Y3           Y3 , Y3′         T 3 τS = −1 + i   T ST τST = 9+i14 3
+                                                                                      3
+
+
+Table 3: The assignments for the modular forms Yatm and Ysol and the VEVs of τatm and τsol for the three
+phenomenologically viable cases of tri-direct modular approach with two right-handed neutrinos.
+
+
+We shall assume that the vacuum expectation values of τatm and τsol are certain fixed points
+⟨τatm ⟩ = τf,atm and ⟨τsol ⟩ = τf,sol so that some residual modular groups generated by γf,atm
+and γf,sol are preserved. In order to show concrete examples and find new interesting models,
+we shall perform a comprehensive study for the modular group S4 . Note that we leave the
+construction of tri-direct modular model in future work.
+
+4.1     Examples of N = 4
+   We have considered all possible fixed points of the three moduli τe , τatm , τsol and the
+corresponding alignments of triplets modular forms shown in table 2. We find three possible
+cases which can accommodate the experimental data on neutrino masses and mixing angles.
+The assignments for the modular forms Yatm and Ysol and the vacuum expectation values of
+the moduli τatm and τsol are summarized in table 3.
+
+4.1.1    Ge = Z3ST
+    If the VEV of the modulus τe is ⟨τe ⟩ = τST , the modular symmetry would be broken down
+to the residual subgroup Ge = Z3ST in the charged lepton sector. Since the representation
+matrix of the element ST is diagonal, the charged lepton diagonalization matrix would be a
+unit matrix Ue = 13×3 up to column permutations, and the lepton flavour mixing completely
+originates from the neutrino sector. From table 2 we can read out the alignments of the
+triplet atmospheric and solar modular forms at the fixed points,
+                                                                                  
+                                           1√                                   1√
+         Case A: Yatm (τf,atm = i) ∝ 1 + √6 , Ysol (τf,sol = 2 + ω) ∝ 1 + i√3 , (77)
+                                        1− 6                                1−i 3
+                                                                           
+                                             0                            1√
+         Case B: Yatm (τf,atm = 2 + i) ∝  1  , Ysol (τf,sol = i) ∝ 1 + √6 .          (78)
+                                            −1                         1− 6
+                                                                       √
+Notice that the case B corresponds to the CSD(n) model with n = 1+ 6, the two columns of
+the Dirac mass matrix are proportional to (0, 1, −1) and (1, n, 2 − n) respectively in CSD(n)
+model [42–45]. The predictive Littlest seesaw model and its variant are the cases of n =
+3 [42, 44, 50–52], n = 4 [43, 53–55] and n = −1/2 [45] respectively. It has been shown that
+the CSD(n) model can be reproduced from the S4 flavour symmetry in the tri-direct CP
+approach [40, 41], and the parameter n is constrained to be a generic real parameter by the
+S4 flavour symmetry and CP symmetry√        [40, 41]. Here the modular symmetry can fix the
+alignment parameter n to be 1 + 6. This is a remarkable advantage of modular symmetry
+with respect to discrete flavour symmetry. From Eq. (76), we find the neutrino mass matrix
+is predicted to be
+                               √     √                           √        √ 
+                        1√ 1 − √6 1 + 6                  1√    1−i √  3  1+i 3
+  Case A : mν = ma  1 − √6 7 − 2 6  −5√  + ms eiη  1 − i√3 −2 − 2i 3     4 √ ,
+                     1+ 6      −5   7+2 6             1+i 3       4     −2 + 2i 3
+
+                                                          17
+ Case    η/π    ma (meV)   ms /ma    χ2min   sin2 θ13   sin2 θ12   sin2 θ23   δCP /π    β/π     m2 (meV)   m3 (meV)   mee (meV)
+  A     0.818     2.166    1.722     3.804   0.0227      0.318      0.591     −0.369   −0.564    8.697      50.166      2.241
+  B     0.758    31.355    0.074     0.609   0.0223      0.318      0.553     −0.426   −0.473    8.610      50.264      2.300
+  C     0.533     4.352    7.334    11.188   0.0226      0.346      0.596     −0.365   −0.608    8.565      50.312      2.543
+
+Table 4: Results of the χ2 analysis for cases A, B and C. Here χ2min is the global minimum of the χ2 function.
+The parameter β denotes the Majorana CP violation phase, the predictions for the effective Majorana mass
+mee in neutrinoless double decay are listed in the last column. Note that the lightest neutrino is massless
+m1 = 0 for each case.
+                                                 √     √ 
+                     0 0 0                  1√ 1 − √6 1 + 6
+  Case B : mν = ma  0 1 −1  + ms eiη  1 − √6 7 − 2 6  −5√  .                                                           (79)
+                     0 −1 1              1+ 6      −5   7+2 6
+ It is notable that only three free parameters ma , ms and η are involved in the neutrino mass
+matrix. It is straightforward to check that the column vector (2, −1, −1)T is an eigenvector
+of mν with vanishing eigenvalue. Therefore the neutrino mass spectrum is normal ordering,
+and lightest neutrino is massless m1 = 0, and the lepton mixing matrix is determined to be
+the TM1 pattern,                             q          
+                                                            2
+                                                               −−
+                                                         13
+                                             UP M N S = − √ − − .                                                       (80)
+                                                                   
+                                                             6
+                                                         − √16 − −
+Using the general formulae for lepton mixing angles, CP violating phases and neutrino masses
+in the tri-direct model given in [40,41], we find the experimental data can be accommodated
+very well for certain values of ma , ms and η. We present the results of χ2 analysis for the
+different cases in table 4. The contour plots of sin2 θ13 , sin2 θ12 , sin2 θ23 and m22 /m23 in the
+plane r versus η are shown in figure 2 where r = ms /ma .
+                       2
+4.1.2     Ge = Z4ST
+                                                                                                             2
+   The residual symmetry of the charged lepton sector would be Ge = Z4ST for the fixed
+point τf,e = −1. In the case, the unitary transformation Ue is of the following form,
+                                       √        √       √ 
+                                       2 3√ 2√3 −2 √       3
+                                 1
+                          Ue =       −3 −√ 3 2√3 −3 +√ 3  .                          (81)
+                                 6
+                                      3− 3 2 3 3+ 3
+There are only one independent case which can be compatible with experimental data. The
+triplet modular forms Yatm and Ysol are aligned along the directions
+                                                                            
+                                        1√                           √         0
+Case C: Yatm (τf,atm = −1 + i) ∝ (1 + √ 6)ω , Ysol (τf,sol = ((9 + i 3)/14) ∝ 1 . (82)
+                                                                           
+                                   (1 − 6)ω 2                                  0
+The most general form of the neutrino mass matrix reads as
+                                     √    2
+                                                   √                      
+                          1
+                          √      (1 −  6)ω
+                                       √      (1 +   6)ω               0 0 0
+          mν = ma (1 − √6)ω 2 (7 − 2 6)ω         −5       + ms eiη 0 0 0 .                                            (83)
+                                                   √
+                     (1 + 6)ω        −5      (7 + 2 6)ω 2              001
+The lepton mixing matrix turns out to be of the form
+                                        √       √
+                            q                          
+                          1
+                       2 10 10 + p
+                         √         (1 + 2)(4 + 6) − − 0.800 − −
+                                 1
+                                          √
+           UP M N S =           √    6 −  6         − − ≃ 0.421 − − .                                                 (84)
+                                                       
+                             q 2 5      √       √            0.428 − −
+                                                       
+                         √1   10 + (1 − 2)(4 + 6) − −
+                        2 10
+
+
+                                                               18
+         0.40                                                                 0.20
+                                                 Case A                                                        Case B
+         0.30                                                                 0.15
+                                            sin2 θ12
+                                            sin2 θ23
+  r/10
+
+         0.20                                                                 0.10
+
+
+
+
+                                                                          r
+                                            sin2 θ13
+                                            m22 /m23
+         0.10                                                                 0.05
+
+
+           0                                                                      0
+                0          0.5     1.0               1.5         2.0                  0            0.5          1.0         1.5       2.0
+                                   η/π                                                                         η/π
+
+                                          0.20
+                                                                                                Case C
+                                          0.15
+                                  r/100
+
+
+
+
+                                          0.10
+
+
+                                          0.05
+
+
+                                            0
+                                                 0             0.5        1.0             1.5            2.0
+                                                                          η/π
+
+Figure 2: The contour plots of sin2 θ12 , sin2 θ13 , sin2 θ23 and m22 /m23 in the η/π − r plane for cases A, B and
+C. The cyan, red, green and blue areas denote the 3σ regions of sin2 θ23 , sin2 θ13 and m22 /m23 respectively.
+The solid lines denote the 3 sigma upper bounds, the thin lines denote the 3 sigma lower bounds and the
+dashed lines refer to their best fit values, as adopted from NuFIT 4.1 [56].
+
+
+Notice that the first column of the mixing matrix looks much more complex although the
+experimental data can be accommodated. The predictions for lepton mixing parameters and
+neutrino masses are listed in table 4.
+    For the cases A, B and C, both Yatm and Ysol are triplet modular forms with weights 2 or
+4, and their values at fixed points are uniquely fixed, as shown in table 2. However, at weight
+                                                          (6)      (6)
+6 there are two linearly independent modular forms Y3,I and Y3,II transforming as 3 under
+S4 . As a consequence, if either Yatm or Ysol is a weight 6 modular form in the representation
+3, it alignment would not be fixed uniquely by the residual modular symmetry. For instance,
+we assign Ge = Z3ST and
+                (4)         (6)                  (6)                                                                1 i
+ Yatm ∼ Y3            or Y3′ ,    Ysol ∼ Y3 , τf,atm = T 2 τS = 2 + i,                            τf,sol = ST τS = − + , (85)
+                                                                                                                    2 2
+which implies
+                                                                                                                                 
+                                                                                                                    1
+                   0                         1
+                                             √
+                                                                                                                        q
+                         (6)                              (6)               (1 − 32 )ω 2  . (86)
+                                                                                        
+Yatm (τf,atm ) ∝  1 , Y3,I (τf,sol ) ∝ (1 + √6)ω 2  , Y3,II (τf,sol ) ∝ 
+                                      
+                                                                                 q      
+                   −1                    (1 − 6)ω                            (1 +   3
+                                                                                      )ω                                    2
+
+
+                                                                     19
+                                                                          (6)       (6)
+The solar modular form Ysol is generally a linear combination of Y3,I and Y3,II , and it can
+be written as
+                                               (6)                      (6)
+                    Ysol (τf,sol ) = r1 eiη1 Y3,I (τf,sol ) + r2 eiη2 Y3,II (τf,sol ) , (87)
+where r1,2 and η1,2 are real parameters. Then the light neutrino mass matrix can be param-
+eterized as
+                                         T                               T
+                                                                                    
+                mν = ma Yatm (τf,atm ) Yatm (τf,atm ) + Ysol (τf,sol ) Ysol (τf,sol ) . (88)
+In this scenario, the neutrino mass matrix depends on five free parameters ma , r1 , r2 , η1 and
+η2 . The experimental data can be reproduced very well, e.g.
+        ma = 20.362 meV, r1 = 0.826, η1 = −0.588π, r2 = 0.427, η2 = 0.062π ,                    (89)
+and the best fit values of the neutrino mixing angles and mass squared differences can be
+obtained,
+           sin2 θ13 = 0.0224, sin2 θ12 = 0.310, sin2 θ23 = 0.563, δCP = −0.413π,
+                                                                                                (90)
+           β = 0.556π, m1 = 0 meV, m2 = 8.597 meV, m3 = 50.279 meV .
+Choosing other possible values of the fixed points τf,e , τf,atm and τf,sol , we can find similar
+models compatible with data. We shall not list all the possibilities since there are many
+viable cases.
+
+4.2    Tri-direct modular model with three right-handed neutrinos
+    The above tri-direct modular approach can be straightforwardly extended to the conven-
+                                                                  c     c        c
+tional seesaw model with three right-handed neutrinos denote as Natm , Nsol and Ndec . Then
+the superpotential for the charged lepton and neutrino masses is
+ W = −ye E c Ye (τ )LHd − yatm LYatm (τ )Natm
+                                            c                       c
+                                               Hu − ysol LYsol (τ )Nsol                      c
+                                                                        Hu − ydec LYdec (τ )Ndec Hu
+      1            c  c      1       c    c     1        c   c
+     − Matm Natm     Natm − Msol Nsol  Nsol   − Mdec Ndec  Ndec   .                              (91)
+      2                      2                  2
+In this scenario, the theory has four moduli: τe in the charged lepton sector, τatm , τsol and
+τdec associated with the atmospheric, solar and “decoupled” right-handed neutrinos sectors
+respectively. Analogous to the two right-handed neutrinos case discussed above, we assume
+the modular symmetry is broken to different residual subgroups through the VEVs of τe ,
+τatm , τsol and τdec . Many viable model can be found in this scenario. For illustration, we
+shall present one example in the following, and we assume the residual modular symmetry
+Ge = Z3ST in the charged lepton sector and
+                          (4)   (6)             (2)              (4)
+                Yatm ∼ Y3 , Y3′ , Ysol ∼ Y3 , Ydec ∼ Y3′ ,
+                                                                                                (92)
+                τf,atm = T 2 τS = 2 + i, τf,sol = τS = i, τf,dec = T τS = 1 + i .
+From table 2 we can read off the alignments of the modular forms as follow
+                                                                               1
+                                                                              
+                       0                          1√
+                                                                              i
+    Yatm (τf,atm ) ∝  1  , Ysol (τf,sol ) ∝ 1 + √6 , Ydec (τf,dec ) ∝  √2 ω  .            (93)
+                      −1                        1− 6                        √i ω 2
+                                                                              2
+
+Consequently the neutrino mass matrix is given by
+                                                     √      √ 
+                          0 0 0                    1√ 1 − √6 1 + 6
+            mν = ma  0 1 −1  + r1 eiη1  1 − √6 7 − 2 6 −5√ 
+                          0 −1 1                1 + 6 −5 7 + 2 6
+
+                                                20
+                                                 √ 2 √ 
+                                   2               2iω 2iω
+                              1 √
+                      +r2 eiη2  √2iω 2            −ω  −1  ,                          (94)
+                              2
+                                  2iω              −1 −ω 2
+
+where r1,2 and η1,2 are real free parameters. Excellent agreement with experimental data
+can be achieved in this case, and a numerical benchmark is
+
+       ma = 16.629 meV, r1 = 0.150, r2 = 0.877, η1 = 1.313π,           η2 = 0.787π ,
+       sin2 θ13 = 0.0224, sin2 θ12 = 0.310, sin2 θ23 = 0.563 ,
+       δCP = −0.635π, α21 = 0.813π, α31 = −0.547π ,
+       m1 = 3.830 meV, m2 = 9.411 meV, m3 = 50.425 meV .                                (95)
+
+
+5    Fixed points and tri-direct modular model for N = 3
+   The modular group Γ(3) has been extensively studied in the literature [12, 14, 15, 18–22].
+The finite modular group Γ3 is isomorphic to A4 . In the present work we shall adopt the
+same convention as [12, 23]. In the triplet representation 3, the A4 generators S and T are
+represented by                                                  
+                               −1 2 2                    1 0 0
+                           1
+                     S =  2 −1 2  , T =  0 ω 2 0  .                                  (96)
+                           3
+                                 2 2 −1                  0 0 ω
+                                   (2)
+The weight 2 modular forms Y3 = (Y1 , Y2 , Y3 )T transform as a triplet of A4 and it can be
+constructed in terms of η(τ ) as follow [12],
+
+                       i η ′ (τ /3) η ′ ((τ + 1)/3) η ′ ((τ + 2)/3) 27η ′ (3τ )
+                                                                                   
+            Y1 (τ ) =               +                +                   −            ,
+                      2π η(τ /3)      η((τ + 1)/3)      η((τ + 2)/3)         η(3τ )
+                      −i η ′ (τ /3)        ′
+                                                             η ′ ((τ + 2)/3)
+                                                                            
+                                       2 η ((τ + 1)/3)
+            Y2 (τ ) =               +ω                 +ω                      ,
+                       π η(τ /3)         η((τ + 1)/3)        η((τ + 2)/3)
+                      −i η ′ (τ /3)    η ′ ((τ + 1)/3)         ′
+                                                                            
+                                                           2 η ((τ + 2)/3)
+            Y3 (τ ) =               +ω                 +ω                       .       (97)
+                       π η(τ /3)        η((τ + 1)/3)         η((τ + 2)/3)
+
+There are five weight 4 modular forms given by
+                                         (4)
+                                   Y1          = Y12 + 2Y2 Y3 ∼ 1,
+                                         (4)
+                                   Y1′ = Y32 + 2Y1 Y2 ∼ 1′ ,
+                                          2
+                                            Y1 − Y 2 Y3
+                                                                                       (98)
+                                     (4)
+                                   Y3 =  Y32 − Y1 Y2  ∼ 3 .
+                                            Y22 − Y1 Y3
+
+The weight 6 modular forms can be decomposed as 1 ⊕ 3 ⊕ 3 under A4 [12],
+                             (6)
+                           Y1    = Y13 + Y23 + Y33 − 3Y1 Y2 Y3 ∼ 1 ,
+                                    3                 
+                                      Y1 + 2Y1 Y2 Y3
+                             (6)
+                           Y3,I =  Y12 Y2 + 2Y22 Y3  ,
+                                      Y12 Y3 + 2Y32 Y2                                  (99)
+                                    3                 
+                                       Y3 + 2Y1 Y2 Y3
+                             (6)
+                           Y3,II =  Y32 Y1 + 2Y12 Y2  .
+                                      Y32 Y2 + 2Y22 Y1
+
+                                                       21
+                          The alignments of triplet modular forms Y3,3′ (γτS ) of level 3 up to weight 6
+                                                  (2)              (6)                    (4)                          (6)
+                  γ                γτS          Y3 (γτS ), Y3,I (γτS )                 Y3 (γτS )                     Y3,II (γτS )
+                                                          √ √                                                            √              √
+               {1, S}                i           (1, 1√− 3, √3 − 2)                      (1, 1, 1)            (1, −2√ − 3, 1 + √3)
+              {T, T S}            1+i       (1, (1 −√ 3)ω, ( 3 −√2)ω 2 )                (1, ω, ω 2 )           √ − 3)ω, (1 +√ 3)ω2 )
+                                                                                                         (1, (−2                             2
+                                   −1+i                                         2                  2
+            {ST, ST S}              2
+                                           (1, (1 +  √  3)ω,   (−2    −    √3)ω   )     (1,  ω,  ω   )    (1, (   3 −√2)ω,    (1    −    √ )
+                                                                                                                                         3)ω
+            {T 2 , T 2 S}         2 + i (1, (1 − √3)ω 2 , (−2 + √3)ω)                   (1, ω 2 , ω)     (1, (−2
+                                                                                                               √   −    3)ω   2
+                                                                                                                                , (1   +√ 3)ω)
+                                   −2+i
+           {ST 2 , ST 2 S}          5
+                                           (1, (1 +     3)ω
+                                                         √
+                                                             2
+                                                               , (−2    −√   3)ω)       (1,  ω 2
+                                                                                                 , ω)     (1, (   3√− 2)ω   2
+                                                                                                                              , (1   − √ 3)ω)
+                                   3+i
+          {T 2 ST, T ST 2 }         2
+                                                (1, 1 +     3,  −2   −     3)            (1,  1,  1)           (1,   3 −   2,  1   −     3)
+                         The alignments of triplet modular forms Y3,3′ (γτST ) of level 3 up to weight 6
+                                                         (2)                             (4)               (6)                    (6)
+                  γ               γτST√                Y3 (γτST )                      Y3 (γτST ) Y3,I (γτST )                Y3,II (γτST )
+                                 −1+i 3
+           {1, ST, T 2 S}           2√
+                                                      (1, ω, −1 2
+                                                                   ω2)                (1, −12
+                                                                                               ω, ω 2 )                   (1, −2ω, −2ω 2 )
+                    2             1+i 3                     2      1                          1 2
+           {T, ST S, S}             2
+                                                      (1, ω , − 2 ω)                 (1, − 2 ω , ω)        (0, 0, 0)      (1, −2ω 2 , −2ω)
+         {T S, T 2 , T 2 ST }     2 + √ω               (1, 1, − 12 )                   (1, − 12 , 1)                          (1, −2, −2)
+        {ST S, ST 2 , T ST 2 } −3+i 6
+                                         3
+                                                         (0,  0,  1)                     (0,  1,  0)                              (1, 0, 0)
+                         The alignments of triplet modular forms Y3,3 (γτT S ) of level 3 up to weight 6
+                                                                                   ′
+                                                         (2)                             (4)               (6)                    (6)
+                  γ               γτT√S                Y3 (γτT S )                     Y3 (γτT S ) Y3,I (γτT S )              Y3,II (γτT S )
+                         2        1+i 3                     2      1                          1 2
+           {1, T S, ST }            2√
+                                                      (1, ω , − 2 ω)                 (1, − 2 ω , ω)                       (1, −2ω 2 , −2ω)
+                2          2      3+i 3                            1                           1
+         {T, T S, T ST }            2
+                                                       (1, 1, − 2 )                    (1, − 2 , 1)        (0, 0, 0)          (1, −2, −2)
+                                       5/6
+        {ST, ST 2 S, T 2 ST } (−1)  √
+                                      3
+                                                         (0,  0,  1)                     (0,  1,  0)                              (1, 0, 0)
+           {ST S, T 2 , S}        2+ω                 (1, ω, −1 2
+                                                                   ω 2
+                                                                       )              (1,  −1
+                                                                                            2
+                                                                                               ω,  ω 2
+                                                                                                       )                  (1,   −2ω,     −2ω 2 )
+                          The alignments of triplet modular forms Y3,3′ (γτT ) of level 3 up to weight 6
+                                                              (2)             (6)            (4)                                   (6)
+                  γ                γτT                     Y3 (γτT ), Y3,I (γτT ), Y3 (γτT )                                   Y3,II (γτT )
+                       2
+             {1, T, T }            i∞                                        (1, 0, 0)
+           {ST, ST 2 , S}           0                                      (1, −2, −2)
+                                                                                                                                  (0, 0, 0)
+        {T S, ST 2 S, T ST 2 }      1                                    (1, −2ω, −2ω 2 )
+        {ST S, T 2 S, T 2 ST }     −1                                    (1, −2ω 2 , −2ω)
+
+                                                                                   (2)             (4)                  (6)
+Table 5: The alignments of the triplet modular forms Y3,3′ (τf ), Y3,3′ (τf ) and Y3,3′ (τf ) of level 3 at the
+fixed point τf = γτS , γτST , γτT S , γτT with γ ∈ A4 . We have identified the modulus parameter τ with
+T 3 τ = τ + 3 in the second column because Yr (τ ) = Yr (τ + 3) for any modular multiplet Yr of level 3.
+
+
+
+As shown in section 3, the modular group has infinite nontrivial fixed points while the
+nonequivalent alignments of the modular forms at fixed points are finite. It is sufficient to
+only consider the fixed points ΓN τS , ΓN τST , ΓN τT S and ΓN τT . We report the nonequivalent
+fixed points and the alignments of the triplet modular forms for N = 3 in table 5.
+    In the framework of tri-direct modular model with two-right handed neutrinos, we have
+considered all possible residual symmetries in different sectors, yet no viable models can be
+found if the modular weights of Yatm and Ysol are equal to 2 or 4. Some models compatible
+with experimental data can be obtained if either Yatm or Ysol is a weight 6 modular form
+transforming as 3 under A4 such that its alignment is not fixed uniquely. We give one
+example in the following, the residual symmetry of the charged lepton sector is Ge = Z3T
+and
+                     (2)           (6)                      −1 + i
+           Yatm ∼ Y3 , Ysol ∼ Y3 , τf,atm = ST τS =                 , τf,sol = τS = i .   (100)
+                                                               2
+The neutrino mass matrix is of the form of Eq. (88), and the measured values of the mixing
+parameters and neutrino masses can be accommodated very well, e.g.
+
+              ma = 2.090 meV, r1 = 0.982, η1 = 1.354π, r2 = 0.385, η2 = 1.683π ,
+              sin2 θ13 = 0.0224, sin2 θ12 = 0.310, sin2 θ23 = 0.563, δCP = −0.399π,
+              β = −0.124π, m1 = 0 meV, m2 = 8.597 meV, m3 = 50.279 meV .                                                                           (101)
+
+In the tri-direct modular model with three right-handed neutrinos, we can also find many
+phenomenologically viable models from A4 modular symmetry. We shall not list all the pos-
+sibilities but give an example, we take Ge = Z3ST and the atmospheric, solar and “decoupled”
+
+                                                                         22
+modular forms are assigned to transform as
+                             (2)             (4)             (2)
+                  Yatm ∼ Y3 , Ysol ∼ Y3 , Ydec ∼ Y3 ,
+                                                                                               (102)
+                  τf,atm = τS = i, τf,sol = τS = i, τf,dec = T SτST = 2 + ω .
+
+The neutrino mass matrix in this case is of the following form
+                                         √         √              
+                             1 √ −2 + √ 3 1 − √        3         111
+            mν = ma  −2 +√ 3 7 − 4 √3 −5 + 3√ 3  + r1 eiη1  1 1 1 
+                          1 − 3 −5 + 3 3 4 − 2 3                 111
+                                1 − 12 1
+                                            
+
+                   + r2 eiη2  − 12 41 − 12  .                                               (103)
+                                1 − 21 1
+
+The agreement with experiment data is optimised for
+
+       ma = 48.353 meV, r1 = 0.705, η1 = 0.066π, r2 = 0.859, η2 = 1.037π ,                     (104)
+
+and accordingly the neutrino masses and mixing parameters are determined to be
+
+                  sin2 θ13 = 0.0224, sin2 θ12 = 0.310, sin2 θ23 = 0.563 ,
+                  δCP = −0.353π, α21 = −0.676π, α31 = −1.551π ,
+                  m1 = 72.207 meV, m2 = 72.717 meV, m3 = 87.988 meV .                          (105)
+
+
+6      Conclusion
+    Models based on modular flavour symmetry are highly predictive. In the most economical
+version of modular symmetry models, the VEV of the modulus τ is the unique source of the
+flavour symmetry breaking, and the flavon fields are not absolutely necessary. If the VEV
+of τ takes some special values, certain residual subgroup of the modular symmetry would be
+preserved. Inside the fundamental
+                         √             domain,
+                                          √    we have derived the four nontrivial fixed points
+                   1       3         1      3
+τS = i, τST = − 2 + i 2 , τT S = 2 + i 2 , τT = i∞ which are invariant under the actions
+of the modular subgroups Z2S , Z3ST , Z3T S and ZNT respectively with N being the level of
+modular group. Other fixed points of modulus are related to τS , τST , τT S and τT = i∞
+through modular transformation. The most general form of the fixed modulus is given by
+τf = γτS , γτST , γτT S , γτT with γ ∈ Γ. Although the number of fixed point τf is infinity,
+the inequivalent directions of the modular forms Yr (τf ) at fixed points are finite. We have
+shown that it is sufficient to only consider the values of Yr (τf ) with τf given by ΓN τS , ΓN τST ,
+ΓN τT S and ΓN τT .
+    Before applying these results to lepton mixing, we first proved that it is necessary for the
+neutrino and charged lepton sectors to have different residual symmetry, since if they shared
+a common symmetry value of τf , the lepton mixing would contain four or six zeros which is
+excluded by present data. The approach to lepton mixing followed here is motivated by the
+tri-direct CP approach in usual discrete flavour symmetry, however here we find that it is
+unnecessary to CP, as we discuss below. For example, in the minimal scenario with two right-
+handed neutrinos, we assumed that the modular symmetry is broken to different residual
+subgroups in the charged lepton sector, atmospheric neutrino sector and solar neutrino sector.
+In this case, the two columns of the Dirac neutrino mass matrix are triplet modular forms
+whose alignments are determined by residual symmetry at fixed points τf .
+
+
+                                                   23
+    Focussing on level N = 4, corresponding to the flavour group S4 , we considered all
+the resulting triplet modular forms at the above fixed points up to weight 6. We then
+applied the results to lepton mixing, with different residual subgroups in the charged lepton
+sector and each of the right-handed neutrinos sectors. In the minimal case of two right-
+handed neutrinos, we found three phenomenologically viable cases, denoted A, B and C.
+We showed that if only weight 2 and weight 4 modular forms are involved in the neutrino
+Yukawa coupling, the light neutrino mass matrix involves three real parameters and three
+independent cases can be compatible with the experimental data, as summarized in table 3.
+The cases A and B lead to TM1 mixing pattern, and the first column of the lepton mixing
+                                              T
+matrix is approximately (0.800,√ 0.421, 0.428) for the case C. The case B corresponds to the
+CSD(n) model with n = 1 + 6 ≈ 3.45, intermediate between CSD(3) and CSD(4).
+    We find it remarkable that, even without CP, the modular symmetry uniquely fixes the
+value of n to be a unique real number (to be compared to the usual tri-direct approach, where
+n takes an arbitrary real value, assuming a CP symmetry). If a higher weight (e.g., weight 6)
+modular form enters in the neutrino Yukawa coupling, its alignment is not constant vector
+any more at fixed point τf and more free parameters are involved in the light neutrino mass
+matrix. Hence we find many cases can described the measured values of lepton masses and
+mixing in this scenario, and we give one example for illustration. Furthermore, we generalized
+the tri-direct modular approach to the models with three right-handed neutrinos, and many
+cases in agreement with experimental data can also be found.
+    In the same fashion, we also studied the possible tri-direct modular models for the level
+N = 3 case, corresponding to A4 flavour symmetry. In the minimal model with two right-
+handed neutrinos, no models can be compatible with data if the modular weights of Yatm
+and Ysol are equal to 2 or 4. However, phenomenologically viable models can be found if the
+modular weights of either Yatm or Ysol are greater than 4 or three right-handed neutrinos are
+involved.
+    In the tri-direct modular approach here, the physical results only depend on the structure
+of modular symmetry group and the assumed residual symmetries. The details of the mech-
+anism realising the desired residual symmetries are irrelevant. It seems that at least three
+complex moduli τe , τatm and τsol responsible for the breaking of modular symmetry in the
+charged lepton sector, atmospheric neutrino sector and solar neutrino sector may be needed.
+It would be interesting to implement one of the successful cases A, B, C in a concrete model
+based on multiple modular symmetries [35, 36] or some other mechanism which can lead to
+different values of τ in the charged lepton, atmospheric neutrino and solar neutrino sectors,
+and this is left for future work.
+
+
+Acknowledgements
+   G.-J. D., X.-G. L. and J.-N. L. acknowledges the support of the National Natural Science
+Foundation of China under Grant Nos 11975224 and 11835013. S. F. K. acknowledges the
+STFC Consolidated Grant ST/L000296/1 and the European Union’s Horizon 2020 research
+and innovation program under the Marie Sklodowska-Curie grant agreements Elusives ITN
+No. 674896 and InvisiblesPlus RISE No. 690575. S. F. K. also acknowledges the hospitality
+of G.-J. D. during this collaboration. We acknowledge Prof. Shun Zhou and Dr. Newton
+Nath for stimulating discussion in the initial stage of this work.
+
+
+
+
+                                             24
+                                              S                             T
+                             ′
+                      1, 1                   ±1                             ±1
+                                                                             
+                                             0 1                           0 ω2
+                        2
+                                             1 0                           ω 0
+                                                                                
+                                          1 −2 −2                      1 −2ω 2 −2ω
+                      3, 3′        ± 13  −2 −2 1              ± 13  −2 −2ω 2 ω 
+                                          −2 1 −2                      −2 ω 2 −2ω
+
+Table 6: The representation matrices of the generators S and T in the five irreducible representations of S4 ,
+                            √
+where ω = e2πi/3 = −1/2 + i 3/2 is a cubic root of unity.
+
+
+
+Appendix
+A      Group theory of Γ4 ∼
+                          = S4
+    The finite modular group Γ4 has two generators S and T which fulfill the following rations
+
+                                     S 2 = (ST )3 = (T S)3 = T 4 = 1 .                                 (A.1)
+
+The finite modular group Γ4 is isomorphic to the permutation group S4 of four objects. In
+order to see the correlation between S4 and tri-bimaximal mixing and the connection to S3 ,
+A4 groups more easily, it is convenient to generate the S4 group in terms of three generators
+Ŝ, T̂ and Û with the multiplication rules [57, 58],
+
+                   Ŝ 2 = T̂ 3 = Û 2 = (Ŝ T̂ )3 = (Ŝ Û )2 = (T̂ Û )2 = (Ŝ T̂ Û )4 = 1 ,         (A.2)
+
+where Ŝ and T̂ alone generate the group A4 , while T̂ and Û alone generate the group S3 .
+The generators S, T can be expressed in terms of Ŝ, T̂ and Û
+
+                                      S = Ŝ Û , T = Ŝ T̂ 2 Û , ST = T̂                             (A.3)
+
+or vice versa
+                                 Ŝ = (ST 2 )2 ,   T̂ = ST,       Û = T 2 ST 2 .                      (A.4)
+The S4 group has five conjugacy classes as follow,
+
+                  1C1 = {1} ,
+                  3C2 = (ST 2 )2 , T 2 , ST 2 S ,
+                        
+
+                  6C2′ = T 2 ST 2 , T ST 3 , S, T ST 2 S, T 3 ST, ST 2 ST ,
+                        
+
+                  8C3 = ST, T 2 ST 3 , T 2 ST, (T S)2 , (ST )2 , T 3 ST 2 , T ST 2 , T S ,
+                        
+
+                  6C4 = T ST, ST S, T 3 , T, ST 2 , T 2 S ,
+                        
+                                                                                                       (A.5)
+
+where nCk denotes a conjugacy class with n elements and the subscript k is the order of
+the elements. The group S4 has five irreducible representations: two singlets 1 and 1′ , one
+doublet 2 and two triplets 3 and 3′ . In the present work, we choose the same basis as
+that of [58]. The explicit forms of S and T in each of the irreducible representations are
+summarized in table 6. Notice that the triplet representations 3 and 3′ correspond to 3′ and
+3 of Refs. [24, 25] respectively.
+    The Clebsch-Gordan coefficients in our working basis can be found in [58], for com-
+pleteness we present them in the following. We shall use αi to denote the elements of first
+
+                                                        25
+representation and βi stands for the elements of the second representation of the tensor
+product.
+                                                    
+                                  ′              αβ1
+                                1 ⊗2 = 2∼               ,                          (A.6)
+                                                −αβ2
+                                                    
+                                                αβ1
+                                1′ ⊗ 3 = 3′ ∼  αβ2  ,                            (A.7)
+                                                αβ3
+                                                   
+                                                αβ1
+                                1′ ⊗ 3′ = 3 ∼  αβ2  .                            (A.8)
+                                                αβ3
+
+                                                 
+                                                 
+                                                  1 ∼ α1 β2 + α2 β1
+                                                 
+                                                 
+                                                  ′
+                                                   1 ∼ α1 β2 − α2 β1
+                   2 ⊗ 2 = 1 ⊕ 1′ ⊕ 2     with                                             (A.9)
+                                                         α   β
+                                                 
+                                                           2 2
+                                                 
+                                                 2 ∼
+                                                 
+                                                 
+                                                         α1 β1
+                                                                            
+                                                 
+                                                         α1 β2 + α2 β3
+                                                   3 ∼  α1 β3 + α2 β1 
+                                                 
+                                                 
+                                                 
+                                                 
+                                                          α1 β1 + α2 β2
+                                                 
+                                                 
+                       2 ⊗ 3 = 3 ⊕ 3′     with                                            (A.10)
+                                                 
+                                                 
+                                                         α  1 β 2 −  α  2 β 3
+                                                   3′ ∼  α1 β3 − α2 β1 
+                                                 
+                                                 
+                                                 
+                                                 
+                                                          α1 β1 − α2 β2
+                                                 
+                                                                            
+                                                 
+                                                         α 1 β 2  − α 2  β 3
+                                                   3 ∼  α1 β3 − α2 β1 
+                                                 
+                                                 
+                                                 
+                                                 
+                                                          α1 β1 − α2 β2
+                                                 
+                                                 
+                       2 ⊗ 3 ′ = 3 ⊕ 3′   with                                            (A.11)
+                                                 
+                                                 
+                                                         α  1 β 2 +  α  2 β 3
+                                                   3′ ∼  α 1 β3 + α 2 β1 
+                                                 
+                                                 
+                                                 
+                                                 
+                                                          α 1 β1 + α 2 β2
+                                                 
+                                                 
+                                                 
+                                                  1 ∼ α1 β1 + α2 β3 + α3 β2
+                                                 
+                                                                                      
+                                                         α   β    +  α   β    + α   β
+                                                 
+                                                           2   2       1   3      3   1
+                                                 
+                                                   2∼
+                                                 
+                                                 
+                                                         α3 β3 + α1 β2 + α2 β1
+                                                 
+                                                 
+                                                 
+                                                 
+                                                 
+                                                                            
+                                                          α2 β3 − α3 β2
+                                                 
+                                                 
+      3 ⊗ 3 = 3′ ⊗ 3′ = 1 ⊕ 2 ⊕ 3 ⊕ 3′    with     3 ∼  α1 β2 − α2 β1                     (A.12)
+                                                 
+                                                          α3 β1 − α1 β3
+                                                 
+                                                 
+                                                 
+                                                 
+                                                 
+                                                                                        
+                                                          2α1 β1 − α2 β3 − α3 β2
+                                                 
+                                                 
+                                                 
+                                                 
+                                                   3′ ∼  2α3 β3 − α1 β2 − α2 β1 
+                                                 
+                                                 
+                                                 
+                                                 
+                                                          2α2 β2 − α1 β3 − α3 β1
+                                                 
+
+
+
+
+                                           26
+                                   ′
+                                  
+                                   1 ∼ α1 β1 + α2 β3 + α3 β2
+                                  
+                                                                  
+                                            α2 β2 + α1 β3 + α3 β1
+                                  
+                                  
+                                    2∼
+                                  
+                                  
+                                          −(α3 β3 + α1 β2 + α2 β1 )
+                                  
+                                  
+                                  
+                                  
+                                  
+                                                                
+                                          2α1 β1 − α2 β3 − α3 β2
+                                  
+                                  
+3 ⊗ 3′ = 1′ ⊕ 2 ⊕ 3 ⊕ 3′   with     3 ∼  2α3 β3 − α1 β2 − α2 β1  (A.13)
+                                  
+                                          2α2 β2 − α1 β3 − α3 β1
+                                  
+                                  
+                                  
+                                  
+                                  
+                                                          
+                                           α   β   − α   β
+                                  
+                                             2   3     3  2
+                                  
+                                  
+                                  
+                                   ′ 
+                                  
+                                  
+                                   3 ∼ α1 β2 − α2 β1 
+                                           α3 β1 − α1 β3
+                                  
+
+
+
+
+                            27
+References
+ [1] Particle Data Group Collaboration, M. Tanabashi et al., “Review of Particle
+     Physics,” Phys. Rev. D98 no. 3, (2018) 030001.
+
+ [2] G. Altarelli and F. Feruglio, “Discrete Flavor Symmetries and Models of Neutrino
+     Mixing,” Rev. Mod. Phys. 82 (2010) 2701–2729, arXiv:1002.0211 [hep-ph].
+
+ [3] H. Ishimori, T. Kobayashi, H. Ohki, Y. Shimizu, H. Okada, and M. Tanimoto,
+     “Non-Abelian Discrete Symmetries in Particle Physics,” Prog. Theor. Phys. Suppl.
+     183 (2010) 1–163, arXiv:1003.3552 [hep-th].
+
+ [4] S. F. King and C. Luhn, “Neutrino Mass and Mixing with Discrete Symmetry,” Rept.
+     Prog. Phys. 76 (2013) 056201, arXiv:1301.1340 [hep-ph].
+
+ [5] S. F. King, A. Merle, S. Morisi, Y. Shimizu, and M. Tanimoto, “Neutrino Mass and
+     Mixing: from Theory to Experiment,” New J. Phys. 16 (2014) 045018,
+     arXiv:1402.4271 [hep-ph].
+
+ [6] S. F. King, “Models of Neutrino Mass, Mixing and CP Violation,” J. Phys. G42
+     (2015) 123001, arXiv:1510.02091 [hep-ph].
+
+ [7] S. F. King, “Unified Models of Neutrinos, Flavour and CP Violation,” Prog. Part.
+     Nucl. Phys. 94 (2017) 217–256, arXiv:1701.04413 [hep-ph].
+
+ [8] J.-N. Lu and G.-J. Ding, “Alternative Schemes of Predicting Lepton Mixing
+     Parameters from Discrete Flavor and CP Symmetry,” Phys. Rev. D95 no. 1, (2017)
+     015012, arXiv:1610.05682 [hep-ph].
+
+ [9] C.-C. Li, J.-N. Lu, and G.-J. Ding, “Toward a unified interpretation of quark and
+     lepton mixing from flavor and CP symmetries,” JHEP 02 (2018) 038,
+     arXiv:1706.04576 [hep-ph].
+
+[10] J.-N. Lu and G.-J. Ding, “Quark and lepton mixing patterns from a common discrete
+     flavor symmetry with a generalized CP symmetry,” Phys. Rev. D98 no. 5, (2018)
+     055011, arXiv:1806.02301 [hep-ph].
+
+[11] J.-N. Lu and G.-J. Ding, “Dihedral flavor group as the key to understand quark and
+     lepton flavor mixing,” JHEP 03 (2019) 056, arXiv:1901.07414 [hep-ph].
+
+[12] F. Feruglio, “Are neutrino masses modular forms?,” in From My Vast Repertoire ...:
+     Guido Altarelli’s Legacy, A. Levy, S. Forte, and G. Ridolfi, eds., pp. 227–266. 2019.
+     arXiv:1706.08749 [hep-ph].
+
+[13] M.-C. Chen, S. Ramos-Sanchez, and M. Ratz, “A note on the predictions of models
+     with modular flavor symmetries,” arXiv:1909.06910 [hep-ph].
+
+[14] T. Kobayashi, K. Tanaka, and T. H. Tatsuishi, “Neutrino mixing from finite modular
+     groups,” Phys. Rev. D98 no. 1, (2018) 016004, arXiv:1803.10391 [hep-ph].
+
+[15] T. Kobayashi, Y. Shimizu, K. Takagi, M. Tanimoto, T. H. Tatsuishi, and H. Uchida,
+     “Finite modular subgroups for fermion mass matrices and baryon/lepton number
+     violation,” arXiv:1812.11072 [hep-ph].
+
+
+
+                                            28
+[16] T. Kobayashi, Y. Shimizu, K. Takagi, M. Tanimoto, and T. H. Tatsuishi, “Modular S3
+     invariant flavor model in SU(5) GUT,” arXiv:1906.10341 [hep-ph].
+
+[17] H. Okada and Y. Orikasa, “A modular S3 symmetric radiative seesaw model,”
+     arXiv:1907.04716 [hep-ph].
+
+[18] J. C. Criado and F. Feruglio, “Modular Invariance Faces Precision Neutrino Data,”
+     arXiv:1807.01125 [hep-ph].
+
+[19] T. Kobayashi, N. Omoto, Y. Shimizu, K. Takagi, M. Tanimoto, and T. H. Tatsuishi,
+     “Modular A4 invariance and neutrino mixing,” arXiv:1808.03012 [hep-ph].
+
+[20] H. Okada and M. Tanimoto, “CP violation of quarks in A4 modular invariance,”
+     arXiv:1812.09677 [hep-ph].
+
+[21] P. P. Novichkov, S. T. Petcov, and M. Tanimoto, “Trimaximal Neutrino Mixing from
+     Modular A4 Invariance with Residual Symmetries,” arXiv:1812.11289 [hep-ph].
+
+[22] T. Nomura and H. Okada, “A two loop induced neutrino mass model with modular A4
+     symmetry,” arXiv:1906.03927 [hep-ph].
+
+[23] G.-J. Ding, S. F. King, and X.-G. Liu, “Modular A4 symmetry models of neutrinos
+     and charged leptons,” JHEP 09 (2019) 074, arXiv:1907.11714 [hep-ph].
+
+[24] J. T. Penedo and S. T. Petcov, “Lepton Masses and Mixing from Modular S4
+     Symmetry,” Nucl. Phys. B939 (2019) 292–307, arXiv:1806.11040 [hep-ph].
+
+[25] P. P. Novichkov, J. T. Penedo, S. T. Petcov, and A. V. Titov, “Modular S4 Models of
+     Lepton Masses and Mixing,” arXiv:1811.04933 [hep-ph].
+
+[26] T. Kobayashi, Y. Shimizu, K. Takagi, M. Tanimoto, and T. H. Tatsuishi, “New A4
+     lepton flavor model from S4 modular symmetry,” arXiv:1907.09141 [hep-ph].
+
+[27] P. P. Novichkov, J. T. Penedo, S. T. Petcov, and A. V. Titov, “Modular A5 Symmetry
+     for Flavour Model Building,” arXiv:1812.02158 [hep-ph].
+
+[28] G.-J. Ding, S. F. King, and X.-G. Liu, “Neutrino Mass and Mixing with A5 Modular
+     Symmetry,” arXiv:1903.12588 [hep-ph].
+
+[29] X.-G. Liu and G.-J. Ding, “Neutrino Masses and Mixing from Double Covering of
+     Finite Modular Groups,” arXiv:1907.01488 [hep-ph].
+
+[30] P. P. Novichkov, J. T. Penedo, S. T. Petcov, and A. V. Titov, “Generalised CP
+     Symmetry in Modular-Invariant Models of Flavour,” JHEP 07 (2019) 165,
+     arXiv:1905.11970 [hep-ph].
+
+[31] A. Baur, H. P. Nilles, A. Trautner, and P. K. S. Vaudrevange, “Unification of Flavor,
+     CP, and Modular Symmetries,” arXiv:1901.03251 [hep-th].
+
+[32] B. S. Acharya, D. Bailin, A. Love, W. A. Sabra, and S. Thomas, “Spontaneous
+     breaking of CP symmetry by orbifold moduli,” Phys. Lett. B357 (1995) 387–396,
+     arXiv:hep-th/9506143 [hep-th]. [Erratum: Phys. Lett.B407,451(1997)].
+
+[33] T. Dent, “CP violation and modular symmetries,” Phys. Rev. D64 (2001) 056005,
+     arXiv:hep-ph/0105285 [hep-ph].
+
+                                            29
+[34] J. Giedt, “CP violation and moduli stabilization in heterotic models,” Mod. Phys.
+     Lett. A17 (2002) 1465–1473, arXiv:hep-ph/0204017 [hep-ph].
+[35] I. De Medeiros Varzielas, S. F. King, and Y.-L. Zhou, “Multiple modular symmetries
+     as the origin of flavour,” arXiv:1906.02208 [hep-ph].
+[36] S. F. King and Y.-L. Zhou, “Trimaximal TM1 mixing with two modular S4 groups,”
+     arXiv:1908.02770 [hep-ph].
+[37] T. Kobayashi, S. Nagamoto, S. Takada, S. Tamba, and T. H. Tatsuishi, “Modular
+     symmetry and non-Abelian discrete flavor symmetries in string compactification,”
+     Phys. Rev. D97 no. 11, (2018) 116002, arXiv:1804.06644 [hep-th].
+[38] T. Kobayashi and S. Tamba, “Modular forms of finite modular subgroups from
+     magnetized D-brane models,” Phys. Rev. D99 no. 4, (2019) 046001,
+     arXiv:1811.11384 [hep-th].
+[39] A. Baur, H. P. Nilles, A. Trautner, and P. K. S. Vaudrevange, “A String Theory of
+     Flavor and CP,” arXiv:1908.00805 [hep-th].
+[40] G.-J. Ding, S. F. King, and C.-C. Li, “Tri-Direct CP in the Littlest Seesaw
+     Playground,” JHEP 12 (2018) 003, arXiv:1807.07538 [hep-ph].
+[41] G.-J. Ding, S. F. King, and C.-C. Li, “Lepton mixing predictions from S4 in the
+     tridirect CP approach to two right-handed neutrino models,” Phys. Rev. D99 no. 7,
+     (2019) 075035, arXiv:1811.12340 [hep-ph].
+[42] S. F. King, “Minimal predictive see-saw model with normal neutrino mass hierarchy,”
+     JHEP 07 (2013) 137, arXiv:1304.6264 [hep-ph].
+[43] S. F. King, “Minimal see-saw model predicting best fit lepton mixing angles,” Phys.
+     Lett. B724 (2013) 92–98, arXiv:1305.4846 [hep-ph].
+[44] S. F. King, “Littlest Seesaw,” JHEP 02 (2016) 085, arXiv:1512.07531 [hep-ph].
+[45] P.-T. Chen, G.-J. Ding, S. F. King, and C.-C. Li, “A New Littlest Seesaw Model,”
+     arXiv:1906.11414 [hep-ph].
+[46] D. Schultz, “Notes on Modular Forms.”
+     https://faculty.math.illinois.edu/~schult25/ModFormNotes.pdf, 2015.
+[47] F. Diamond and J. M. Shurman, A first course in modular forms, vol. 228 of Graduate
+     Texts in Mathematics. Springer, 2005.
+[48] J. H. Bruinier, G. V. D. Geer, G. Harder, and D. Zagier, The 1-2-3 of Modular Forms.
+     Universitext. Springer Berlin Heidelberg, 2008.
+[49] S. Lang, Introduction to modular forms, vol. 222 of Graduate Texts in Mathematics.
+     Springer, 2012.
+[50] S. F. King and C. Luhn, “Littlest Seesaw model from S4 × U(1),” JHEP 09 (2016)
+     023, arXiv:1607.05276 [hep-ph].
+[51] P. Ballett, S. F. King, S. Pascoli, N. W. Prouse, and T. Wang, “Precision neutrino
+     experiments vs the Littlest Seesaw,” JHEP 03 (2017) 110, arXiv:1612.01999
+     [hep-ph].
+
+                                            30
+[52] S. F. King, S. Molina Sedgwick, and S. J. Rowley, “Fitting high-energy Littlest Seesaw
+     parameters using low-energy neutrino data and leptogenesis,” JHEP 10 (2018) 184,
+     arXiv:1808.01005 [hep-ph].
+
+[53] S. F. King, “A model of quark and lepton mixing,” JHEP 01 (2014) 119,
+     arXiv:1311.3295 [hep-ph].
+
+[54] S. F. King, “A to Z of Flavour with Pati-Salam,” JHEP 08 (2014) 130,
+     arXiv:1406.7005 [hep-ph].
+
+[55] F. Björkeroth and S. F. King, “Testing constrained sequential dominance models of
+     neutrinos,” J. Phys. G42 no. 12, (2015) 125002, arXiv:1412.6996 [hep-ph].
+
+[56] I. Esteban, M. C. Gonzalez-Garcia, A. Hernandez-Cabezudo, M. Maltoni, and
+     T. Schwetz, “Global analysis of three-flavour neutrino oscillations: synergies and
+     tensions in the determination of θ23 , δCP , and the mass ordering,” arXiv:1811.05487
+     [hep-ph].
+
+[57] C. Hagedorn, S. F. King, and C. Luhn, “A SUSY GUT of Flavour with S4 x SU(5) to
+     NLO,” JHEP 06 (2010) 048, arXiv:1003.4249 [hep-ph].
+
+[58] G.-J. Ding, S. F. King, C. Luhn, and A. J. Stuart, “Spontaneous CP violation from
+     vacuum alignment in S4 models of leptons,” JHEP 05 (2013) 084, arXiv:1303.6180
+     [hep-ph].
+
+
+
+
+                                            31
+

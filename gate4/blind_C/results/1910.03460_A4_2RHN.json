@@ -1,0 +1,7 @@
+{
+ "admission": "Not reproducible",
+ "detail": "Eqs.100-101 with A4 forms computed numerically from Eq.97/99 (alignments confirmed vs Table 5): angles, delta and beta(=rho2) all pass with P=e,t,m + conj, but m2=7.844, m3=45.87 meV vs 8.597, 50.279 (both -8.8%, tol 1%); ratio m2/m3 reproduced, i.e. overall scale (ma) inconsistent. No A7 relation.",
+ "key": "1910.03460_A4_2RHN",
+ "tree_CP": "not evaluated (not admitted)",
+ "leptogenesis": "not run"
+}
