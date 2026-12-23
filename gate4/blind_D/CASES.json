@@ -1,0 +1,86 @@
+[
+ {
+  "n": 52,
+  "paper": "1812.05620",
+  "case": "Table V fit 1",
+  "key": "1812.05620_fit1"
+ },
+ {
+  "n": 60,
+  "paper": "2401.17810",
+  "case": "case A, NO (Table 3, as printed)",
+  "key": "2401.17810_A_NO"
+ },
+ {
+  "n": 61,
+  "paper": "2401.17810",
+  "case": "case B, NO (Table 3, as printed)",
+  "key": "2401.17810_B_NO"
+ },
+ {
+  "n": 62,
+  "paper": "2401.17810",
+  "case": "case C, NO (Table 3, as printed)",
+  "key": "2401.17810_C_NO"
+ },
+ {
+  "n": 63,
+  "paper": "2401.17810",
+  "case": "case A, IO (Table 3, as printed)",
+  "key": "2401.17810_A_IO"
+ },
+ {
+  "n": 64,
+  "paper": "2401.17810",
+  "case": "case B, IO (Table 3, as printed)",
+  "key": "2401.17810_B_IO"
+ },
+ {
+  "n": 65,
+  "paper": "2401.17810",
+  "case": "case C, IO (Table 3, as printed)",
+  "key": "2401.17810_C_IO"
+ },
+ {
+  "n": 70,
+  "paper": "1812.05620",
+  "case": "Table V fit 2",
+  "key": "1812.05620_fit2"
+ },
+ {
+  "n": 71,
+  "paper": "2212.10666",
+  "case": "k_N = 0, NO (region)",
+  "key": "2212.10666-kN0_NO"
+ },
+ {
+  "n": 72,
+  "paper": "2212.10666",
+  "case": "k_N = 0, IO (region)",
+  "key": "2212.10666-kN0_IO"
+ },
+ {
+  "n": 73,
+  "paper": "2111.05674",
+  "case": "IH benchmark (Table V)",
+  "key": "2111.05674_IH"
+ },
+ {
+  "n": 74,
+  "paper": "2111.05674",
+  "case": "NH benchmark (Table IV)",
+  "key": "2111.05674_NH"
+ },
+ {
+  "n": 75,
+  "paper": "1906.02208",
+  "case": "best fit (Table 3 BF)",
+  "key": "1906.02208"
+ },
+ {
+  "n": 76,
+  "paper": "2107.04042",
+  "case": "NO fit (Table V)",
+  "key": "2107.04042_NO"
+ }
+]

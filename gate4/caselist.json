@@ -1,0 +1,541 @@
+[
+ {
+  "n": 1,
+  "set": "survivor",
+  "paper": "2211.00654",
+  "case": "2211.00654_CSD(1+sqrt6)_SK",
+  "case_name": "CSD(1+sqrt6), SK fit"
+ },
+ {
+  "n": 2,
+  "set": "survivor",
+  "paper": "2211.00654",
+  "case": "2211.00654_CSD(1-sqrt6)_SK",
+  "case_name": "CSD(1-sqrt6), SK fit"
+ },
+ {
+  "n": 3,
+  "set": "survivor",
+  "paper": "2304.05958",
+  "case": "2304.05958_CSD(1-sqrt6)_noSK",
+  "case_name": "CSD(1-sqrt6), noSK fit"
+ },
+ {
+  "n": 4,
+  "set": "survivor",
+  "paper": "2312.09010",
+  "case": "2312.09010_natural",
+  "case_name": "natural fit (M_e diagonal, C7)"
+ },
+ {
+  "n": 5,
+  "set": "survivor",
+  "paper": "2601.09598",
+  "case": "2601.09598_S4p_A",
+  "case_name": "S4' case A"
+ },
+ {
+  "n": 6,
+  "set": "survivor",
+  "paper": "2601.09598",
+  "case": "2601.09598_S4p_B",
+  "case_name": "S4' case B"
+ },
+ {
+  "n": 7,
+  "set": "survivor",
+  "paper": "2601.09598",
+  "case": "2601.09598_A5_I",
+  "case_name": "A5 case I"
+ },
+ {
+  "n": 8,
+  "set": "survivor",
+  "paper": "2601.09598",
+  "case": "2601.09598_A5_II",
+  "case_name": "A5 case II"
+ },
+ {
+  "n": 9,
+  "set": "survivor",
+  "paper": "2601.09598",
+  "case": "2601.09598_A5_III",
+  "case_name": "A5 case III"
+ },
+ {
+  "n": 10,
+  "set": "survivor",
+  "paper": "2601.09598",
+  "case": "2601.09598_A5_IV",
+  "case_name": "A5 case IV"
+ },
+ {
+  "n": 11,
+  "set": "survivor",
+  "paper": "2601.09598",
+  "case": "2601.09598_A5_V",
+  "case_name": "A5 case V"
+ },
+ {
+  "n": 12,
+  "set": "survivor",
+  "paper": "2601.09598",
+  "case": "2601.09598_A5_VI",
+  "case_name": "A5 case VI"
+ },
+ {
+  "n": 13,
+  "set": "survivor",
+  "paper": "2601.09598",
+  "case": "2601.09598_A5_VII",
+  "case_name": "A5 case VII"
+ },
+ {
+  "n": 14,
+  "set": "survivor",
+  "paper": "2601.09598",
+  "case": "2601.09598_A5_VIII",
+  "case_name": "A5 case VIII"
+ },
+ {
+  "n": 15,
+  "set": "survivor",
+  "paper": "2601.09598",
+  "case": "2601.09598_A5_IX",
+  "case_name": "A5 case IX"
+ },
+ {
+  "n": 16,
+  "set": "survivor",
+  "paper": "2601.09598",
+  "case": "2601.09598_A5_XI",
+  "case_name": "A5 case XI"
+ },
+ {
+  "n": 17,
+  "set": "survivor",
+  "paper": "2601.09598",
+  "case": "2601.09598_A5_XII",
+  "case_name": "A5 case XII"
+ },
+ {
+  "n": 18,
+  "set": "survivor",
+  "paper": "2601.09598",
+  "case": "2601.09598_A5_XIV",
+  "case_name": "A5 case XIV"
+ },
+ {
+  "n": 19,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N1",
+  "case_name": "N1"
+ },
+ {
+  "n": 20,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N2",
+  "case_name": "N2"
+ },
+ {
+  "n": 21,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N3",
+  "case_name": "N3"
+ },
+ {
+  "n": 22,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N4",
+  "case_name": "N4"
+ },
+ {
+  "n": 23,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N5",
+  "case_name": "N5"
+ },
+ {
+  "n": 24,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N6",
+  "case_name": "N6"
+ },
+ {
+  "n": 25,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N7",
+  "case_name": "N7"
+ },
+ {
+  "n": 26,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N8",
+  "case_name": "N8"
+ },
+ {
+  "n": 27,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N9",
+  "case_name": "N9"
+ },
+ {
+  "n": 28,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N10",
+  "case_name": "N10"
+ },
+ {
+  "n": 29,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N11",
+  "case_name": "N11"
+ },
+ {
+  "n": 30,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N12",
+  "case_name": "N12"
+ },
+ {
+  "n": 31,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N13",
+  "case_name": "N13"
+ },
+ {
+  "n": 32,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N14",
+  "case_name": "N14"
+ },
+ {
+  "n": 33,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N15",
+  "case_name": "N15"
+ },
+ {
+  "n": 34,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N16",
+  "case_name": "N16"
+ },
+ {
+  "n": 35,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N17",
+  "case_name": "N17"
+ },
+ {
+  "n": 36,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N18",
+  "case_name": "N18"
+ },
+ {
+  "n": 37,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N19",
+  "case_name": "N19"
+ },
+ {
+  "n": 38,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N20",
+  "case_name": "N20"
+ },
+ {
+  "n": 39,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_N21",
+  "case_name": "N21"
+ },
+ {
+  "n": 40,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_I1",
+  "case_name": "I1"
+ },
+ {
+  "n": 41,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_I2",
+  "case_name": "I2"
+ },
+ {
+  "n": 42,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_I3",
+  "case_name": "I3"
+ },
+ {
+  "n": 43,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_I4",
+  "case_name": "I4"
+ },
+ {
+  "n": 44,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_I5",
+  "case_name": "I5"
+ },
+ {
+  "n": 45,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_I6",
+  "case_name": "I6"
+ },
+ {
+  "n": 46,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_I7",
+  "case_name": "I7"
+ },
+ {
+  "n": 47,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_I8",
+  "case_name": "I8"
+ },
+ {
+  "n": 48,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_I9",
+  "case_name": "I9"
+ },
+ {
+  "n": 49,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_I11",
+  "case_name": "I11"
+ },
+ {
+  "n": 50,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_I12",
+  "case_name": "I12"
+ },
+ {
+  "n": 51,
+  "set": "survivor",
+  "paper": "2607.07865",
+  "case": "2607.07865_I14",
+  "case_name": "I14"
+ },
+ {
+  "n": 52,
+  "set": "survivor",
+  "paper": "1812.05620",
+  "case": "1812.05620_fit1",
+  "case_name": "Table V fit 1"
+ },
+ {
+  "n": 53,
+  "set": "not reproducible",
+  "paper": "2211.00654",
+  "case": "2211.00654_CSD(1-sqrt6)_noSK",
+  "case_name": "CSD(1-sqrt6), noSK fit"
+ },
+ {
+  "n": 54,
+  "set": "not reproducible",
+  "paper": "2312.09010",
+  "case": "2312.09010_unrestricted",
+  "case_name": "unrestricted fit (U_l-independent observables only: M_e not encoded)"
+ },
+ {
+  "n": 55,
+  "set": "not reproducible",
+  "paper": "2103.16311",
+  "case": "2103.16311_localmin1",
+  "case_name": "local minimum 1 (Table 6)"
+ },
+ {
+  "n": 56,
+  "set": "not reproducible",
+  "paper": "2103.16311",
+  "case": "2103.16311_localmin2",
+  "case_name": "local minimum 2 (Table 6)"
+ },
+ {
+  "n": 57,
+  "set": "not reproducible",
+  "paper": "1910.03460",
+  "case": "1910.03460_B",
+  "case_name": "S4 case B (Table 4)"
+ },
+ {
+  "n": 58,
+  "set": "not reproducible",
+  "paper": "2309.15901",
+  "case": "2309.15901_CSD(1+sqrt6)",
+  "case_name": "CSD(1+sqrt6)"
+ },
+ {
+  "n": 59,
+  "set": "not reproducible",
+  "paper": "2309.15901",
+  "case": "2309.15901_CSD(1-sqrt6)",
+  "case_name": "CSD(1-sqrt6)"
+ },
+ {
+  "n": 60,
+  "set": "not reproducible",
+  "paper": "2401.17810",
+  "case": "2401.17810_A_NO",
+  "case_name": "case A, NO (Table 3, as printed)"
+ },
+ {
+  "n": 61,
+  "set": "not reproducible",
+  "paper": "2401.17810",
+  "case": "2401.17810_B_NO",
+  "case_name": "case B, NO (Table 3, as printed)"
+ },
+ {
+  "n": 62,
+  "set": "not reproducible",
+  "paper": "2401.17810",
+  "case": "2401.17810_C_NO",
+  "case_name": "case C, NO (Table 3, as printed)"
+ },
+ {
+  "n": 63,
+  "set": "not reproducible",
+  "paper": "2401.17810",
+  "case": "2401.17810_A_IO",
+  "case_name": "case A, IO (Table 3, as printed)"
+ },
+ {
+  "n": 64,
+  "set": "not reproducible",
+  "paper": "2401.17810",
+  "case": "2401.17810_B_IO",
+  "case_name": "case B, IO (Table 3, as printed)"
+ },
+ {
+  "n": 65,
+  "set": "not reproducible",
+  "paper": "2401.17810",
+  "case": "2401.17810_C_IO",
+  "case_name": "case C, IO (Table 3, as printed)"
+ },
+ {
+  "n": 66,
+  "set": "not reproducible",
+  "paper": "1910.03460",
+  "case": "1910.03460_S4_W6",
+  "case_name": "S4_W6"
+ },
+ {
+  "n": 67,
+  "set": "not reproducible",
+  "paper": "1910.03460",
+  "case": "1910.03460_S4_3RHN",
+  "case_name": "S4_3RHN"
+ },
+ {
+  "n": 68,
+  "set": "not reproducible",
+  "paper": "1910.03460",
+  "case": "1910.03460_A4_2RHN",
+  "case_name": "A4_2RHN"
+ },
+ {
+  "n": 69,
+  "set": "not reproducible",
+  "paper": "1910.03460",
+  "case": "1910.03460_A4_3RHN",
+  "case_name": "A4_3RHN"
+ },
+ {
+  "n": 70,
+  "set": "not reproducible",
+  "paper": "1812.05620",
+  "case": "1812.05620_fit2",
+  "case_name": "Table V fit 2"
+ },
+ {
+  "n": 71,
+  "set": "not reproducible",
+  "paper": "2212.10666",
+  "case": "2212.10666-kN0_NO",
+  "case_name": "k_N = 0, NO (region)"
+ },
+ {
+  "n": 72,
+  "set": "not reproducible",
+  "paper": "2212.10666",
+  "case": "2212.10666-kN0_IO",
+  "case_name": "k_N = 0, IO (region)"
+ },
+ {
+  "n": 73,
+  "set": "not reproducible",
+  "paper": "2111.05674",
+  "case": "2111.05674_IH",
+  "case_name": "IH benchmark (Table V)"
+ },
+ {
+  "n": 74,
+  "set": "not reproducible",
+  "paper": "2111.05674",
+  "case": "2111.05674_NH",
+  "case_name": "NH benchmark (Table IV)"
+ },
+ {
+  "n": 75,
+  "set": "sample",
+  "paper": "1906.02208",
+  "case": "1906.02208",
+  "case_name": "best fit (Table 3 BF)"
+ },
+ {
+  "n": 76,
+  "set": "sample",
+  "paper": "2107.04042",
+  "case": "2107.04042_NO",
+  "case_name": "NO fit (Table V)"
+ },
+ {
+  "n": 77,
+  "set": "sample",
+  "paper": "2607.07865",
+  "case": "2607.07865_I13",
+  "case_name": "I13"
+ }
+]

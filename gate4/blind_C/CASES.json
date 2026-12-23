@@ -1,0 +1,92 @@
+[
+ {
+  "n": 1,
+  "paper": "2211.00654",
+  "case": "CSD(1+sqrt6), SK fit",
+  "key": "2211.00654_CSD(1+sqrt6)_SK"
+ },
+ {
+  "n": 2,
+  "paper": "2211.00654",
+  "case": "CSD(1-sqrt6), SK fit",
+  "key": "2211.00654_CSD(1-sqrt6)_SK"
+ },
+ {
+  "n": 3,
+  "paper": "2304.05958",
+  "case": "CSD(1-sqrt6), noSK fit",
+  "key": "2304.05958_CSD(1-sqrt6)_noSK"
+ },
+ {
+  "n": 4,
+  "paper": "2312.09010",
+  "case": "natural fit (M_e diagonal, C7)",
+  "key": "2312.09010_natural"
+ },
+ {
+  "n": 53,
+  "paper": "2211.00654",
+  "case": "CSD(1-sqrt6), noSK fit",
+  "key": "2211.00654_CSD(1-sqrt6)_noSK"
+ },
+ {
+  "n": 54,
+  "paper": "2312.09010",
+  "case": "unrestricted fit (U_l-independent observables only: M_e not encoded)",
+  "key": "2312.09010_unrestricted"
+ },
+ {
+  "n": 55,
+  "paper": "2103.16311",
+  "case": "local minimum 1 (Table 6)",
+  "key": "2103.16311_localmin1"
+ },
+ {
+  "n": 56,
+  "paper": "2103.16311",
+  "case": "local minimum 2 (Table 6)",
+  "key": "2103.16311_localmin2"
+ },
+ {
+  "n": 57,
+  "paper": "1910.03460",
+  "case": "S4 case B (Table 4)",
+  "key": "1910.03460_B"
+ },
+ {
+  "n": 58,
+  "paper": "2309.15901",
+  "case": "CSD(1+sqrt6)",
+  "key": "2309.15901_CSD(1+sqrt6)"
+ },
+ {
+  "n": 59,
+  "paper": "2309.15901",
+  "case": "CSD(1-sqrt6)",
+  "key": "2309.15901_CSD(1-sqrt6)"
+ },
+ {
+  "n": 66,
+  "paper": "1910.03460",
+  "case": "S4_W6",
+  "key": "1910.03460_S4_W6"
+ },
+ {
+  "n": 67,
+  "paper": "1910.03460",
+  "case": "S4_3RHN",
+  "key": "1910.03460_S4_3RHN"
+ },
+ {
+  "n": 68,
+  "paper": "1910.03460",
+  "case": "A4_2RHN",
+  "key": "1910.03460_A4_2RHN"
+ },
+ {
+  "n": 69,
+  "paper": "1910.03460",
+  "case": "A4_3RHN",
+  "key": "1910.03460_A4_3RHN"
+ }
+]
