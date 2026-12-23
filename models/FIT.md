@@ -58,18 +58,18 @@ Written by the fitter, 22 December 2026, with `pipeline/fit/` (`nufit.py`, `rowm
 | R10 | 2511.16348-C | 3.18 | 4.67 (1.49) | no | pass | 0.3181 | [0.3169, 0.3193] | [255.1, 290.1] | pass | pass | +1.03 / +0.89 | +2.27 / +2.09 |  | yes | yes (low predictivity) | 16 / 54288 | no (zero at tree level) |
 | R11 | 1906.02208 | 3.86 | 16.43 (12.57) | yes | pass | 0.3181 | [0.3169, 0.3193] | [254.8, 290.5] | pass | pass | +1.02 / +0.89 | +2.26 / +2.08 |  | yes | yes (low predictivity) | 16 / 6843581 | yes |
 | R12 | 2107.04042_NO | 8.94 | 16.67 (7.73) | no | pass | 0.3409 | [0.3404, 0.3415] | [220.6, 300.6] | FAIL | FAIL | +3.64 / +3.58 | +5.83 / +5.74 |  | yes | yes (JUNO primary, low predictivity) | 16 / 7008342 | no (zero at tree level) |
-| R13 | 2107.04042_IO | 23.31 | 25.96 (2.65) | no | pass | 0.3410 | [0.3400, 0.3419] | [221.0, 274.8] | FAIL | FAIL | +3.65 / +3.54 | +5.84 / +5.69 |  | yes | yes (JUNO primary, low predictivity) | 16 / 502648 | no (zero at tree level) |
+| R13 | 2107.04042_IO | 23.31 | 25.96 (2.65) | no | pass | 0.3410 | [0.3404, 0.3415] | [225.3, 300.0] | FAIL | FAIL | +3.65 / +3.59 | +5.84 / +5.76 |  | yes | yes (JUNO primary, low predictivity) | 16 / 974091 | no (zero at tree level) |
 | R14 | 1910.03460_S4_A | 21.43 | 25.51 (4.08) | no | FAIL (sin2t23) | 0.3179 | [0.3164, 0.3185] | [287.3, 296.2] | pass | pass | +0.99 / +0.83 | +2.23 / +2.01 |  | no | yes (fit cut) | 16 / 226 | yes |
 | R15 | 2601.09598_A5_I | 3.14 | 9.83 (6.69) | no | pass | 0.2950 | [0.2938, 0.2962] | [245.5, 251.9] | pass | pass | -1.63 / -1.49 | -1.35 / -1.16 |  | no | no | 16 / 108 | yes |
 | R16 | 2601.09598_A5_II | 0.38 | 4.13 (3.74) | no | pass | 0.3047 | [0.3036, 0.3059] | [181.7, 186.0] | pass | pass | -0.52 / -0.38 | +0.17 / +0.00 |  | no | no | 16 / 55 | yes |
-| R17 | 2601.09598_A5_III | 1.11 | 6.09 (4.98) | no | pass | 0.3044 | [0.3031, 0.3055] | [206.5, 210.6] | pass | pass | -0.55 / -0.42 | +0.13 / +0.00 |  | no | no | 16 / 56 | yes |
+| R17 | 2601.09598_A5_III | 1.11 | 6.09 (4.98) | no | pass | 0.3044 | [0.3031, 0.3055] | [173.6, 210.6] | pass | pass | -0.55 / -0.42 | +0.13 / +0.00 |  | no | no | 16 / 992 | yes |
 | R18 | 2601.09598_A5_IV | 5.33 | 10.98 (5.65) | no | pass | 0.3032 | [0.3020, 0.3043] | [258.0, 259.7] | pass | pass | -0.69 / -0.56 | -0.06 / +0.00 |  | no | no | 16 / 43 | yes |
 | R19 | 2601.09598_A5_V | 5.36 | 8.35 (2.99) | no | pass | 0.2947 | [0.2937, 0.2961] | [288.2, 295.0] | pass | pass | -1.66 / -1.51 | -1.39 / -1.18 |  | no | no | 16 / 82 | yes |
 | R20 | 2601.09598_A5_VI | 3.20 | 9.09 (5.89) | no | pass | 0.3032 | [0.3020, 0.3044] | [280.4, 282.0] | pass | pass | -0.69 / -0.56 | -0.06 / +0.00 |  | no | no | 16 / 36 | yes |
-| R21 | 2601.09598_A5_VII | 4.36 | 8.17 (3.81) | no | pass | 0.3044 | [0.3032, 0.3055] | [329.4, 333.5] | pass | pass | -0.55 / -0.42 | +0.13 / +0.00 |  | no | no | 16 / 57 | yes |
+| R21 | 2601.09598_A5_VII | 4.36 | 8.17 (3.81) | no | pass | 0.3044 | [0.3032, 0.3055] | [329.4, 5.7] | pass | pass | -0.55 / -0.42 | +0.13 / +0.00 |  | no | no | 16 / 1634 | yes |
 | R22 | 2601.09598_A5_VIII | 6.90 | 14.00 (7.10) | no | pass | 0.3055 | [0.3042, 0.3064] | [215.3, 216.5] | pass | pass | -0.43 / -0.32 | +0.30 / +0.09 |  | no | no | 16 / 61 | yes |
-| R23 | 2601.09598_A5_IX | 8.21 | 12.30 (4.09) | no | pass | 0.3045 | [0.3031, 0.3055] | [353.6, 357.8] | pass | pass | -0.54 / -0.43 | +0.14 / +0.00 |  | no | no | 16 / 56 | yes |
-| R24 | 2601.09598_A5_X | 13.31 | 17.78 (4.48) | no | FAIL (sin2t12) | 0.2691 | [0.2679, 0.2704] | [217.7, 221.7] | FAIL | FAIL | -4.61 / -4.46 | -5.39 / -5.19 |  | no | yes (fit cut, JUNO primary) | 16 / 142 | yes |
+| R23 | 2601.09598_A5_IX | 8.21 | 12.30 (4.09) | no | pass | 0.3045 | [0.3031, 0.3055] | [353.6, 30.2] | pass | pass | -0.54 / -0.43 | +0.14 / +0.00 |  | no | no | 16 / 1300 | yes |
+| R24 | 2601.09598_A5_X | 13.31 | 17.78 (4.48) | no | FAIL (sin2t12) | 0.2691 | [0.2679, 0.2704] | [139.3, 221.7] | FAIL | FAIL | -4.61 / -4.46 | -5.39 / -5.19 |  | no | yes (fit cut, JUNO primary) | 16 / 142 | yes |
 | R25 | 2601.09598_A5_XI | 11.58 | 17.35 (5.77) | no | pass | 0.3288 | [0.3277, 0.3299] | [269.8, 273.7] | pass | FAIL | +2.25 / +2.13 | +3.93 / +3.77 | yes | no | no | 16 / 104 | yes |
 | R26 | 2601.09598_A5_XII | 6.21 | 10.71 (4.51) | no | pass | 0.3288 | [0.3275, 0.3298] | [266.6, 270.6] | pass | FAIL | +2.25 / +2.11 | +3.94 / +3.74 | yes | no | no | 16 / 67 | yes |
 | R27 | 2601.09598_A5_XIII | 17.39 | 20.28 (2.89) | no | FAIL (sin2t12) | 0.2693 | [0.2679, 0.2705] | [318.2, 322.3] | FAIL | FAIL | -4.59 / -4.45 | -5.36 / -5.18 |  | no | yes (fit cut, JUNO primary) | 16 / 119 | yes |
@@ -103,9 +103,9 @@ Written by the fitter, 22 December 2026, with `pipeline/fit/` (`nufit.py`, `rowm
 | R55 | 2607.07865_I6 | 25.48 | 348.32 (322.84) | yes | pass | 0.3101 | [0.2752, 0.3451] | [243.6, 246.5] | pass | pass | +0.10 / +0.00 | +1.01 / +0.00 |  | no | no | 16 / 49 | yes |
 | R56 | 2607.07865_I7 | 23.78 | 278.85 (255.06) | yes | pass | 0.3078 | [0.2749, 0.3447] | [281.4, 284.2] | pass | pass | -0.16 / +0.00 | +0.65 / +0.00 |  | no | no | 16 / 46 | yes |
 | R57 | 2607.07865_I8 | 24.00 | 58.58 (34.58) | yes | pass | 0.3101 | [0.2751, 0.3450] | [293.5, 296.4] | pass | pass | +0.10 / +0.00 | +1.01 / +0.00 |  | no | no | 16 / 46 | yes |
-| R58 | 2607.07865_I9 | 29.05 | 398.61 (369.56) | yes | pass | 0.3043 | [0.2730, 0.3418] | [204.7, 213.7] | pass | pass | -0.57 / +0.00 | +0.10 / +0.00 |  | no | no | 16 / 93 | yes |
-| R59a | 2607.07865_I10 | 29.05 | 2694.94 (2665.89) | yes | pass | 0.3043 | [0.2730, 0.3418] | [204.7, 213.7] | pass | pass | -0.57 / +0.00 | +0.10 / +0.00 |  | no | no | 16 / 58 | if ambiguous |
-| R59b | 2607.07865_I10 | 28.14 | 80.57 (52.43) | yes | pass | 0.3041 | [0.2727, 0.3413] | [326.3, 335.3] | pass | pass | -0.58 / +0.00 | +0.08 / +0.00 |  | no | no | 16 / 58 | if ambiguous |
+| R58 | 2607.07865_I9 | 29.05 | 398.61 (369.56) | yes | pass | 0.3043 | [0.2730, 0.3418] | [204.7, 349.5] | pass | pass | -0.57 / +0.00 | +0.10 / +0.00 |  | no | no | 16 / 1685 | yes |
+| R59a | 2607.07865_I10 | 29.05 | 2694.94 (2665.89) | yes | pass | 0.3043 | [0.2730, 0.3418] | [204.7, 349.5] | pass | pass | -0.57 / +0.00 | +0.10 / +0.00 |  | no | no | 16 / 2467 | if ambiguous |
+| R59b | 2607.07865_I10 | 28.14 | 80.57 (52.43) | yes | pass | 0.3041 | [0.2727, 0.3413] | [190.8, 335.3] | pass | pass | -0.58 / +0.00 | +0.08 / +0.00 |  | no | no | 16 / 2467 | if ambiguous |
 | R60 | 2607.07865_I11 | 23.97 | 34.82 (10.84) | yes | pass | 0.3050 | [0.2748, 0.3445] | [255.8, 258.6] | pass | pass | -0.48 / +0.00 | +0.22 / +0.00 |  | no | no | 16 / 39 | yes |
 | R61 | 2607.07865_I12 | 36.51 | 60.10 (23.59) | yes | pass | 0.3341 | [0.3286, 0.3619] | [186.2, 237.4] | pass | FAIL | +2.86 / +2.23 | +4.77 / +3.90 | yes | no | no | 16 / 84 | yes |
 | R62 | 2607.07865_I13 | 31.35 | 34.59 (3.24) | no | FAIL (sin2t23) | 0.3046 | [0.2735, 0.3426] | [325.1, 331.2] | pass | pass | -0.53 / +0.00 | +0.16 / +0.00 |  | no | yes (fit cut) | 16 / 61 | yes |
@@ -122,7 +122,7 @@ Of the 58 rows to run (admitted, not zero at tree level): fit cut 54, JUNO prima
 - JUNO status differs between primary and secondary: R25, R26, R28, R42, R43, R61.
 - Bounding-box edge on a non-periodic optimiser bound: none.
 - Fit region filling the full period of a periodic parameter: R09 (th, a1, a2), R10 (th, a1, a2), R11 (th), R12 (th), R13 (th).
-- Fit region reaching the other mass ordering (χ² evaluated with that ordering's profiles and offset): R13 (9 of 20 extreme/LHS points).
+- Fit region reaching the other mass ordering (χ² evaluated with that ordering's profiles and offset): none.
 - Refinement ended with probe points still beyond the optimised extremes (extremes may be underestimated): none.
 - Region too thin for the plan's Latin-hypercube rejection draw (fewer than 16 points in 75 minutes of drawing; kept / drawn): none.
 
@@ -130,6 +130,24 @@ Of the 58 rows to run (admitted, not zero at tree level): fit cut 54, JUNO prima
 
 - Best fit outside the NuFIT 6.0 sin²θ₁₂ 3σ range (these fail the fit cut on sin2t12): R24 (0.269), R27 (0.269).
 - Fit-region sin²θ₁₂ interval wider than 0.05: R50 [0.275, 0.345], R51 [0.275, 0.345], R52 [0.275, 0.345], R53 [0.281, 0.349], R54 [0.282, 0.349], R55 [0.275, 0.345], R56 [0.275, 0.345], R57 [0.275, 0.345], R58 [0.273, 0.342], R59a [0.273, 0.342], R59b [0.273, 0.341], R60 [0.275, 0.345], R62 [0.274, 0.343], R63 [0.274, 0.343], R64 [0.275, 0.345].
+
+## Changes after the fit-stage referee (`referee/fit_stage_check.md` and the coordinator's ruling)
+
+1. **Ordering restriction** (ruling on R13): every row is minimised, and its region taken, over points of its own mass ordering only (the ordering of its admitted benchmark). Only R13 had points of the other ordering; R13 was re-run in full.
+2. **Branch-aware δ search:** δ is treated as periodic. For every target on a 5° grid round the circle, χ² + 100 (δ − t)² is minimised from the nearest known region point and from the previous target's solution. The covering arc of all region points found sets the δ reference, and the δ extremes are then re-optimised from the points near both ends. This is now part of `fit.py`. It was run as a check on every fitted row, started from its stored region points (`delta_check.py`). Rows whose arc reached more than 0.5° beyond the stored range were re-run in full with the same seeds.
+
+δ check: 61 rows scanned; widened: R17, R21, R23, R24, R58, R59a, R59b.
+
+| Row | δ range before | δ range now | χ²_min before → now | re-fitted before → now | LHS points redrawn |
+|---|---|---|---|---|---|
+| R13 | [221.0, 274.8] | [225.3, 300.0] | 23.31 → 23.31 | no → no | yes |
+| R17 | [206.5, 210.6] | [173.6, 210.6] | 1.11 → 1.11 | no → no | yes |
+| R21 | [329.4, 333.5] | [329.4, 5.7] | 4.36 → 4.36 | no → no | yes |
+| R23 | [353.6, 357.8] | [353.6, 30.2] | 8.21 → 8.21 | no → no | yes |
+| R24 | [217.7, 221.7] | [139.3, 221.7] | 13.31 → 13.31 | no → no | no |
+| R58 | [204.7, 213.7] | [204.7, 349.5] | 29.05 → 29.05 | yes → yes | yes |
+| R59a | [204.7, 213.7] | [204.7, 349.5] | 29.05 → 29.05 | yes → yes | yes |
+| R59b | [326.3, 335.3] | [190.8, 335.3] | 28.14 → 28.14 | yes → yes | yes |
 
 ## Changes from the provisional NuFIT 7.0 run (before A9)
 

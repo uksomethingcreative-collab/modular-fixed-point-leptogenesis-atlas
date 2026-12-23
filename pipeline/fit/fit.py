@@ -89,6 +89,9 @@ class Fitter:
         self.p0 = np.array([self.M.p0[k] for k in self.names])
         self.lo, self.hi = np.array([bounds_for(k, v) for k, v in zip(self.names, self.p0)]).T
         self.nev = 0
+        # Coordinator's ruling on the referee's R13 question: a row is minimised, and its region taken, over points of its
+        # own mass ordering only (the ordering of its admitted benchmark); the other ordering belongs to the other row.
+        self.order = self.M.obs(self.M.p0)['order']
 
     def P(self, x):
         return dict(zip(self.names, x))
@@ -111,7 +114,9 @@ class Fitter:
         if np.any(x < self.lo) or np.any(x > self.hi):
             return BAD
         o = self.obs(x)
-        return BAD if o is None else NF.chi2(o)
+        if o is None or o['order'] != self.order:
+            return BAD
+        return NF.chi2(o)
 
     # ------------------------------------------------------------------ minimisation
     def minimise(self):
@@ -247,7 +252,55 @@ class Fitter:
                     'd_min': self.extreme(self.g_d, +1, bstarts), 'd_max': self.extreme(self.g_d, -1, bstarts)}
         self.global_search()
         self.cross_starts(rounds=3)
+        self.delta_scan()
+        self.cross_starts(rounds=3)
         return box
+
+    def delta_scan(self, extra=(), step=5.0):
+        """Branch-aware delta search (referee fit_stage_check.md, Section 2). delta is periodic: for every target t on
+        a 5-degree grid round the circle, chi^2 + 100 (delta - t)^2 [deg] is minimised (Nelder-Mead in scaled variables)
+        from the known region point nearest in delta and from the previous target's solution; every solution inside
+        the region is kept. The covering arc of all region points found (the circle minus its largest empty gap) fixes
+        the delta reference (its midpoint), and the delta extremes are then re-optimised from the region points near
+        both ends of the arc. Returns (n region points, arc start, arc length)."""
+        S = self.scale
+        X = lambda z: self.xmin + z * S
+        pts = [p for p in list(self.all_points()) + list(getattr(self, 'lhs_pts', [])) + list(extra)
+               if self.dchi2(p) <= 9.0 + 1e-6]
+        ds = [self.obs(p)['d'] for p in pts]
+        prev = None
+        for t in np.arange(0.0, 360.0, step):
+            near = pts[int(np.argmin([abs(wrap(d - t)) for d in ds]))]
+            starts = [near] + ([prev] if prev is not None else [])
+            best = None
+            for x0 in starts:
+                def pen(z, t=t):
+                    x = X(z)
+                    c = self.chi2(x)
+                    if c >= BAD / 2:
+                        return 1e12
+                    return c + 100.0 * wrap(self.obs(x)['d'] - t) ** 2
+                z0 = (np.asarray(x0) - self.xmin) / S
+                simplex = np.vstack([z0] + [z0 + 0.25 * np.eye(len(S))[i] for i in range(len(S))])
+                r = minimize(pen, z0, method='Nelder-Mead', options=dict(maxiter=2000, xatol=1e-7, fatol=1e-9,
+                                                                       initial_simplex=simplex))
+                if best is None or r.fun < best[0]:
+                    best = (r.fun, X(r.x))
+            prev = best[1]
+            if self.dchi2(best[1]) <= 9.0:
+                pts.append(best[1]); ds.append(self.obs(best[1])['d'])
+        a = np.sort(np.mod(ds, 360.0))
+        gaps = np.diff(np.concatenate([a, [a[0] + 360.0]]))
+        k = int(np.argmax(gaps))
+        start = a[(k + 1) % len(a)]; length = 360.0 - gaps[k]
+        self.dmin = (start + length / 2.0) % 360.0                 # delta reference: midpoint of the covering arc
+        self.delta_arc = (float(start), float(length), len(pts))
+        lo_end = [p for p, d in zip(pts, ds) if abs(wrap(d - start)) < 10.0]
+        hi_end = [p for p, d in zip(pts, ds) if abs(wrap(d - (start + length))) < 10.0]
+        self.ext['d_min'] = self.extreme(self.g_d, +1, lo_end[:12] + [self.xmin])
+        self.ext['d_max'] = self.extreme(self.g_d, -1, hi_end[:12] + [self.xmin])
+        self.scan_pts = pts
+        return self.delta_arc
 
     def de_extreme(self, g, sign, seed):
         """Global step: seeded differential evolution over the optimiser bounds with the constraint Delta chi^2 <= 9,
@@ -284,7 +337,8 @@ class Fitter:
                 self.ext[key] = v
 
     def all_points(self):
-        return [self.xmin] + [b[0][1] for b in self.box] + [b[1][1] for b in self.box] + [v[1] for v in self.ext.values()]
+        return ([self.xmin] + [b[0][1] for b in self.box] + [b[1][1] for b in self.box] + [v[1] for v in self.ext.values()]
+                + list(getattr(self, 'scan_pts', []))[:0])
 
     def cross_starts(self, rounds=6):
         """Every target re-optimised from every extreme point found so far (all targets), until nothing widens."""
@@ -487,6 +541,8 @@ def run_row(rid):
         rec['delta_range'] = [(F.dmin + e['d_min'][0]) % 360, (F.dmin + e['d_max'][0]) % 360]
         rec['delta_span'] = e['d_max'][0] - e['d_min'][0]
         rec['delta_full_circle'] = bool(rec['delta_span'] > 350)
+        rec['delta_scan'] = dict(arc_start=F.delta_arc[0], arc_length=F.delta_arc[1], n_points=F.delta_arc[2])
+        rec['ordering_restricted_to'] = F.order
         rec['extreme_points'] = {k: point_record(F, e[k][1]) for k in ('s12_min', 's12_max', 'd_min', 'd_max')}
         rec['seed'] = seed
         rec['lhs'] = [point_record(F, x) for x in F.lhs_pts]

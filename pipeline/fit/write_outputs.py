@@ -205,6 +205,40 @@ A('- Best fit outside the NuFIT 6.0 sin²θ₁₂ 3σ range (these fail the fit 
 A('- Fit-region sin²θ₁₂ interval wider than 0.05: %s.' % (', '.join(wide) or 'none'))
 A('')
 
+# ------------------------------------------------------------------------------------------ changes after the referee
+A9R = '/tmp/fitter/fit_a9.json'
+DC = [json.load(open(p)) for p in ('/tmp/fitter/delta_check.json', '/tmp/fitter/dc_a.json', '/tmp/fitter/dc_b.json')
+      if os.path.exists(p)]
+dcall = {}
+for d in DC:
+    dcall.update(d)
+if os.path.exists(A9R):
+    Q = json.load(open(A9R))['rows']
+    A('## Changes after the fit-stage referee (`referee/fit_stage_check.md` and the coordinator\'s ruling)\n')
+    A('1. **Ordering restriction** (ruling on R13): every row is minimised, and its region taken, over points of its own '
+      'mass ordering only (the ordering of its admitted benchmark). Only R13 had points of the other ordering; R13 was '
+      're-run in full.')
+    A('2. **Branch-aware δ search:** δ is treated as periodic. For every target on a 5° grid round the circle, χ² + '
+      '100 (δ − t)² is minimised from the nearest known region point and from the previous target\'s solution. The '
+      'covering arc of all region points found sets the δ reference, and the δ extremes are then re-optimised from the '
+      'points near both ends. This is now part of `fit.py`. It was run as a check on every fitted row, started from its '
+      'stored region points (`delta_check.py`). Rows whose arc reached more than 0.5° beyond the stored range were re-run '
+      'in full with the same seeds.\n')
+    wid = sorted(k for k, v in dcall.items() if v['widened'])
+    A('δ check: %d rows scanned; widened: %s.\n' % (len(dcall), ', '.join(wid) or 'none'))
+    A('| Row | δ range before | δ range now | χ²_min before → now | re-fitted before → now | LHS points redrawn |')
+    A('|---|---|---|---|---|---|')
+    for k, r in rows.items():
+        q = Q[k]
+        if r['kind'] != 'fitted':
+            continue
+        if abs(q['chi2_min'] - r['chi2_min']) > 1e-9 or q['delta_range'] != r['delta_range'] or q['lhs'] != r['lhs']:
+            A('| %s | [%.1f, %.1f] | [%.1f, %.1f] | %.2f → %.2f | %s → %s | %s |' % (
+                k, q['delta_range'][0], q['delta_range'][1], r['delta_range'][0], r['delta_range'][1], q['chi2_min'],
+                r['chi2_min'], 'yes' if q['refitted'] else 'no', 'yes' if r['refitted'] else 'no',
+                'yes' if q['lhs'] != r['lhs'] else 'no'))
+    A('')
+
 # ------------------------------------------------------------------------------------------ changes from provisional
 PROV = '/tmp/fitter/fit_provisional.json'
 if os.path.exists(PROV):
