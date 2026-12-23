@@ -8,16 +8,14 @@ Runner `pipeline/phase2/run_phase2.py`; per-row results `results/phase2/<row>.js
 
 | Group | Rows run | Succeeding | Convention-ambiguous run (succeeding) |
 |---|---|---|---|
-| G7 | 6 | 6 | - |
+| G7 | 14 | 14 | - |
 | G1 | 7 | 6 | - |
 | G3 | 1 | 1 | - |
 | G5 | 1 | 1 | - |
 | G9 | 1 | 1 | - |
 | G8 | 34 | 34 | 2 (2) |
 
-Total compute: 47814 core-seconds (13.28 core-hours) of solver time; sum of row wall times 30232 s.
-
-Rows not finished: R16, R17, R18, R19, R20, R21, R22, R23
+Total compute: 55303 core-seconds (15.36 core-hours) of solver time; sum of row wall times 35013 s.
 
 Problems: no failed solves, no NaN
 
@@ -79,3 +77,11 @@ Solved / grid points: perturbative points solved / all grid points. Refined: rat
 | R62 | G8 | MSSM DME tb=10 | M_atm < M_sol<br>M_sol < M_atm | yes (coarse-only: no)<br>yes | [10^11.50, 10^11.75] at log ratio +1.25<br>[10^11.50, 10^11.75] at log ratio -1 | sign change in lowest bracket at ratio -1.6250, -1.5000, -1.2500, -1.1250 | lean (fit cut) | 684 / 828 | 6 | 799 |
 | R63 | G8 | MSSM DME tb=10 | M_atm < M_sol<br>M_sol < M_atm | yes<br>yes | [10^11.50, 10^11.75] at log ratio +0.5<br>[10^11.50, 10^11.75] at log ratio -1.38 | sign change in lowest bracket at ratio +1.1250, +1.2500, +1.3750, +1.5000, +1.6250 |  | 706 / 854 | 7 | 821 |
 | R15 | G7 | MSSM DME tb=10 | M_atm < M_sol<br>M_sol < M_atm | yes<br>no | [10^11.25, 10^11.50] at log ratio +0.25<br>- | M_atm < M_sol: minimum at a ratio-grid edge (log ratio 0.25) |  | 620 / 722 | 2 | 733 |
+| R16 | G7 | MSSM DME tb=10 | M_atm < M_sol<br>M_sol < M_atm | yes<br>yes | [10^11.25, 10^11.50] at log ratio +1.12<br>[10^10.25, 10^10.50] at log ratio -0.75 | sign change in lowest bracket at ratio +0.2500, +0.3750, +0.5000, +0.6250, +0.7500 |  | 821 / 977 | 11 | 974 |
+| R17 | G7 | MSSM DME tb=10 | M_atm < M_sol<br>M_sol < M_atm | yes<br>no | [10^11.25, 10^11.50] at log ratio +1<br>- |  |  | 605 / 721 | 2 | 759 |
+| R18 | G7 | MSSM DME tb=10 | M_atm < M_sol<br>M_sol < M_atm | yes<br>no | [10^11.50, 10^11.75] at log ratio +1<br>- | sign change in lowest bracket at ratio -2.0000, -1.7500, -0.5000, -0.3750, +0.2500, +0.3750 |  | 728 / 863 | 7 | 950 |
+| R19 | G7 | MSSM DME tb=10 | M_atm < M_sol<br>M_sol < M_atm | yes<br>yes | [10^11.25, 10^11.50] at log ratio +0.25<br>[10^10.50, 10^10.75] at log ratio -3 | M_atm < M_sol: minimum at a ratio-grid edge (log ratio 0.25)<br>M_sol < M_atm: minimum at a ratio-grid edge (log ratio -3)<br>sign change in lowest bracket at ratio +0.7500 |  | 698 / 806 | 5 | 884 |
+| R20 | G7 | MSSM DME tb=10 | M_atm < M_sol<br>M_sol < M_atm | yes<br>yes | [10^11.25, 10^11.50] at log ratio +2<br>[10^10.00, 10^10.25] at log ratio -1 | sign change in lowest bracket at ratio +0.2500, +0.5000, +0.7500, +0.8750 |  | 742 / 874 | 8 | 997 |
+| R21 | G7 | MSSM DME tb=10 | M_atm < M_sol<br>M_sol < M_atm | no<br>yes | -<br>[10^10.00, 10^10.25] at log ratio -1.25 | sign change in lowest bracket at ratio +0.2500, +0.5000, +0.6250 |  | 579 / 691 | 1 | 788 |
+| R22 | G7 | MSSM DME tb=10 | M_atm < M_sol<br>M_sol < M_atm | no<br>yes | -<br>[10^9.75, 10^10.00] at log ratio -1 | sign change in lowest bracket at ratio +0.2500, +0.5000, +0.6250, +0.7500 |  | 677 / 807 | 5 | 914 |
+| R23 | G7 | MSSM DME tb=10 | M_atm < M_sol<br>M_sol < M_atm | yes<br>no | [10^11.75, 10^12.00] at log ratio +0.625<br>- | sign change in lowest bracket at ratio -1.5000, -1.3750, -1.1250, -1.0000, +0.2500, +0.3750, +0.5000 |  | 906 / 1079 | 15 | 1224 |
