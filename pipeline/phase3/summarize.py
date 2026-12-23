@@ -74,7 +74,28 @@ def main():
     w('| **Total** | **%d** | **%d** | %d | %d | %d |\n' % (tot['split'], tot['mini'], tot['c23'], tot['c45'], tot['tb2']))
     near = [(r, d['T_RH_min']['GeV']) for r, d in recs.items() if d['mini_split']['within_resolution_of']]
     if near:
-        w('Within 0.05 dex (the resolution) of a threshold: %s.\n' % ', '.join('%s (%s GeV)' % (r, e(t)) for r, t in near))
+        w('Within 0.05 dex (the resolution) of a threshold: %s.\n' % ', '.join('%s (%s GeV; threshold %s)' % (
+            r, e(t), ', '.join(e(x) for x in recs[r]['mini_split']['within_resolution_of'])) for r, t in near))
+    # robustness note (referee ruling (d) style): T_RH,min without ratio points next to the excluded window
+    rob = []
+    for r in [r for r in spec.ORDER if r in recs]:
+        d = recs[r]
+        if d['status'] == 'Convention-ambiguous' or not d['mini_split']['pass_c32']:
+            continue
+        best = min([p['T_RH'] for u in d['units'] for p in u['trh']['points']
+                    if p.get('T_RH') and p['lr'] in u['merged_members'] and abs(p['lr']) > 0.375 + 1e-9] or [np.inf])
+        o = d['T_RH_min']['ordering']
+        lr = d['orderings'][o]['T_RH_min']['lr']
+        rob.append((r, d['T_RH_min']['GeV'], lr, best))
+    nw = [x for x in rob if abs(x[2]) <= 0.375 + 1e-9]
+    lost = [x for x in rob if x[3] > P3.MINI]
+    w('**Next to the excluded window (label, as referee ruling (d)).** %d of the %d counted mini-split passes reach '
+      'T_RH,min at |log ratio| <= 0.375 (x = 1.78-2.4 or its inverse, not resonant): %s. Using only ratio points with '
+      '|log ratio| > 0.375, %d of %d still pass; %s would fail (%s). This is a label, not a rule; the pre-registered '
+      'scan includes these ratio points. (Values without those points come from the same T_RH search, whose pruning was '
+      'set by the overall best, so they are upper estimates.)\n' % (
+          len(nw), len(rob), ', '.join('%s (%g)' % (x[0], x[2]) for x in nw), len(rob) - len(lost), len(rob),
+          ', '.join(x[0] for x in lost) or 'none', ', '.join('%s %s' % (x[0], e(x[3])) for x in lost)))
     w('Not survivors in any category:\n')
     for r in lean:
         reasons = p2[r]['lean_reasons']
