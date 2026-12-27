@@ -42,7 +42,24 @@ def tree_cp(key, conv):
     status = "zero at tree level" if rel < 1e-12 else ("flavoured only" if unfl/np.abs(hh).max()**2 < 1e-12 else "normal")
     return dict(status=status, Im_YdY12_sq=float(unfl), max_flav_inv=float(fl), max_eps_over_DI=float(rel))
 
+CDIR = os.path.join(HERE, "cache"); os.makedirs(CDIR, exist_ok=True)
+_PC = {}
 def eta_at(key, conv, lgM1, lgx):
+    """Persistent (on-disk, append-only) cache around _eta_at so an interrupted case resumes."""
+    if key not in _PC:
+        _PC[key] = {}
+        fn = os.path.join(CDIR, key+".jsonl")
+        if os.path.exists(fn):
+            for ln in open(fn):
+                try: r = json.loads(ln); _PC[key][(r[0], r[1])] = (r[2], r[3])
+                except Exception: pass
+    k = (round(lgM1, 6), round(lgx, 6))
+    if k not in _PC[key]:
+        _PC[key][k] = _eta_at(key, conv, lgM1, lgx)
+        with open(os.path.join(CDIR, key+".jsonl"), "a") as f: f.write(json.dumps([k[0], k[1], *_PC[key][k]])+"\n")
+    return _PC[key][k]
+
+def _eta_at(key, conv, lgM1, lgx):
     """lgx = log10(M_sol/M_atm). Returns (eta, maxY/sinb) or (None, maxY) if outside cap/perturbativity."""
     M1 = 10**lgM1
     if lgx > 0: Matm, Msol = M1, M1*10**lgx

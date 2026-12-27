@@ -1,0 +1,16 @@
+2103.16311_localmin1 M_atm(N_a) < M_sol(N_s) True 10.5625 1.25 51s
+2103.16311_localmin1 M_sol(N_s) < M_atm(N_a) False None None 407s
+DONE 2103.16311_localmin1
+2103.16311_localmin2 M_atm(N_a) < M_sol(N_s) True 10.5625 1.25 144s
+2103.16311_localmin2 M_sol(N_s) < M_atm(N_a) False None None 488s
+DONE 2103.16311_localmin2
+2309.15901_CSD(1+sqrt6) M_atm(N_A) < M_sol(N_B) True 10.9375 1.25 88s
+2309.15901_CSD(1+sqrt6) M_sol(N_B) < M_atm(N_A) False None None 413s
+DONE 2309.15901_CSD(1+sqrt6)
+1910.03460_A4_3RHN M_atm < M_sol < M_dec True 10.0 (np.float64(2.5), np.float64(3.0))
+1910.03460_A4_3RHN M_atm < M_dec < M_sol True 10.0625 (np.float64(3.0), np.float64(1.5))
+1910.03460_A4_3RHN M_sol < M_atm < M_dec True 9.90625 (np.float64(-3.0), np.float64(1.0))
+1910.03460_A4_3RHN M_sol < M_dec < M_atm False None None
+1910.03460_A4_3RHN M_dec < M_atm < M_sol True 11.09375 (np.float64(2.0), np.float64(-1.0))
+1910.03460_A4_3RHN M_dec < M_sol < M_atm False None None
+DONE 1910.03460_A4_3RHN

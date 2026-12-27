@@ -2,3 +2,7 @@
 skip 2601.09598_S4p_A
 2601.09598_S4p_A Admitted normal {'M_atm < M_sol': (False, None), 'M_sol < M_atm': (True, 10.40625)} 3860s
 2601.09598_S4p_B Admitted normal {'M_atm < M_sol': (True, 10.9375), 'M_sol < M_atm': (False, None)} 2423s
+skip 2601.09598_S4p_A
+skip 2601.09598_S4p_B
+2601.09598_A5_I Admitted normal {'M_atm < M_sol': (True, 11.3125), 'M_sol < M_atm': (False, None)} 1082s
+2601.09598_A5_II Admitted normal {'M_atm < M_sol': (True, 11.4375), 'M_sol < M_atm': (True, 10.5)} 766s
