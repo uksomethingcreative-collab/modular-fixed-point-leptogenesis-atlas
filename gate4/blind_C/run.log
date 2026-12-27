@@ -4,3 +4,9 @@ DONE 2211.00654_CSD(1+sqrt6)_SK
 2211.00654_CSD(1-sqrt6)_SK M_atm(N_A) < M_sol(N_B) False None None 1409s
 2211.00654_CSD(1-sqrt6)_SK M_sol(N_B) < M_atm(N_A) True 10.40625 0.5 1865s
 DONE 2211.00654_CSD(1-sqrt6)_SK
+2304.05958_CSD(1-sqrt6)_noSK M_atm(N_a) < M_sol(N_s) False None None 1001s
+2304.05958_CSD(1-sqrt6)_noSK M_sol(N_s) < M_atm(N_a) True 10.40625 0.5 1509s
+DONE 2304.05958_CSD(1-sqrt6)_noSK
+2312.09010_natural M_atm(N_a) < M_sol(N_s) False None None 1140s
+2312.09010_natural M_sol(N_s) < M_atm(N_a) True 10.40625 0.5 1592s
+DONE 2312.09010_natural

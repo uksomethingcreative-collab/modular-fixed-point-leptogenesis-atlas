@@ -59,3 +59,83 @@ done N2 Admitted normal 860
    N3 atm 1.25 False no success up to cap or perturbativity 55 45.7
    N3 atm 1.5 False no success up to cap or perturbativity 65 39.9
    N3 atm 1.75 False no success up to cap or perturbativity 76 45.9
+   N3 atm 2.0 False no success up to cap or perturbativity 87 30.5
+   N3 atm 2.25 False no success up to cap or perturbativity 98 41.1
+   N3 atm 2.5 False no success up to cap or perturbativity 109 43.6
+   N3 atm 2.75 False no success up to cap or perturbativity 120 36.5
+   N3 atm 3.0 False no success up to cap or perturbativity 130 24.8
+N3 M_atm < M_sol False None
+   N3 sol 0.25 True 10.5 3 15.5
+   N3 sol 0.5 True 10.25 6 16.1
+   N3 sol 0.75 True 10.25 8 12.2
+   N3 sol 1.0 True 10.25 10 13.6
+   N3 sol 1.25 True 10.25 12 14.0
+   N3 sol 1.5 True 10.25 14 14.6
+   N3 sol 1.75 True 10.25 16 12.5
+   N3 sol 2.0 True 10.25 18 11.4
+   N3 sol 2.25 True 10.25 20 14.4
+   N3 sol 2.5 True 10.25 22 15.0
+   N3 sol 2.75 True 10.25 24 14.5
+   N3 sol 3.0 True 10.25 26 14.6
+N3 M_sol < M_atm True 10.03125
+done N3 Admitted normal 979
+   N4 atm 0.25 True 12.25 10 45.3
+   N4 atm 0.5 True 11.75 14 22.1
+   N4 atm 0.75 True 11.5 17 19.2
+   N4 atm 1.0 True 11.25 20 18.4
+   N4 atm 1.25 True 11.0 23 19.7
+   N4 atm 1.5 True 11.0 25 14.7
+   N4 atm 1.75 True 11.25 27 14.6
+   N4 atm 2.0 True 11.25 29 14.6
+   N4 atm 2.25 True 11.25 31 12.1
+   N4 atm 2.5 True 11.25 33 13.8
+   N4 atm 2.75 True 11.25 35 10.0
+   N4 atm 3.0 True 11.25 37 13.2
+N4 M_atm < M_sol True 10.8125
+   N4 sol 0.25 False 14.5 21 125.9
+   N4 sol 0.5 False 14.5 30 46.2
+   N4 sol 0.75 False no success up to cap or perturbativity 40 41.1
+   N4 sol 1.0 False no success up to cap or perturbativity 50 45.3
+   N4 sol 1.25 False no success up to cap or perturbativity 60 45.1
+   N4 sol 1.5 False no success up to cap or perturbativity 71 36.7
+   N4 sol 1.75 False no success up to cap or perturbativity 83 46.1
+   N4 sol 2.0 False no success up to cap or perturbativity 94 28.8
+   N4 sol 2.25 False no success up to cap or perturbativity 105 28.0
+   N4 sol 2.5 False no success up to cap or perturbativity 116 30.7
+   N4 sol 2.75 False no success up to cap or perturbativity 127 29.1
+   N4 sol 3.0 False no success up to cap or perturbativity 137 36.9
+N4 M_sol < M_atm False None
+done N4 Admitted normal 801
+   N5 atm 0.25 True 10.75 4 15.8
+   N5 atm 0.5 True 11.0 6 9.3
+   N5 atm 0.75 True 11.0 8 10.5
+   N5 atm 1.0 True 11.0 10 12.5
+   N5 atm 1.25 True 11.0 12 10.8
+   N5 atm 1.5 True 11.0 14 9.9
+   N5 atm 1.75 True 11.0 16 8.2
+   N5 atm 2.0 True 11.0 18 9.4
+   N5 atm 2.25 True 11.0 20 12.3
+   N5 atm 2.5 True 11.0 22 13.4
+   N5 atm 2.75 True 11.0 24 12.4
+   N5 atm 3.0 True 11.0 26 13.0
+N5 M_atm < M_sol True 10.75
+   N5 sol 0.25 False 14.25 20 107.6
+   N5 sol 0.5 False 14.5 29 64.2
+   N5 sol 0.75 False no success up to cap or perturbativity 39 57.5
+   N5 sol 1.0 False no success up to cap or perturbativity 49 53.7
+   N5 sol 1.25 False no success up to cap or perturbativity 59 48.7
+   N5 sol 1.5 False no success up to cap or perturbativity 70 49.4
+   N5 sol 1.75 False no success up to cap or perturbativity 82 42.4
+   N5 sol 2.0 False no success up to cap or perturbativity 93 42.2
+   N5 sol 2.25 False no success up to cap or perturbativity 104 44.1
+   N5 sol 2.5 False no success up to cap or perturbativity 115 35.3
+   N5 sol 2.75 False no success up to cap or perturbativity 126 35.6
+   N5 sol 3.0 False no success up to cap or perturbativity 136 27.5
+N5 M_sol < M_atm False None
+done N5 Admitted normal 808
+   N6 atm 0.25 False 14.5 21 107.6
+   N6 atm 0.5 False no success up to cap or perturbativity 31 57.9
+   N6 atm 0.75 False no success up to cap or perturbativity 41 51.3
+   N6 atm 1.0 False no success up to cap or perturbativity 51 51.4
+   N6 atm 1.25 False no success up to cap or perturbativity 62 47.4
+   N6 atm 1.5 False no success up to cap or perturbativity 74 52.3

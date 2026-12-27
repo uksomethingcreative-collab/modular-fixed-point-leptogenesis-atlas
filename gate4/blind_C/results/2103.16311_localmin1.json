@@ -1,0 +1,74 @@
+{
+ "key": "2103.16311_localmin1",
+ "admission": "Admitted",
+ "element": "P=emt,Ul,Y,conj",
+ "admission_note": "Appendix B LM1 (Eq. B.7/B.8) with full Y_e = Y5 - 3 Y45 (phi=0.1), U_l from Y_e Y_e^dag (checked vs Eq. 51 at the global fit); ma fixed by dm21=7.42e-5 (Eq. 48 procedure); Table 6 lepton observables incl. rho all pass; unique element.",
+ "rebuilt_obs": {
+  "s12": 0.30713917983090283,
+  "s13": 0.022343467126171926,
+  "s23": 0.5828089367737149,
+  "delta": 158.22316196061482,
+  "m1": 2.354912584204015e-16,
+  "m2": 8.613942186943222,
+  "m3": 49.9814602129667,
+  "rho2": 9.204311043586587
+ },
+ "tree_CP": "normal",
+ "cp_detail": {
+  "bench": {
+   "unflav": 1.6234115975548934e-09,
+   "flav": 9.29157094704548e-10,
+   "eps_max": 3.6493580665285326e-07,
+   "DI": 9.856504105473106e-07,
+   "eps_over_DI": 0.3702487238352716
+  },
+  "swap": {
+   "unflav": 1.6234115975548932e-09,
+   "flav": 9.291570947045475e-10,
+   "eps_max": 3.585711684135135e-07,
+   "DI": 9.856504105473106e-07,
+   "eps_over_DI": 0.3637914260233571
+  }
+ },
+ "susy": true,
+ "tanb": 10.0,
+ "tanb_src": "paper: tan beta = 10",
+ "heavy_states": [
+  "atm(N_a)",
+  "sol(N_s)"
+ ],
+ "Yhat_admitted_basis_sqrt_meV": [
+  [
+   [
+    -0.23697819504096496,
+    0.8068681635571215
+   ],
+   [
+    1.4306595146682928,
+    1.3705320343443677
+   ]
+  ],
+  [
+   [
+    1.6330619176844605,
+    -5.561532003049939
+   ],
+   [
+    -3.7324674142174565,
+    1.2211953664101394
+   ]
+  ],
+  [
+   [
+    0.5789938274941467,
+    -3.369084203014279
+   ],
+   [
+    -4.960819674110273,
+    1.6880502326026523
+   ]
+  ]
+ ],
+ "grid": "log10 M1 from 8 step 0.25 to cap 2e16 on heaviest; ratios 1e-3..1e3 step 0.25, |x-1|<0.1 excluded; no paper-fixed ratio range",
+ "leptogenesis_done": false
+}
