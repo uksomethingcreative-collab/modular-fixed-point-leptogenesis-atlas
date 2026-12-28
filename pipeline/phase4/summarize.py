@@ -104,6 +104,14 @@ def main():
     A('')
     still = [r for r in mini if all(D[r]['labels'][n].get('mini_pass_c32_all', True) for n in LABELS
                                     if D[r]['labels'][n]['done'])]
+    bl = []
+    for r in rows:
+        for t, e in D[r]['systematics'].items():
+            for q, v in (('min M1', e['min_M1']), ('T_RH,min', e.get('T_RH'))):
+                if v and v.get('shift') is not None and abs(abs(v['shift']) - P.SHIFT) <= 0.03125 + 1e-9:
+                    bl.append('%s %s %s %+.3f' % (r, t, q, v['shift']))
+    A('Within one bisection step (0.031 dex) of the 0.3 rule (the verdict is as computed; listed for the write-up): '
+      '%s.\n' % ('; '.join(bl) or 'none'))
     A('Information (not the rule): mini-split survivors whose T_RH,min stays <= 1.37e10 GeV under every label setting: '
       '%d: %s.\n' % (len(still), ', '.join(still) or '-'))
     A('Not available for every row: Delta L = 1 scatterings (ULYSSES 3DMEsct is SM only; PLAN Section 7). Fit label '
