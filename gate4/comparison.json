@@ -1,0 +1,3874 @@
+{
+ "meta": {
+  "rule": "PLAN Section 8 item 4: same admission outcome, same tree-level CP status, same ordering verdict per ordering of named heavy states, minimum M1 within 0.1 in log10",
+  "date": "2026-12-28",
+  "inputs": [
+   "gate4/caselist.json",
+   "gate4/blind_{A,B,C,D}/results",
+   "models/registry.json",
+   "results/phase2",
+   "results/phase3",
+   "models/fit.json"
+  ],
+  "m1_comparison": "phase-3 bisected minimum; for lean rows (R11, R62) the phase-2 coarse bracket widened by 0.1",
+  "diagnostic_runs": "case 50 only: shard A code, paper point, element (312, U_l, conj), log ratio 1.25, M_atm<M_sol: eta(10^12.0)=5.782e-10, eta(10^12.25)=8.056e-10, eta(10^12.5)=8.113e-10",
+  "rule_breaches": "shard C saw CASELIST survivor labels for cases 1-4 and amendments A1-A4, A8, A9, used 2103.16311 Table 2 as a diagnostic; shards A and D saw amendments A1, A2, A4, A8, A9 (D also Section 8); none reported used",
+  "third_agent_results": "pending"
+ },
+ "counts": {
+  "survivor": {
+   "n": 52,
+   "agree": 51,
+   "disagree": 1,
+   "admission": {
+    "agree": 52,
+    "disagree": 0,
+    "not_applicable": 0
+   },
+   "tree_cp": {
+    "agree": 52,
+    "disagree": 0,
+    "not_applicable": 0
+   },
+   "ordering": {
+    "agree": 51,
+    "disagree": 1,
+    "not_applicable": 0
+   },
+   "min_M1": {
+    "agree": 51,
+    "disagree": 1,
+    "not_applicable": 0
+   }
+  },
+  "not reproducible": {
+   "n": 22,
+   "agree": 18,
+   "disagree": 4,
+   "admission": {
+    "agree": 18,
+    "disagree": 4,
+    "not_applicable": 0
+   },
+   "tree_cp": {
+    "agree": 0,
+    "disagree": 0,
+    "not_applicable": 22
+   },
+   "ordering": {
+    "agree": 0,
+    "disagree": 0,
+    "not_applicable": 22
+   },
+   "min_M1": {
+    "agree": 0,
+    "disagree": 0,
+    "not_applicable": 22
+   }
+  },
+  "sample": {
+   "n": 3,
+   "agree": 3,
+   "disagree": 0,
+   "admission": {
+    "agree": 3,
+    "disagree": 0,
+    "not_applicable": 0
+   },
+   "tree_cp": {
+    "agree": 3,
+    "disagree": 0,
+    "not_applicable": 0
+   },
+   "ordering": {
+    "agree": 2,
+    "disagree": 0,
+    "not_applicable": 1
+   },
+   "min_M1": {
+    "agree": 2,
+    "disagree": 0,
+    "not_applicable": 1
+   }
+  },
+  "all": {
+   "n": 77,
+   "agree": 72,
+   "disagree": 5,
+   "admission": {
+    "agree": 73,
+    "disagree": 4,
+    "not_applicable": 0
+   },
+   "tree_cp": {
+    "agree": 55,
+    "disagree": 0,
+    "not_applicable": 22
+   },
+   "ordering": {
+    "agree": 53,
+    "disagree": 1,
+    "not_applicable": 23
+   },
+   "min_M1": {
+    "agree": 53,
+    "disagree": 1,
+    "not_applicable": 23
+   }
+  }
+ },
+ "cases": [
+  {
+   "n": 1,
+   "set": "survivor",
+   "case": "2211.00654_CSD(1+sqrt6)_SK",
+   "shard": "C",
+   "atlas_row": "R01",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P123, conj",
+   "blind_element": "P=emt,Ul,Y,conj",
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.9375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.9375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "set": "survivor",
+   "case": "2211.00654_CSD(1-sqrt6)_SK",
+   "shard": "C",
+   "atlas_row": "R02",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P123, conj",
+   "blind_element": "P=emt,Ul,Y,conj",
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.40625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.40625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "set": "survivor",
+   "case": "2304.05958_CSD(1-sqrt6)_noSK",
+   "shard": "C",
+   "atlas_row": "R03",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P123, no conj",
+   "blind_element": "P=emt,Ul,Y,noconj",
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.40625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.40625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "set": "survivor",
+   "case": "2312.09010_natural",
+   "shard": "C",
+   "atlas_row": "R04",
+   "atlas_benchmark": null,
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P123, no conj",
+   "blind_element": "P=emt,Ul,Y,noconj",
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.40625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.40625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "set": "survivor",
+   "case": "2601.09598_S4p_A",
+   "shard": "B",
+   "atlas_row": "R05",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P123, conj",
+   "blind_element": [
+    [
+     "123",
+     false,
+     true
+    ]
+   ],
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.40625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.40625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "set": "survivor",
+   "case": "2601.09598_S4p_B",
+   "shard": "B",
+   "atlas_row": "R06",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P123, conj",
+   "blind_element": [
+    [
+     "123",
+     false,
+     true
+    ]
+   ],
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.9375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.9375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "set": "survivor",
+   "case": "2601.09598_A5_I",
+   "shard": "B",
+   "atlas_row": "R15",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P231, conj",
+   "blind_element": [
+    [
+     "321",
+     true,
+     true
+    ]
+   ],
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.3125,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.3125
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "set": "survivor",
+   "case": "2601.09598_A5_II",
+   "shard": "B",
+   "atlas_row": "R16",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P213, conj",
+   "blind_element": [
+    [
+     "312",
+     true,
+     true
+    ]
+   ],
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.4375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.4375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.5,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.5
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "set": "survivor",
+   "case": "2601.09598_A5_III",
+   "shard": "B",
+   "atlas_row": "R17",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P213, conj",
+   "blind_element": [
+    [
+     "312",
+     true,
+     true
+    ]
+   ],
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.40625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.40625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "set": "survivor",
+   "case": "2601.09598_A5_IV",
+   "shard": "B",
+   "atlas_row": "R18",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P312, conj",
+   "blind_element": [
+    [
+     "321",
+     true,
+     true
+    ]
+   ],
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.5625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.5625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "set": "survivor",
+   "case": "2601.09598_A5_V",
+   "shard": "B",
+   "atlas_row": "R19",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P213, conj",
+   "blind_element": [
+    [
+     "312",
+     true,
+     true
+    ]
+   ],
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.46875,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.46875
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.59375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.59375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "set": "survivor",
+   "case": "2601.09598_A5_VI",
+   "shard": "B",
+   "atlas_row": "R20",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P321, conj",
+   "blind_element": [
+    [
+     "312",
+     true,
+     true
+    ]
+   ],
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.4375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.40625
+     },
+     "dlog10": -0.03125,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.09375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.09375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": "A5_VI M_atm<M_sol: 11.44 vs 11.41 (0.03 dex), inside tolerance."
+  },
+  {
+   "n": 13,
+   "set": "survivor",
+   "case": "2601.09598_A5_VII",
+   "shard": "B",
+   "atlas_row": "R21",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P321, conj",
+   "blind_element": [
+    [
+     "231",
+     true,
+     true
+    ]
+   ],
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.0625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.0625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 14,
+   "set": "survivor",
+   "case": "2601.09598_A5_VIII",
+   "shard": "B",
+   "atlas_row": "R22",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P312, conj",
+   "blind_element": [
+    [
+     "321",
+     true,
+     true
+    ]
+   ],
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 9.90625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 9.90625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 15,
+   "set": "survivor",
+   "case": "2601.09598_A5_IX",
+   "shard": "B",
+   "atlas_row": "R23",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P231, conj",
+   "blind_element": [
+    [
+     "321",
+     true,
+     true
+    ]
+   ],
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.8125,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.8125
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 16,
+   "set": "survivor",
+   "case": "2601.09598_A5_XI",
+   "shard": "B",
+   "atlas_row": "R25",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P123, conj",
+   "blind_element": [
+    [
+     "132",
+     false,
+     true
+    ]
+   ],
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.0625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.0625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 17,
+   "set": "survivor",
+   "case": "2601.09598_A5_XII",
+   "shard": "B",
+   "atlas_row": "R26",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P132, conj",
+   "blind_element": [
+    [
+     "123",
+     false,
+     true
+    ]
+   ],
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.0,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.0
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 18,
+   "set": "survivor",
+   "case": "2601.09598_A5_XIV",
+   "shard": "B",
+   "atlas_row": "R28",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P132, conj",
+   "blind_element": [
+    [
+     "123",
+     false,
+     true
+    ]
+   ],
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.21875,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.21875
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.28125,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.3125
+     },
+     "dlog10": 0.03125,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": "A5_XIV M_sol<M_atm: atlas 10.28 on merged grid (coarse-only 10.31); blind 10.31. Inside tolerance."
+  },
+  {
+   "n": 19,
+   "set": "survivor",
+   "case": "2607.07865_N1",
+   "shard": "A",
+   "atlas_row": "R29",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P321, conj, U_l*",
+   "blind_element": {
+    "P": "321",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.40625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.40625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 20,
+   "set": "survivor",
+   "case": "2607.07865_N2",
+   "shard": "A",
+   "atlas_row": "R30",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P321, conj, U_l*",
+   "blind_element": {
+    "P": "321",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.8125,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.8125
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 21,
+   "set": "survivor",
+   "case": "2607.07865_N3",
+   "shard": "A",
+   "atlas_row": "R31",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P312, conj, U_l*",
+   "blind_element": {
+    "P": "312",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.03125,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.03125
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 22,
+   "set": "survivor",
+   "case": "2607.07865_N4",
+   "shard": "A",
+   "atlas_row": "R32",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P312, conj, U_l*",
+   "blind_element": {
+    "P": "312",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.8125,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.8125
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 23,
+   "set": "survivor",
+   "case": "2607.07865_N5",
+   "shard": "A",
+   "atlas_row": "R33",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P321, conj, U_l*",
+   "blind_element": {
+    "P": "321",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.75,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.75
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 24,
+   "set": "survivor",
+   "case": "2607.07865_N6",
+   "shard": "A",
+   "atlas_row": "R34",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P321, conj, U_l*",
+   "blind_element": {
+    "P": "321",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.53125,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.53125
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 25,
+   "set": "survivor",
+   "case": "2607.07865_N7",
+   "shard": "A",
+   "atlas_row": "R35",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P321, conj",
+   "blind_element": {
+    "P": "321",
+    "Ul_conj": 0,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.9375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.9375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 26,
+   "set": "survivor",
+   "case": "2607.07865_N8",
+   "shard": "A",
+   "atlas_row": "R36",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P321, conj, U_l*",
+   "blind_element": {
+    "P": "321",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.40625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.40625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 27,
+   "set": "survivor",
+   "case": "2607.07865_N9",
+   "shard": "A",
+   "atlas_row": "R37",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P132, conj",
+   "blind_element": {
+    "P": "132",
+    "Ul_conj": 0,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 9.875,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 9.875
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 28,
+   "set": "survivor",
+   "case": "2607.07865_N10",
+   "shard": "A",
+   "atlas_row": "R38",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P312, conj",
+   "blind_element": {
+    "P": "312",
+    "Ul_conj": 0,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.875,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.875
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 29,
+   "set": "survivor",
+   "case": "2607.07865_N11",
+   "shard": "A",
+   "atlas_row": "R39",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P312, conj",
+   "blind_element": {
+    "P": "312",
+    "Ul_conj": 0,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.0625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.0625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 30,
+   "set": "survivor",
+   "case": "2607.07865_N12",
+   "shard": "A",
+   "atlas_row": "R40",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P231, conj, U_l*",
+   "blind_element": {
+    "P": "231",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.5,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.5
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.25,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.25
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 31,
+   "set": "survivor",
+   "case": "2607.07865_N13",
+   "shard": "A",
+   "atlas_row": "R41",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P231, conj, U_l*",
+   "blind_element": {
+    "P": "231",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.71875,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.71875
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 32,
+   "set": "survivor",
+   "case": "2607.07865_N14",
+   "shard": "A",
+   "atlas_row": "R42",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P231, conj, U_l*",
+   "blind_element": {
+    "P": "231",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.0625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.0625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 33,
+   "set": "survivor",
+   "case": "2607.07865_N15",
+   "shard": "A",
+   "atlas_row": "R43",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P213, conj, U_l*",
+   "blind_element": {
+    "P": "213",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.59375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.59375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 34,
+   "set": "survivor",
+   "case": "2607.07865_N16",
+   "shard": "A",
+   "atlas_row": "R44",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P132, conj",
+   "blind_element": {
+    "P": "132",
+    "Ul_conj": 0,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.0625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.0625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 35,
+   "set": "survivor",
+   "case": "2607.07865_N17",
+   "shard": "A",
+   "atlas_row": "R45",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P132, conj",
+   "blind_element": {
+    "P": "132",
+    "Ul_conj": 0,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.4375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.4375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 36,
+   "set": "survivor",
+   "case": "2607.07865_N18",
+   "shard": "A",
+   "atlas_row": "R46",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P123, conj",
+   "blind_element": {
+    "P": "123",
+    "Ul_conj": 0,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.65625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.65625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 37,
+   "set": "survivor",
+   "case": "2607.07865_N19",
+   "shard": "A",
+   "atlas_row": "R47",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P312, conj",
+   "blind_element": {
+    "P": "312",
+    "Ul_conj": 0,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 12.5625,
+      "source": "p3",
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 12.5625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.15625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.15625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 38,
+   "set": "survivor",
+   "case": "2607.07865_N20",
+   "shard": "A",
+   "atlas_row": "R48",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P312, conj",
+   "blind_element": {
+    "P": "312",
+    "Ul_conj": 0,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.6875,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.6875
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 39,
+   "set": "survivor",
+   "case": "2607.07865_N21",
+   "shard": "A",
+   "atlas_row": "R49",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P123, conj",
+   "blind_element": {
+    "P": "123",
+    "Ul_conj": 0,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.8125,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.8125
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 40,
+   "set": "survivor",
+   "case": "2607.07865_I1",
+   "shard": "A",
+   "atlas_row": "R50",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P132, conj, U_l*",
+   "blind_element": {
+    "P": "132",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.78125,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.8125
+     },
+     "dlog10": 0.03125,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.90625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.875
+     },
+     "dlog10": -0.03125,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": "I1: 0.03 dex differences in both orderings, inside tolerance."
+  },
+  {
+   "n": 41,
+   "set": "survivor",
+   "case": "2607.07865_I2",
+   "shard": "A",
+   "atlas_row": "R51",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P213, conj, U_l*",
+   "blind_element": {
+    "P": "213",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.5,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.5
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.5625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.5625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 42,
+   "set": "survivor",
+   "case": "2607.07865_I3",
+   "shard": "A",
+   "atlas_row": "R52",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P213, conj, U_l*",
+   "blind_element": {
+    "P": "213",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.875,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.875
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.625,
+      "source": "p3",
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 43,
+   "set": "survivor",
+   "case": "2607.07865_I4",
+   "shard": "A",
+   "atlas_row": "R53",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P132, conj, U_l*",
+   "blind_element": {
+    "P": "132",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.84375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.84375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 44,
+   "set": "survivor",
+   "case": "2607.07865_I5",
+   "shard": "A",
+   "atlas_row": "R54",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P123, conj, U_l*",
+   "blind_element": {
+    "P": "123",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.46875,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.46875
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.5625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.5625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 45,
+   "set": "survivor",
+   "case": "2607.07865_I6",
+   "shard": "A",
+   "atlas_row": "R55",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P231, conj, U_l*",
+   "blind_element": {
+    "P": "231",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.4375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.4375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 46,
+   "set": "survivor",
+   "case": "2607.07865_I7",
+   "shard": "A",
+   "atlas_row": "R56",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P132, conj, U_l*",
+   "blind_element": {
+    "P": "132",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.84375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.84375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.84375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.84375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 47,
+   "set": "survivor",
+   "case": "2607.07865_I8",
+   "shard": "A",
+   "atlas_row": "R57",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P213, conj, U_l*",
+   "blind_element": {
+    "P": "213",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.84375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.84375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 10.90625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.90625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 48,
+   "set": "survivor",
+   "case": "2607.07865_I9",
+   "shard": "A",
+   "atlas_row": "R58",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P213, conj, U_l*",
+   "blind_element": {
+    "P": "213",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.53125,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.53125
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 49,
+   "set": "survivor",
+   "case": "2607.07865_I11",
+   "shard": "A",
+   "atlas_row": "R60",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P213, conj, U_l*",
+   "blind_element": {
+    "P": "213",
+    "Ul_conj": 1,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 50,
+   "set": "survivor",
+   "case": "2607.07865_I12",
+   "shard": "A",
+   "atlas_row": "R61",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P312, conj",
+   "blind_element": {
+    "P": "312",
+    "Ul_conj": 0,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 12.0,
+      "source": "p3",
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     },
+     "agree": false
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 12.4375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 12.4375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": false,
+    "min_M1": false
+   },
+   "overall": "Disagree",
+   "note": "",
+   "status": "disputed",
+   "diagnosis": {
+    "criteria": [
+     "ordering",
+     "min_M1"
+    ],
+    "cause": "(iv) search shortcut in the blind run (shard A)",
+    "detail": "Ordering M_atm<M_sol: atlas success on the merged grid only (pair log ratio 1.125/1.25, min 10^12.0; referee ruling (b) already flagged that R61's row minimum depends on the midpoint grid; coarse-only label 10^12.44 from M_sol<M_atm); blind A fail. Atlas R61 is re-fitted, but the benchmark is not the cause: eta at (log ratio 1.25, 10^12.0) is 5.760e-10 (atlas, re-fitted) vs 5.782e-10 (blind, paper point). Blind A's ratio point 1.25 evaluated 10^12.0 (fail) and then only integer log10 M1 (13.0, negative) and 13.75+: its stride-1 guard skipped 10^12.25 and 10^12.5, where the atlas finds 7.99e-10 and 7.94e-10. Diagnostic check (one solve set with shard A's own code and element P312, U_l, conj at the paper point): eta(10^12.25) = 8.06e-10, eta(10^12.5) = 8.11e-10, with eta(10^12.0) = 5.78e-10 > 0 below, so the ratio point succeeds with a clean bracket and the pair 1.125/1.25 succeeds at the paper point too. Minimum M1 for that ordering would then be about 10^12.0 (blind's 1.125 point: eta(10^12.0) = 6.22e-10, first success 12.0), matching the atlas. Most likely a blind-side error from the shortcut A disclosed (REPORT choice 5).",
+    "third": "Recompute ratio point log(M_sol/M_atm) = 1.25 (and 1.125) of I12 at the paper point on the full 0.25 M1 grid, with the strict sign-change rule; confirm the pair 1.125/1.25 and bisect the minimum. Optionally repeat at the atlas re-fitted point. No effect on survival: split survivor via M_sol<M_atm on both sides; T_RH,min (8.7e11 GeV) comes from M_sol<M_atm, so mini-split fails either way."
+   },
+   "third_agent": null
+  },
+  {
+   "n": 51,
+   "set": "survivor",
+   "case": "2607.07865_I14",
+   "shard": "A",
+   "atlas_row": "R63",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P321, conj",
+   "blind_element": {
+    "P": "321",
+    "Ul_conj": 0,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.59375,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.59375
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.65625,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.65625
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 52,
+   "set": "survivor",
+   "case": "1812.05620_fit1",
+   "shard": "D",
+   "atlas_row": "R64",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": false,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P123, no conj",
+   "blind_element": [
+    "Y|Ul|P=emt|noconj",
+    "Y|Ul|P=etm|conj"
+   ],
+   "atlas_tree_cp": "flavoured only",
+   "blind_tree_cp": "flavoured only",
+   "orderings": {
+    "M_a < M_s": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.21875,
+      "source": "p3",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.21875
+     },
+     "dlog10": 0.0,
+     "agree": true
+    },
+    "M_s < M_a": {
+     "atlas": {
+      "success": true,
+      "min_lM1": 11.1875,
+      "source": "p3",
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.1875
+     },
+     "dlog10": 0.0,
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": "1812 fit1: both read the paper's y-parameters as effective (D's 'effective_params' reading); both drop m_ee under A7; M_s<M_a succeeds on both sides only through the refined pair (log ratio 1.0/1.125)."
+  },
+  {
+   "n": 53,
+   "set": "not reproducible",
+   "case": "2211.00654_CSD(1-sqrt6)_noSK",
+   "shard": "C",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": null,
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 54,
+   "set": "not reproducible",
+   "case": "2312.09010_unrestricted",
+   "shard": "C",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": null,
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 55,
+   "set": "not reproducible",
+   "case": "2103.16311_localmin1",
+   "shard": "C",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Admitted",
+   "atlas_element": null,
+   "blind_element": "P=emt,Ul,Y,conj",
+   "atlas_tree_cp": null,
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": null,
+     "blind": {
+      "success": true,
+      "min_lM1": 10.5625
+     }
+    },
+    "M_sol < M_atm": {
+     "atlas": null,
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     }
+    }
+   },
+   "agree": {
+    "admission": false,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Disagree",
+   "note": "",
+   "status": "disputed",
+   "diagnosis": {
+    "criteria": [
+     "admission (tree CP, orderings and minimum M1 not comparable: atlas did not admit)"
+    ],
+    "cause": "(ii) admission rule reading (referee ruling R4: unprinted U_l)",
+    "detail": "Atlas: Not reproducible under reproducer ruling R4 ('U_l of the local minima is not printed, so they cannot be rebuilt'). Blind C: Admitted (P=emt, U_l, Y, conj) by computing U_l itself from Y_e = Y5 - 3 Y45 (phi = 0.1) via Y_e Y_e^dag, checked against Eq. 51 at the global fit only; all Table 6 observables pass; tree CP normal; M_atm<M_sol success 10^10.56, M_sol<M_atm fail. Blind C also scanned the full ratio range 1e-3..1e3 ('no paper fixes a ratio range'), whereas the atlas's 2103.16311 global-fit row R07 uses the paper's natural range M_sol/M_atm in [1e-3, 1e-1] (M_sol<M_atm only) and fails phase 2 (sign); C's success is in the ordering the atlas range excludes.",
+    "third": "(1) Does Appendix B print the charged-lepton inputs (phi and the Y_e couplings) at each local minimum, or did C carry phi = 0.1 over from the global fit? If printed, R4's factual premise fails and the case should be re-admitted and run; if not, the atlas stands. (2) Whether the natural ratio range of R07 applies to the local minima. Either way no survivor count changes: n_free = 22, low predictivity, lean mode, not counted."
+   },
+   "third_agent": null
+  },
+  {
+   "n": 56,
+   "set": "not reproducible",
+   "case": "2103.16311_localmin2",
+   "shard": "C",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Admitted",
+   "atlas_element": null,
+   "blind_element": "P=emt,Ul,Y,conj",
+   "atlas_tree_cp": null,
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": null,
+     "blind": {
+      "success": true,
+      "min_lM1": 10.5625
+     }
+    },
+    "M_sol < M_atm": {
+     "atlas": null,
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     }
+    }
+   },
+   "agree": {
+    "admission": false,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Disagree",
+   "note": "",
+   "status": "disputed",
+   "diagnosis": {
+    "criteria": [
+     "admission (tree CP, orderings and minimum M1 not comparable: atlas did not admit)"
+    ],
+    "cause": "(ii) admission rule reading (referee ruling R4: unprinted U_l)",
+    "detail": "As case 55 (local minimum 2). Blind C: Admitted, normal, M_atm<M_sol 10^10.56, M_sol<M_atm fail.",
+    "third": "As case 55."
+   },
+   "third_agent": null
+  },
+  {
+   "n": 57,
+   "set": "not reproducible",
+   "case": "1910.03460_B",
+   "shard": "C",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": null,
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 58,
+   "set": "not reproducible",
+   "case": "2309.15901_CSD(1+sqrt6)",
+   "shard": "C",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Admitted",
+   "atlas_element": null,
+   "blind_element": "P=emt,Ul*,Y,conj",
+   "atlas_tree_cp": null,
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": null,
+     "blind": {
+      "success": true,
+      "min_lM1": 10.9375
+     }
+    },
+    "M_sol < M_atm": {
+     "atlas": null,
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     }
+    }
+   },
+   "agree": {
+    "admission": false,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Disagree",
+   "note": "",
+   "status": "disputed",
+   "diagnosis": {
+    "criteria": [
+     "admission (tree CP, orderings and minimum M1 not comparable: atlas did not admit)"
+    ],
+    "cause": "(ii) admission rule reading (referee ruling R6: no quoted observables; missing input)",
+    "detail": "Atlas: Not reproducible under ruling R6 (only chi2 ~ 1.9 quoted, m_a not printed). Blind C: Admitted on chi2 alone after fitting the unprinted m_b to NuFIT 5.2 with SK (m_b = 2.293 meV, chi2 = 1.879; element U_l*, conj), reading beta = 1.2378 as beta/pi; C itself labels this 'AMBIGUOUS (chi2 only)'. Fitting a missing input lies outside PLAN Section 2's pre-listed convention set ('Nothing outside this set may be tried') and Section 2 admits on quoted observables, so the atlas reading looks the plan's. C's leptogenesis (tan beta = 5): M_atm<M_sol 10^10.94, M_sol<M_atm fail.",
+    "third": "Confirm that admission on chi2 with a fitted m_b is outside Section 2 and R6. If so the atlas stands. No survivor impact (n_free 12, low predictivity, GUT-scale paper-fit; would be lean)."
+   },
+   "third_agent": null
+  },
+  {
+   "n": 59,
+   "set": "not reproducible",
+   "case": "2309.15901_CSD(1-sqrt6)",
+   "shard": "C",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": null,
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 60,
+   "set": "not reproducible",
+   "case": "2401.17810_A_NO",
+   "shard": "D",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": [],
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 61,
+   "set": "not reproducible",
+   "case": "2401.17810_B_NO",
+   "shard": "D",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": [],
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 62,
+   "set": "not reproducible",
+   "case": "2401.17810_C_NO",
+   "shard": "D",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": [],
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 63,
+   "set": "not reproducible",
+   "case": "2401.17810_A_IO",
+   "shard": "D",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": [],
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 64,
+   "set": "not reproducible",
+   "case": "2401.17810_B_IO",
+   "shard": "D",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": [],
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 65,
+   "set": "not reproducible",
+   "case": "2401.17810_C_IO",
+   "shard": "D",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": [],
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 66,
+   "set": "not reproducible",
+   "case": "1910.03460_S4_W6",
+   "shard": "C",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": null,
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 67,
+   "set": "not reproducible",
+   "case": "1910.03460_S4_3RHN",
+   "shard": "C",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": null,
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 68,
+   "set": "not reproducible",
+   "case": "1910.03460_A4_2RHN",
+   "shard": "C",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": null,
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 69,
+   "set": "not reproducible",
+   "case": "1910.03460_A4_3RHN",
+   "shard": "C",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Admitted",
+   "atlas_element": null,
+   "blind_element": "P=emt,Ul,Y,conj",
+   "atlas_tree_cp": null,
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_dec < M_sol": {
+     "atlas": null,
+     "blind": {
+      "success": true,
+      "min_lM1": 10.0625
+     }
+    },
+    "M_atm < M_sol < M_dec": {
+     "atlas": null,
+     "blind": {
+      "success": true,
+      "min_lM1": 10.0
+     }
+    },
+    "M_dec < M_atm < M_sol": {
+     "atlas": null,
+     "blind": {
+      "success": true,
+      "min_lM1": 11.09375
+     }
+    },
+    "M_dec < M_sol < M_atm": {
+     "atlas": null,
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     }
+    },
+    "M_sol < M_atm < M_dec": {
+     "atlas": null,
+     "blind": {
+      "success": true,
+      "min_lM1": 9.90625
+     }
+    },
+    "M_sol < M_dec < M_atm": {
+     "atlas": null,
+     "blind": {
+      "success": false,
+      "min_lM1": null
+     }
+    }
+   },
+   "agree": {
+    "admission": false,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Disagree",
+   "note": "",
+   "status": "disputed",
+   "diagnosis": {
+    "criteria": [
+     "admission (tree CP, orderings and minimum M1 not comparable: atlas did not admit)"
+    ],
+    "cause": "(ii) admission rule reading (misprint / U_e: referee ruling R3)",
+    "detail": "Atlas: Not reproducible (closest P213, no conj, U_l* fails s12, s13 by 12.9 deg, s23, delta). Reproducer ruling R3 records the diagnosis: the case passes only with U_e = 1, 'which changes the stated stabiliser', and misprints are never corrected. Blind C's encoder (m1910.py, A43) uses U_l = 1 (diagonal charged leptons) and admits uniquely (P=emt, U_l, Y, conj), with s12, delta and the Majorana phases passing only through a large tolerance (a) (quasi-degenerate spectrum; s12 0.289 vs 0.310, tol 0.056) computed as a per-input linear sum, not R1's joint-corner box. So the two sides agree on the physics (U_e = 1 reproduces; the stated U_e does not) and differ on whether U_e = 1 is the paper's model or a correction. C then ran the SM proxy (3DME, two ratios on a 0.5 grid): 4 of 6 orderings succeed (min 10^9.91 in M_sol<M_atm<M_dec).",
+    "third": "Read 1910.03460's A4 3RHN section: is the charged-lepton fixed point / stabiliser stated so that U_e is non-trivial? If yes, atlas NR stands (R3). If the paper states diagonal charged leptons for this model, the atlas encoding is wrong and the case should be re-admitted; also recheck the tolerance (a) with joint corners (R1). No survivor impact either way: low predictivity (n_free 5) and SUSY 3RHN = SM proxy (no gravitino verdict), lean."
+   },
+   "third_agent": null
+  },
+  {
+   "n": 70,
+   "set": "not reproducible",
+   "case": "1812.05620_fit2",
+   "shard": "D",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": null,
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 71,
+   "set": "not reproducible",
+   "case": "2212.10666-kN0_NO",
+   "shard": "D",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": null,
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 72,
+   "set": "not reproducible",
+   "case": "2212.10666-kN0_IO",
+   "shard": "D",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": null,
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 73,
+   "set": "not reproducible",
+   "case": "2111.05674_IH",
+   "shard": "D",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": [],
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 74,
+   "set": "not reproducible",
+   "case": "2111.05674_NH",
+   "shard": "D",
+   "atlas_row": null,
+   "atlas_benchmark": null,
+   "atlas_lean": null,
+   "atlas_admission": "Not reproducible",
+   "blind_admission": "Not reproducible",
+   "atlas_element": null,
+   "blind_element": [],
+   "atlas_tree_cp": null,
+   "blind_tree_cp": null,
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": null,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": ""
+  },
+  {
+   "n": 75,
+   "set": "sample",
+   "case": "1906.02208",
+   "shard": "D",
+   "atlas_row": "R11",
+   "atlas_benchmark": "our minimum (re-fitted)",
+   "atlas_lean": true,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P123, conj",
+   "blind_element": [
+    "Y|Ul|P=emt|conj"
+   ],
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_A < M_B": {
+     "atlas": {
+      "success": false,
+      "min_lM1": null,
+      "source": null,
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": "n/a",
+      "min_lM1": "not realisable (ratio fixed by the model)"
+     },
+     "agree": true
+    },
+    "M_B < M_A": {
+     "atlas": {
+      "success": true,
+      "min_lM1": [
+       10.25,
+       10.5
+      ],
+      "source": "p2bracket",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 10.34375
+     },
+     "m1_compare": "blind value vs atlas phase-2 bracket (lean row, no phase 3)",
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": "1906.02208: atlas R11 is lean (low predictivity), re-fitted benchmark, natural-range g in [0.1,10] (registry R10), phase 2 only, so the atlas minimum is the coarse bracket [10.25, 10.5] at g = 1 (mass ratio 1.80); blind D (paper point, ratio fixed at 1.80) gives 10.34, inside the bracket. Ordering M_A<M_B: atlas 'fail' (g < 1 points), blind 'not realisable' (ratio fixed). Both non-success, counted as agreement; the ratio-class reading differs (registry R10 natural-range vs D's fixed ratio) and is recorded."
+  },
+  {
+   "n": 76,
+   "set": "sample",
+   "case": "2107.04042_NO",
+   "shard": "D",
+   "atlas_row": "R12",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": null,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P123, conj",
+   "blind_element": [
+    "Y|Ul|P=emt|conj"
+   ],
+   "atlas_tree_cp": "zero at tree level",
+   "blind_tree_cp": "zero at tree level",
+   "orderings": {},
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": null,
+    "min_M1": null
+   },
+   "overall": "Agree",
+   "note": "2107.04042 NO: zero at tree level on both sides (Y proportional to a unitary matrix); no leptogenesis run on either side."
+  },
+  {
+   "n": 77,
+   "set": "sample",
+   "case": "2607.07865_I13",
+   "shard": "A",
+   "atlas_row": "R62",
+   "atlas_benchmark": "paper point",
+   "atlas_lean": true,
+   "atlas_admission": "Admitted",
+   "blind_admission": "Admitted",
+   "atlas_element": "P132, conj",
+   "blind_element": {
+    "P": "132",
+    "Ul_conj": 0,
+    "conj": 1
+   },
+   "atlas_tree_cp": "normal",
+   "blind_tree_cp": "normal",
+   "orderings": {
+    "M_atm < M_sol": {
+     "atlas": {
+      "success": true,
+      "min_lM1": [
+       11.5,
+       11.75
+      ],
+      "source": "p2bracket",
+      "coarse_pairs_success": false
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.75
+     },
+     "m1_compare": "blind value vs atlas phase-2 bracket (lean row, no phase 3)",
+     "agree": true
+    },
+    "M_sol < M_atm": {
+     "atlas": {
+      "success": true,
+      "min_lM1": [
+       11.5,
+       11.75
+      ],
+      "source": "p2bracket",
+      "coarse_pairs_success": true
+     },
+     "blind": {
+      "success": true,
+      "min_lM1": 11.625
+     },
+     "m1_compare": "blind value vs atlas phase-2 bracket (lean row, no phase 3)",
+     "agree": true
+    }
+   },
+   "agree": {
+    "admission": true,
+    "tree_cp": true,
+    "ordering": true,
+    "min_M1": true
+   },
+   "overall": "Agree",
+   "note": "I13: atlas R62 is lean (fit cut), phase 2 only, so the atlas minimum is the coarse bracket [11.5, 11.75] in both orderings; blind A bisected 11.75 and 11.625, both inside the bracket. M_atm<M_sol succeeds on both sides only through the refined points 1.125/1.375."
+  }
+ ]
+}
