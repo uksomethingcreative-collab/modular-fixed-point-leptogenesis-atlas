@@ -6,3 +6,13 @@ skip 2601.09598_S4p_A
 skip 2601.09598_S4p_B
 2601.09598_A5_I Admitted normal {'M_atm < M_sol': (True, 11.3125), 'M_sol < M_atm': (False, None)} 1082s
 2601.09598_A5_II Admitted normal {'M_atm < M_sol': (True, 11.4375), 'M_sol < M_atm': (True, 10.5)} 766s
+2601.09598_A5_III Admitted normal {'M_atm < M_sol': (True, 11.40625), 'M_sol < M_atm': (False, None)} 728s
+2601.09598_A5_IV Admitted normal {'M_atm < M_sol': (True, 11.5625), 'M_sol < M_atm': (False, None)} 774s
+2601.09598_A5_V Admitted normal {'M_atm < M_sol': (True, 11.46875), 'M_sol < M_atm': (True, 10.59375)} 623s
+2601.09598_A5_VI Admitted normal {'M_atm < M_sol': (True, 11.40625), 'M_sol < M_atm': (True, 10.09375)} 580s
+2601.09598_A5_VII Admitted normal {'M_atm < M_sol': (False, None), 'M_sol < M_atm': (True, 10.0625)} 581s
+2601.09598_A5_VIII Admitted normal {'M_atm < M_sol': (False, None), 'M_sol < M_atm': (True, 9.90625)} 556s
+2601.09598_A5_IX Admitted normal {'M_atm < M_sol': (True, 11.8125), 'M_sol < M_atm': (False, None)} 794s
+2601.09598_A5_XI Admitted normal {'M_atm < M_sol': (False, None), 'M_sol < M_atm': (True, 10.0625)} 574s
+2601.09598_A5_XII Admitted normal {'M_atm < M_sol': (True, 11.0), 'M_sol < M_atm': (False, None)} 629s
+2601.09598_A5_XIV Admitted normal {'M_atm < M_sol': (True, 11.21875), 'M_sol < M_atm': (True, 10.3125)} 558s
