@@ -1,0 +1,5 @@
+paper_atlas 1.0 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_atlas 1.125 {'success': True, 'bracket': [11.75, 12.0], 'first': 12.0, 'eta_lo': 4.339957565132959e-10, 'eta_hi': 6.241727535086531e-10, 'note': '', 'bisect': (11.96875, 12.0)}
+paper_atlas 1.25 {'success': True, 'bracket': [12.0, 12.25], 'first': 12.25, 'eta_lo': 5.832431966869675e-10, 'eta_hi': 8.179199125825433e-10, 'note': '', 'bisect': (12.0, 12.03125)}
+paper_atlas 1.375 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_atlas 1.5 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}

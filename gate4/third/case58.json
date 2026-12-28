@@ -1,0 +1,6 @@
+{
+ "case": "2309.15901_CSD(1+sqrt6)",
+ "outcome": "Not reproducible (R6, R2)",
+ "agrees_with": "atlas",
+ "facts": "no observable quoted (only chi2 ~ 1.9); neither m_a nor m_b printed (Eq. 35 gives r, beta only); chi2 is not an admission observable (R2); fitting a missing input is outside the Section 2 convention set"
+}

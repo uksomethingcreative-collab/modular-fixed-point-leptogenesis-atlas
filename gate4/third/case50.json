@@ -1,0 +1,89 @@
+{
+ "case": "2607.07865_I12",
+ "row": "R61",
+ "third_agent_verdict": {
+  "M_atm < M_sol": {
+   "success": true,
+   "min_lM1": 12.0,
+   "via_pair": [
+    1.125,
+    1.25
+   ],
+   "merged_grid": true,
+   "coarse_only": "fail"
+  },
+  "M_sol < M_atm": "not recomputed (both sides agree: success, 10^12.44)"
+ },
+ "agrees_with": "atlas",
+ "per_benchmark": {
+  "atlas_bench": {
+   "success": true,
+   "pairs": [
+    [
+     1.125,
+     1.25
+    ]
+   ],
+   "min_lM1": 12.0,
+   "bisected": {
+    "1.125": [
+     11.96875,
+     12.0
+    ],
+    "1.25": [
+     12.03125,
+     12.0625
+    ]
+   }
+  },
+  "paper_atlas": {
+   "success": true,
+   "pairs": [
+    [
+     1.125,
+     1.25
+    ]
+   ],
+   "min_lM1": 12.0,
+   "bisected": {
+    "1.125": [
+     11.96875,
+     12.0
+    ],
+    "1.25": [
+     12.0,
+     12.03125
+    ]
+   }
+  },
+  "paper_blindA": {
+   "success": true,
+   "pairs": [
+    [
+     1.125,
+     1.25
+    ]
+   ],
+   "min_lM1": 12.0,
+   "bisected": {
+    "1.125": [
+     11.96875,
+     12.0
+    ],
+    "1.25": [
+     12.03125,
+     12.0625
+    ]
+   }
+  }
+ },
+ "cause": "blind A search shortcut skipped lM1 12.25 and 12.5 at log ratio 1.25 (eta 8.06e-10, 8.0e-10); not a benchmark or rule difference",
+ "files": [
+  "case50_driver.py",
+  "case50_verdict.py",
+  "case50_atlas_bench.json",
+  "case50_paper_atlas.json",
+  "case50_paper_blindA.json",
+  "case50_verdicts.json"
+ ]
+}

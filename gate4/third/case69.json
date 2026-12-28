@@ -1,0 +1,7 @@
+{
+ "case": "1910.03460_A4_3RHN",
+ "outcome": "Not reproducible (R3)",
+ "agrees_with": "atlas",
+ "facts": "paper states G_e = Z3^ST (Eq. 102 text); in its A4 basis (Eq. 96, T diagonal) rho(ST) is not diagonal, so U_e != 1. With U_e = eigvecs rho(ST): 0 of 12 elements pass (best ~50x tolerance). With U_e = 1: passes (joint-corner R1 tolerance + A6). U_e = 1 is a change of the stated fixed point, i.e. a misprint correction (R3), not a convention-set element",
+ "facts_file": "check_1910_A4_3RHN.py, check_1910_A4_3RHN.json"
+}

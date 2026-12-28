@@ -1,0 +1,18 @@
+paper_blindA 1.0 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_blindA 1.125 {'success': True, 'bracket': [11.75, 12.0], 'first': 12.0, 'eta_lo': 4.331006893680443e-10, 'eta_hi': 6.216666734269622e-10, 'note': '', 'bisect': (11.96875, 12.0)}
+paper_blindA 1.25 {'success': True, 'bracket': [12.0, 12.25], 'first': 12.25, 'eta_lo': 5.782167394935908e-10, 'eta_hi': 8.055607109230714e-10, 'note': '', 'bisect': (12.03125, 12.0625)}
+paper_blindA 1.375 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_blindA 1.5 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_blindA 0.875 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_blindA 0.75 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_blindA 1.625 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_blindA 1.75 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_blindA 0.25 {'success': False, 'bracket': [14.25, 14.5], 'first': 14.5, 'eta_lo': -3.565325063121662e-09, 'eta_hi': 2.1628985055329375e-09, 'note': 'sign change inside lowest onset bracket'}
+paper_blindA 0.375 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_blindA 0.5 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_blindA 0.625 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_blindA 2.0 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_blindA 2.25 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_blindA 2.5 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_blindA 2.75 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+paper_blindA 3.0 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}

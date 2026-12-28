@@ -1,0 +1,18 @@
+atlas_bench 1.0 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+atlas_bench 1.125 {'success': True, 'bracket': [11.75, 12.0], 'first': 12.0, 'eta_lo': 4.3233200625078227e-10, 'eta_hi': 6.194509134487162e-10, 'note': '', 'bisect': (11.96875, 12.0)}
+atlas_bench 1.25 {'success': True, 'bracket': [12.0, 12.25], 'first': 12.25, 'eta_lo': 5.760050585565353e-10, 'eta_hi': 7.988472698557697e-10, 'note': '', 'bisect': (12.03125, 12.0625)}
+atlas_bench 1.375 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+atlas_bench 1.5 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+atlas_bench 0.875 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+atlas_bench 0.75 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+atlas_bench 1.625 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+atlas_bench 1.75 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+atlas_bench 0.25 {'success': False, 'bracket': [14.25, 14.5], 'first': 14.5, 'eta_lo': -3.3518789834553475e-09, 'eta_hi': 2.5881555012794024e-09, 'note': 'sign change inside lowest onset bracket'}
+atlas_bench 0.375 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+atlas_bench 0.5 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+atlas_bench 0.625 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+atlas_bench 2.0 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+atlas_bench 2.25 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+atlas_bench 2.5 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+atlas_bench 2.75 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}
+atlas_bench 3.0 {'success': False, 'bracket': None, 'first': None, 'note': 'no grid value reaches 6.1e-10'}

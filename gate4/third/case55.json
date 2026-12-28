@@ -1,0 +1,7 @@
+{
+ "case": "2103.16311_localmin1",
+ "ruling_consistent_outcome": "Not reproducible (R4)",
+ "agrees_with": "atlas",
+ "ruling_flag": "R4 premise factually wrong: U_l is rebuildable from printed inputs (Eqs. 35-36, B.7, phi~=0.1 stated in Sec. 5); rebuild reproduces Eq. 51 |U_l| to 1.3e-4 and Table 6 angles, delta, m2/m3",
+ "facts_file": "check_2103.py, check_2103.json, check_2103_nu.json"
+}
