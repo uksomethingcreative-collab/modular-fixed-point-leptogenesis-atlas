@@ -891,3 +891,39 @@ I13 M_atm < M_sol True 11.75
    I13 sol 0.75 True 11.75 14 2.2
    I13 sol 1.0 True 11.75 16 2.3
    I13 sol 1.25 False 13.5 28 15.8
+   I13 sol 1.5 False 13.0 37 12.7
+   I13 sol 1.75 True 12.5 41 5.9
+   I13 sol 2.0 True 12.25 44 4.1
+   I13 sol 2.25 True 12.25 46 2.6
+   I13 sol 2.5 True 12.25 48 2.6
+   I13 sol 2.75 True 12.25 50 2.6
+   I13 sol 3.0 False no success up to cap or perturbativity 57 6.1
+I13 M_sol < M_atm True 11.625
+done I13 Admitted normal 338
+   I14 atm 0.25 True 12.0 9 7.9
+   I14 atm 0.5 True 11.75 12 3.0
+   I14 atm 0.75 True 11.75 14 2.1
+   I14 atm 1.0 True 12.0 16 2.3
+   I14 atm 1.25 False 13.75 28 16.5
+   I14 atm 1.5 False 13.25 37 10.8
+   I14 atm 1.75 True 12.5 42 7.5
+   I14 atm 2.0 True 12.25 45 4.1
+   I14 atm 2.25 True 12.0 48 3.9
+   I14 atm 2.5 True 12.0 50 2.6
+   I14 atm 2.75 True 12.0 52 2.6
+   I14 atm 3.0 False no success up to cap or perturbativity 59 6.1
+I14 M_atm < M_sol True 11.59375
+   I14 sol 0.25 False no success up to cap or perturbativity 23 23.2
+   I14 sol 0.5 False no success up to cap or perturbativity 46 23.6
+   I14 sol 0.75 False no success up to cap or perturbativity 68 24.2
+   I14 sol 1.0 False no success up to cap or perturbativity 89 23.7
+   I14 sol 1.25 True 11.75 99 11.3
+   I14 sol 1.5 True 12.0 101 2.5
+   I14 sol 1.75 False no success up to cap or perturbativity 113 13.2
+   I14 sol 2.0 False no success up to cap or perturbativity 124 11.7
+   I14 sol 2.25 False no success up to cap or perturbativity 133 10.3
+   I14 sol 2.5 False no success up to cap or perturbativity 142 8.9
+   I14 sol 2.75 False no success up to cap or perturbativity 150 7.5
+   I14 sol 3.0 False no success up to cap or perturbativity 157 6.2
+I14 M_sol < M_atm True 11.65625
+done I14 Admitted normal 308
